@@ -484,7 +484,7 @@ def reviews_section(lang, tid, sec_id=''):
     btn = ''
     mod = ''
     if len(allr) > len(feat):
-        btn = '<button class="btn btn-line" type="button" data-open="revModal">%s</button>' % e(ui(lang, 'rev.all').replace('{n}', str(len(allr))))
+        btn = '<button class="btn btn-line" type="button" data-open="revModal">%s</button>' % e(ui(lang, 'rev.all').replace('{n}', str(n)))
         mod = modal('revModal', '<p class="eyebrow">%s</p><h2>%s %s</h2><p class="sub">★★★★★ %s · %s. %s</p><div class="allrevs">%s</div>' % (
             e(x('revTitle', lang)), u('rev.h2a'), u('rev.h2b'), ST['rating'], e(ui(lang, 'rev.count').replace('{n}', str(n))),
             u('rev.note'), ''.join(rev_card(r) for r in allr)), True, x('revTitle', lang))
