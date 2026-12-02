@@ -55,8 +55,8 @@
      "adult": 50,
      "child": 25,
      "ages": [
-      "11+",
-      "4–10",
+      "8+",
+      "4–7",
       "0–3"
      ]
     },
@@ -65,8 +65,8 @@
      "adult": 100,
      "child": 50,
      "ages": [
-      "11+",
-      "4–10",
+      "8+",
+      "4–7",
       "0–3"
      ]
     }
@@ -78,8 +78,8 @@
      "tagline": "From Alanya & Side to Cappadocia",
      "short": "Two-day Cappadocia tour from Alanya & Side with sunrise hot air balloons, fairy chimneys, underground cities and Göreme — hotel, meals and expert guide included.",
      "duration": "2 days / 1 night",
-     "days": "Mon, Thu, Sat",
-     "schedule": "Tours to Cappadocia are organized on Mondays, Thursdays, and Saturdays.",
+     "days": "Mon, Thu",
+     "schedule": "Tours to Cappadocia are organized on Mondays and Thursdays.",
      "desc": [
       "Float among the clouds in a hot air balloon, wander through ancient fairy chimneys, and explore underground cities on an unforgettable 2-day guided tour."
      ],
@@ -99,12 +99,12 @@
        ],
        "excluded": [
         "Breakfast at Zirve Restaurant",
-        "Lunch on tour (approx. 750 TL / person)",
+        "Lunch on tour (day 1 – €20, day 2 – €15)",
         "Hot air balloon ride (optional, book only through your guide)",
-        "Jeep safari – €50",
+        "Jeep safari – €60",
         "Balloon panorama – €35",
         "Red Valley – €15",
-        "Turkish Night – €40",
+        "Turkish Night – €55",
         "Drinks at meals",
         "Single room supplement – €15"
        ],
@@ -136,9 +136,9 @@
        "excluded": [
         "Hot air balloon ride (optional, book only through your guide)",
         "Balloon panorama – €35",
-        "Jeep safari – €50",
+        "Jeep safari – €60",
         "Red Valley – €15",
-        "Turkish Night – €40",
+        "Turkish Night – €55",
         "Drinks at meals",
         "Personal expenses and souvenirs",
         "Single room supplement – €15"
@@ -501,8 +501,8 @@
      "tagline": "Из Аланьи и Сиде в Каппадокию",
      "short": "Двухдневный тур в Каппадокию из Аланьи и Сиде: воздушные шары на рассвете, «дымоходы фей», подземные города и Гёреме — отель, питание и опытный гид включены.",
      "duration": "2 дня / 1 ночь",
-     "days": "Пн, чт, сб",
-     "schedule": "Туры в Каппадокию организуются по понедельникам, четвергам и субботам.",
+     "days": "Пн, чт",
+     "schedule": "Туры в Каппадокию организуются по понедельникам и четвергам.",
      "desc": [
       "Парите среди облаков на воздушном шаре, бродите среди древних скальных образований и исследуйте подземные города во время незабываемого 2-дневного тура."
      ],
@@ -522,12 +522,12 @@
        ],
        "excluded": [
         "Завтрак в ресторане Зирве",
-        "Обед в туре (прибл. 750 TL / человек)",
+        "Обед в туре (1-й день – €20, 2-й день – €15)",
         "Полёт на воздушном шаре (опционально, только через гида)",
-        "Джип-сафари – €50",
+        "Джип-сафари – €60",
         "Панорама шаров – €35",
         "Красная долина – €15",
-        "Турецкая ночь – €40",
+        "Турецкая ночь – €55",
         "Напитки во время еды",
         "Доплата за одноместный номер – €15"
        ],
@@ -559,9 +559,9 @@
        "excluded": [
         "Полёт на воздушном шаре (опционально, только через гида)",
         "Панорама шаров – €35",
-        "Джип-сафари – €50",
+        "Джип-сафари – €60",
         "Красная долина – €15",
-        "Турецкая ночь – €40",
+        "Турецкая ночь – €55",
         "Напитки во время еды",
         "Личные расходы и сувениры",
         "Доплата за одноместный номер – €15"
@@ -924,8 +924,8 @@
      "tagline": "Von Alanya & Side nach Kappadokien",
      "short": "Zweitägige Kappadokien-Tour ab Alanya und Side mit Heißluftballons bei Sonnenaufgang, Feenkaminen, unterirdischen Städten und Göreme — Hotel, Mahlzeiten und erfahrener Guide inklusive.",
      "duration": "2 Tage / 1 Nacht",
-     "days": "Mo, Do, Sa",
-     "schedule": "Touren nach Kappadokien werden montags, donnerstags und samstags organisiert.",
+     "days": "Mo, Do",
+     "schedule": "Touren nach Kappadokien werden montags und donnerstags organisiert.",
      "desc": [
       "Schweben Sie in einem Heißluftballon durch die Wolken, wandern Sie durch antike Feenkamine und erkunden Sie unterirdische Städte auf einer unvergesslichen 2-tägigen geführten Tour."
      ],
@@ -945,12 +945,12 @@
        ],
        "excluded": [
         "Frühstück im Restaurant Zirve",
-        "Mittagessen während der Tour (ca. 750 TL / Person)",
+        "Mittagessen während der Tour (Tag 1 – €20, Tag 2 – €15)",
         "Heißluftballonfahrt (optional, nur über Ihren Guide)",
-        "Jeep-Safari – €50",
+        "Jeep-Safari – €60",
         "Ballonpanorama – €35",
         "Rotes Tal – €15",
-        "Türkische Nacht – €40",
+        "Türkische Nacht – €55",
         "Getränke zu den Mahlzeiten",
         "Einzelzimmerzuschlag – €15"
        ],
@@ -982,9 +982,9 @@
        "excluded": [
         "Heißluftballonfahrt (optional, nur über Ihren Guide)",
         "Ballonpanorama – €35",
-        "Jeep-Safari – €50",
+        "Jeep-Safari – €60",
         "Rotes Tal – €15",
-        "Türkische Nacht – €40",
+        "Türkische Nacht – €55",
         "Getränke zu den Mahlzeiten",
         "Persönliche Ausgaben und Souvenirs",
         "Einzelzimmerzuschlag – €15"
@@ -1347,8 +1347,8 @@
      "tagline": "Alanya ve Side'den Kapadokya'ya",
      "short": "Alanya ve Side'den 2 günlük Kapadokya turu: gün doğumunda sıcak hava balonları, peri bacaları, yeraltı şehirleri ve Göreme — otel, yemekler ve deneyimli rehber dahil.",
      "duration": "2 gün / 1 gece",
-     "days": "Pzt, Per, Cmt",
-     "schedule": "Kapadokya turları Pazartesi, Perşembe ve Cumartesi günleri düzenlenmektedir.",
+     "days": "Pzt, Per",
+     "schedule": "Kapadokya turları Pazartesi ve Perşembe günleri düzenlenmektedir.",
      "desc": [
       "Sıcak hava balonuyla bulutlar arasında süzülün, antik peri bacalarında dolaşın ve unutulmaz 2 günlük rehberli turda yeraltı şehirlerini keşfedin."
      ],
@@ -1368,12 +1368,12 @@
        ],
        "excluded": [
         "Zirve Restaurant'ta kahvaltı",
-        "Turda öğle yemeği (yaklaşık 750 TL / kişi)",
+        "Turda öğle yemeği (1. gün – €20, 2. gün – €15)",
         "Sıcak hava balonu turu (opsiyonel, yalnızca rehberiniz üzerinden)",
-        "Jeep safari – €50",
+        "Jeep safari – €60",
         "Balon panoraması – €35",
         "Kızıl Vadi – €15",
-        "Türk Gecesi – €40",
+        "Türk Gecesi – €55",
         "Yemeklerde içecekler",
         "Tek kişilik oda ek ücreti – €15"
        ],
@@ -1405,9 +1405,9 @@
        "excluded": [
         "Sıcak hava balonu turu (opsiyonel, yalnızca rehberiniz üzerinden)",
         "Balon panoraması – €35",
-        "Jeep safari – €50",
+        "Jeep safari – €60",
         "Kızıl Vadi – €15",
-        "Türk Gecesi – €40",
+        "Türk Gecesi – €55",
         "Yemeklerde içecekler",
         "Kişisel harcamalar ve hediyelik eşyalar",
         "Tek kişilik oda ek ücreti – €15"
@@ -1770,8 +1770,8 @@
      "tagline": "З Аланії та Сіде до Каппадокії",
      "short": "Дводенний тур у Каппадокію з Аланьї та Сіде: повітряні кулі на світанку, «димарі фей», підземні міста та Гьореме — готель, харчування та досвідчений гід включені.",
      "duration": "2 дні / 1 ніч",
-     "days": "Пн, чт, сб",
-     "schedule": "Тури до Каппадокії організовуються в понеділок, четвер і суботу.",
+     "days": "Пн, чт",
+     "schedule": "Тури до Каппадокії організовуються в понеділок і четвер.",
      "desc": [
       "Ширяйте серед хмар на повітряній кулі, блукайте серед стародавніх скельних утворень та досліджуйте підземні міста під час незабутнього 2-денного туру."
      ],
@@ -1791,12 +1791,12 @@
        ],
        "excluded": [
         "Сніданок у ресторані Зірве",
-        "Обід у турі (прибл. 750 TL / особа)",
+        "Обід у турі (1-й день – €20, 2-й день – €15)",
         "Політ на повітряній кулі (опціонально, лише через гіда)",
-        "Джип-сафарі – €50",
+        "Джип-сафарі – €60",
         "Панорама куль – €35",
         "Червона долина – €15",
-        "Турецька ніч – €40",
+        "Турецька ніч – €55",
         "Напої під час їжі",
         "Доплата за одномісний номер – €15"
        ],
@@ -1828,9 +1828,9 @@
        "excluded": [
         "Політ на повітряній кулі (опціонально, лише через гіда)",
         "Панорама куль – €35",
-        "Джип-сафарі – €50",
+        "Джип-сафарі – €60",
         "Червона долина – €15",
-        "Турецька ніч – €40",
+        "Турецька ніч – €55",
         "Напої під час їжі",
         "Особисті витрати та сувеніри",
         "Доплата за одномісний номер – €15"
@@ -2193,8 +2193,8 @@
      "tagline": "Iz Alanje i Side-a do Kapadokije",
      "short": "Dvodnevna tura u Kapadokiju iz Alanje i Side: baloni na topli vazduh u zoru, vilinski dimnjaci, podzemni gradovi i Göreme — hotel, obroci i iskusni vodič uključeni.",
      "duration": "2 dana / 1 noć",
-     "days": "Pon, čet, sub",
-     "schedule": "Ture za Kapadokiju se organizuju ponedeljkom, četvrtkom i subotom.",
+     "days": "Pon, čet",
+     "schedule": "Ture za Kapadokiju se organizuju ponedeljkom i četvrtkom.",
      "desc": [
       "Letite iznad čarobnih dolina Kapadokije, otkrijte drevne podzemne gradove i istražite jedinstvene vilinske dimnjake na nezaboravnoj dvodnevnoj turi."
      ],
@@ -2214,12 +2214,12 @@
        ],
        "excluded": [
         "Doručak u restoranu Zirve",
-        "Ručak na turi (oko 750 TL / osoba)",
+        "Ručak na turi (1. dan – €20, 2. dan – €15)",
         "Let balonom na vreli vazduh (opciono, isključivo preko vodiča)",
-        "Džip safari – €50",
+        "Džip safari – €60",
         "Panorama balona – €35",
         "Crvena dolina – €15",
-        "Turska noć – €40",
+        "Turska noć – €55",
         "Pića uz obroke",
         "Doplata za jednokrevetnu sobu – €15"
        ],
@@ -2251,9 +2251,9 @@
        "excluded": [
         "Let balonom na vreli vazduh (opciono, isključivo preko vodiča)",
         "Panorama balona – €35",
-        "Džip safari – €50",
+        "Džip safari – €60",
         "Crvena dolina – €15",
-        "Turska noć – €40",
+        "Turska noć – €55",
         "Pića uz obroke",
         "Lični troškovi i suveniri",
         "Doplata za jednokrevetnu sobu – €15"
@@ -2616,8 +2616,8 @@
      "tagline": "从阿拉尼亚和锡德前往卡帕多奇亚",
      "short": "从阿拉尼亚和锡德出发的卡帕多奇亚两日游：日出热气球、精灵烟囱、地下城和格雷梅，含酒店、餐食和专业导游。",
      "duration": "2 天 1 晚",
-     "days": "周一、周四、周六",
-     "schedule": "卡帕多奇亚行程每周一、周四和周六出发。",
+     "days": "周一、周四",
+     "schedule": "卡帕多奇亚行程每周一和周四出发。",
      "desc": [
       "乘热气球在云端漂浮，漫步于古老的精灵烟囱之间，探索地下城，这是一次难忘的两日导游之旅。"
      ],
@@ -2637,12 +2637,12 @@
        ],
        "excluded": [
         "Zirve 餐厅早餐",
-        "行程中的午餐（约 750 里拉/人）",
+        "行程中的午餐（第 1 天 €20，第 2 天 €15）",
         "热气球飞行（可选，只能通过导游预订）",
-        "吉普车越野 – €50",
+        "吉普车越野 – €60",
         "热气球观景台 – €35",
         "红谷 – €15",
-        "土耳其之夜 – €40",
+        "土耳其之夜 – €55",
         "用餐时的饮品",
         "单人房差价 – €15"
        ],
@@ -2674,9 +2674,9 @@
        "excluded": [
         "热气球飞行（可选，只能通过导游预订）",
         "热气球观景台 – €35",
-        "吉普车越野 – €50",
+        "吉普车越野 – €60",
         "红谷 – €15",
-        "土耳其之夜 – €40",
+        "土耳其之夜 – €55",
         "用餐时的饮品",
         "个人消费和纪念品",
         "单人房差价 – €15"
@@ -3119,8 +3119,8 @@
      "tagline": "Cotton Castle & Ancient Hierapolis",
      "short": "Full-day guided tour from Alanya & Side to Pamukkale — the white travertine terraces, the ancient city of Hierapolis and Cleopatra's Antique Pool.",
      "duration": "Full day",
-     "days": "Every day",
-     "schedule": "Pamukkale tours run every day.",
+     "days": "Tue, Thu, Sun",
+     "schedule": "Pamukkale tours run on Tuesdays, Thursdays and Sundays.",
      "desc": [
       "Walk barefoot across dazzling white travertine terraces filled with turquoise thermal water, explore the ancient city of Hierapolis, and discover Cleopatra's Antique Pool — on a full-day guided tour from Alanya & Side."
      ],
@@ -3128,18 +3128,19 @@
       {
        "name": "Budget",
        "title": "Essential Tour",
-       "desc": "Transport, a guide, breakfast, dinner and insurance are included — pay only the entrance fee to Pamukkale & Hierapolis on-site at your own pace.",
+       "desc": "Transport, a guide, breakfast, lunch, dinner and insurance are included — pay only the entrance fee to Pamukkale & Hierapolis on-site at your own pace.",
        "note": "Entrance fees paid on-site",
        "included": [
         "Round-trip air-conditioned bus",
         "Professional EN / RUS / TUR guide",
         "Breakfast",
-        "Dinner",
+        "Lunch & dinner (Open Buffet)",
         "Travel insurance"
        ],
        "excluded": [
-        "Entrance fees to Pamukkale & Hierapolis",
+        "Entrance fees to Pamukkale & Hierapolis (approx. €30 per person, on site)",
         "Cleopatra's Antique Pool swim (€15 per person, on-site)",
+        "Paragliding over Pamukkale (optional, approx. €100)",
         "Drinks, personal expenses and souvenirs"
        ],
        "bring": [
@@ -3169,6 +3170,7 @@
        ],
        "excluded": [
         "Cleopatra's Antique Pool swim (€15 per person, on-site)",
+        "Paragliding over Pamukkale (optional, approx. €100)",
         "Drinks, personal expenses and souvenirs"
        ],
        "bring": [
@@ -3197,6 +3199,10 @@
         },
         {
          "mark": "03",
+         "name": "Lake Salda — the \"Turkish Maldives\" (photo stop)"
+        },
+        {
+         "mark": "04",
          "name": "The white travertine terraces of Pamukkale",
          "info": {
           "title": "The White Travertine Terraces",
@@ -3211,7 +3217,7 @@
          }
         },
         {
-         "mark": "04",
+         "mark": "05",
          "name": "Hierapolis Ancient City & Roman theatre",
          "info": {
           "title": "Hierapolis Ancient City",
@@ -3226,7 +3232,7 @@
          }
         },
         {
-         "mark": "05",
+         "mark": "06",
          "name": "Cleopatra's Antique Pool (optional swim)",
          "info": {
           "title": "Cleopatra's Antique Pool",
@@ -3241,15 +3247,19 @@
          }
         },
         {
-         "mark": "06",
+         "mark": "07",
          "name": "Lunch (Open Buffet)"
         },
         {
-         "mark": "07",
+         "mark": "08",
          "name": "Free time & photo stops"
         },
         {
-         "mark": "08",
+         "mark": "09",
+         "name": "Stops at an onyx workshop and a local wine shop"
+        },
+        {
+         "mark": "10",
          "name": "Return to Alanya / Side"
         }
        ]
@@ -3262,7 +3272,7 @@
       },
       {
        "q": "Where and when will I be picked up?",
-       "a": "We offer free hotel pickup from Alanya and Side (and nearby resorts). Because Pamukkale is a few hours away, pickup is early — typically between 02:00 and 04:00, depending on your hotel. Your exact time is confirmed via WhatsApp, Viber, Telegram or MAX the evening before."
+       "a": "We offer free hotel pickup from Alanya and Side (and nearby resorts). Because Pamukkale is a few hours away, pickup is early — typically between 01:45 and 05:00, depending on your hotel. Your exact time is confirmed via WhatsApp, Viber, Telegram or MAX the evening before."
       },
       {
        "q": "What should I bring on the tour?",
@@ -3320,8 +3330,8 @@
      "tagline": "Хлопковый замок и древний Иераполис",
      "short": "Однодневный тур с гидом из Аланьи и Сиде в Памуккале — белоснежные травертиновые террасы, древний город Иераполис и античный бассейн Клеопатры.",
      "duration": "Весь день",
-     "days": "Каждый день",
-     "schedule": "Туры в Памуккале проходят каждый день.",
+     "days": "Вт, чт, вс",
+     "schedule": "Туры в Памуккале проходят по вторникам, четвергам и воскресеньям.",
      "desc": [
       "Пройдите босиком по ослепительно белым травертиновым террасам с бирюзовой термальной водой, исследуйте древний город Иераполис и откройте для себя античный бассейн Клеопатры — в однодневном туре с гидом из Аланьи и Сиде."
      ],
@@ -3329,18 +3339,19 @@
       {
        "name": "Бюджет",
        "title": "Базовый тур",
-       "desc": "Транспорт, гид, завтрак, ужин и страховка включены — оплачиваете только вход в Памуккале и Иераполис на месте.",
+       "desc": "Транспорт, гид, завтрак, обед, ужин и страховка включены — оплачиваете только вход в Памуккале и Иераполис на месте.",
        "note": "Входные билеты оплачиваются на месте",
        "included": [
         "Автобус с кондиционером (туда-обратно)",
         "Профессиональный гид (EN / RU / TR)",
         "Завтрак",
-        "Ужин",
+        "Обед и ужин (шведский стол)",
         "Страховка"
        ],
        "excluded": [
-        "Входные билеты в Памуккале и Иераполис",
+        "Входные билеты в Памуккале и Иераполис (около €30 с человека, на месте)",
         "Купание в бассейне Клеопатры (€15 с человека, на месте)",
+        "Полёт на параплане над Памуккале (по желанию, около €100)",
         "Напитки, личные расходы и сувениры"
        ],
        "bring": [
@@ -3370,6 +3381,7 @@
        ],
        "excluded": [
         "Купание в бассейне Клеопатры (€15 с человека, на месте)",
+        "Полёт на параплане над Памуккале (по желанию, около €100)",
         "Напитки, личные расходы и сувениры"
        ],
        "bring": [
@@ -3398,6 +3410,10 @@
         },
         {
          "mark": "03",
+         "name": "Озеро Салда — «турецкие Мальдивы» (фотостоп)"
+        },
+        {
+         "mark": "04",
          "name": "Белые травертиновые террасы Памуккале",
          "info": {
           "title": "Белые травертиновые террасы",
@@ -3412,7 +3428,7 @@
          }
         },
         {
-         "mark": "04",
+         "mark": "05",
          "name": "Древний город Иераполис и римский театр",
          "info": {
           "title": "Древний город Иераполис",
@@ -3427,7 +3443,7 @@
          }
         },
         {
-         "mark": "05",
+         "mark": "06",
          "name": "Античный бассейн Клеопатры (купание по желанию)",
          "info": {
           "title": "Античный бассейн Клеопатры",
@@ -3442,15 +3458,19 @@
          }
         },
         {
-         "mark": "06",
+         "mark": "07",
          "name": "Обед (шведский стол)"
         },
         {
-         "mark": "07",
+         "mark": "08",
          "name": "Свободное время и фотопаузы"
         },
         {
-         "mark": "08",
+         "mark": "09",
+         "name": "Остановки в мастерской оникса и местном винном магазине"
+        },
+        {
+         "mark": "10",
          "name": "Возвращение в Аланью / Сиде"
         }
        ]
@@ -3463,7 +3483,7 @@
       },
       {
        "q": "Где и когда меня заберут?",
-       "a": "Мы предлагаем бесплатный трансфер от отелей Аланьи и Сиде (и соседних курортов). Памуккале находится в нескольких часах пути, поэтому выезд ранний — обычно с 02:00 до 04:00, в зависимости от отеля. Точное время подтверждаем в WhatsApp, Viber, Telegram или MAX накануне вечером."
+       "a": "Мы предлагаем бесплатный трансфер от отелей Аланьи и Сиде (и соседних курортов). Памуккале находится в нескольких часах пути, поэтому выезд ранний — обычно с 01:45 до 05:00, в зависимости от отеля. Точное время подтверждаем в WhatsApp, Viber, Telegram или MAX накануне вечером."
       },
       {
        "q": "Что взять с собой в тур?",
@@ -3521,8 +3541,8 @@
      "tagline": "Baumwollburg & antikes Hierapolis",
      "short": "Ganztägige geführte Tour ab Alanya und Side nach Pamukkale — die weißen Sinterterrassen, das antike Hierapolis und der Antike Pool der Kleopatra.",
      "duration": "Ganztags",
-     "days": "Täglich",
-     "schedule": "Pamukkale-Touren finden täglich statt.",
+     "days": "Di, Do, So",
+     "schedule": "Pamukkale-Touren finden dienstags, donnerstags und sonntags statt.",
      "desc": [
       "Spazieren Sie barfuß über strahlend weiße Sinterterrassen mit türkisem Thermalwasser, erkunden Sie die antike Stadt Hierapolis und entdecken Sie den Antiken Pool der Kleopatra — auf einer ganztägigen geführten Tour ab Alanya & Side."
      ],
@@ -3530,18 +3550,19 @@
       {
        "name": "Budget",
        "title": "Essential-Tour",
-       "desc": "Transport, Guide, Frühstück, Abendessen und Versicherung sind inklusive — zahlen Sie nur den Eintritt für Pamukkale & Hierapolis vor Ort.",
+       "desc": "Transport, Guide, Frühstück, Mittagessen, Abendessen und Versicherung sind inklusive — zahlen Sie nur den Eintritt für Pamukkale & Hierapolis vor Ort.",
        "note": "Eintritte vor Ort zu zahlen",
        "included": [
         "Klimatisierter Bus (Hin- und Rückfahrt)",
         "Professioneller Guide (EN / RU / TR)",
         "Frühstück",
-        "Abendessen",
+        "Mittag- & Abendessen (Buffet)",
         "Reiseversicherung"
        ],
        "excluded": [
-        "Eintritte für Pamukkale & Hierapolis",
+        "Eintritte für Pamukkale & Hierapolis (ca. €30 pro Person, vor Ort)",
         "Baden im Antiken Pool der Kleopatra (€15 p. P., vor Ort)",
+        "Paragliding über Pamukkale (optional, ca. €100)",
         "Getränke, persönliche Ausgaben und Souvenirs"
        ],
        "bring": [
@@ -3571,6 +3592,7 @@
        ],
        "excluded": [
         "Baden im Antiken Pool der Kleopatra (€15 p. P., vor Ort)",
+        "Paragliding über Pamukkale (optional, ca. €100)",
         "Getränke, persönliche Ausgaben und Souvenirs"
        ],
        "bring": [
@@ -3599,6 +3621,10 @@
         },
         {
          "mark": "03",
+         "name": "Salda-See — die „türkischen Malediven“ (Fotostopp)"
+        },
+        {
+         "mark": "04",
          "name": "Die weißen Sinterterrassen von Pamukkale",
          "info": {
           "title": "Die weißen Sinterterrassen",
@@ -3613,7 +3639,7 @@
          }
         },
         {
-         "mark": "04",
+         "mark": "05",
          "name": "Antike Stadt Hierapolis & römisches Theater",
          "info": {
           "title": "Antike Stadt Hierapolis",
@@ -3628,7 +3654,7 @@
          }
         },
         {
-         "mark": "05",
+         "mark": "06",
          "name": "Antiker Pool der Kleopatra (Baden optional)",
          "info": {
           "title": "Antiker Pool der Kleopatra",
@@ -3643,15 +3669,19 @@
          }
         },
         {
-         "mark": "06",
+         "mark": "07",
          "name": "Mittagessen (Buffet)"
         },
         {
-         "mark": "07",
+         "mark": "08",
          "name": "Freizeit & Fotostopps"
         },
         {
-         "mark": "08",
+         "mark": "09",
+         "name": "Stopps in einer Onyx-Werkstatt und einem lokalen Weinladen"
+        },
+        {
+         "mark": "10",
          "name": "Rückkehr nach Alanya / Side"
         }
        ]
@@ -3664,7 +3694,7 @@
       },
       {
        "q": "Wo und wann werde ich abgeholt?",
-       "a": "Wir bieten kostenlose Abholung von Hotels in Alanya und Side (und Umgebung). Da Pamukkale einige Stunden entfernt ist, erfolgt die Abholung früh — meist zwischen 02:00 und 04:00 Uhr, je nach Hotel. Ihre genaue Zeit bestätigen wir am Vorabend per WhatsApp, Viber, Telegram oder MAX."
+       "a": "Wir bieten kostenlose Abholung von Hotels in Alanya und Side (und Umgebung). Da Pamukkale einige Stunden entfernt ist, erfolgt die Abholung früh — meist zwischen 01:45 und 05:00 Uhr, je nach Hotel. Ihre genaue Zeit bestätigen wir am Vorabend per WhatsApp, Viber, Telegram oder MAX."
       },
       {
        "q": "Was soll ich zur Tour mitbringen?",
@@ -3722,8 +3752,8 @@
      "tagline": "Pamuk Kalesi & Antik Hierapolis",
      "short": "Alanya ve Side'den Pamukkale'ye tam günlük rehberli tur — beyaz traverten terasları, antik Hierapolis kenti ve Kleopatra Antik Havuzu.",
      "duration": "Tam gün",
-     "days": "Her gün",
-     "schedule": "Pamukkale turları her gün düzenlenir.",
+     "days": "Sal, Per, Paz",
+     "schedule": "Pamukkale turları Salı, Perşembe ve Pazar günleri düzenlenir.",
      "desc": [
       "Turkuaz termal suyla dolu göz kamaştırıcı beyaz travertenlerde yalınayak yürüyün, antik Hierapolis kentini keşfedin ve Kleopatra Antik Havuzu'nu görün — Alanya ve Side'den tam günlük rehberli turda."
      ],
@@ -3731,18 +3761,19 @@
       {
        "name": "Bütçe",
        "title": "Temel Tur",
-       "desc": "Ulaşım, rehber, kahvaltı, akşam yemeği ve sigorta dahildir — yalnızca Pamukkale ve Hierapolis giriş ücretini yerinde ödersiniz.",
+       "desc": "Ulaşım, rehber, kahvaltı, öğle yemeği, akşam yemeği ve sigorta dahildir — yalnızca Pamukkale ve Hierapolis giriş ücretini yerinde ödersiniz.",
        "note": "Giriş ücretleri yerinde ödenir",
        "included": [
         "Klimalı otobüs (gidiş-dönüş)",
         "Profesyonel EN / RUS / TUR rehber",
         "Kahvaltı",
-        "Akşam yemeği",
+        "Öğle ve akşam yemeği (açık büfe)",
         "Seyahat sigortası"
        ],
        "excluded": [
-        "Pamukkale ve Hierapolis giriş ücretleri",
+        "Pamukkale ve Hierapolis giriş ücretleri (kişi başı yaklaşık €30, yerinde)",
         "Kleopatra Antik Havuzu'nda yüzme (kişi başı €15, yerinde)",
+        "Pamukkale üzerinde yamaç paraşütü (isteğe bağlı, yaklaşık €100)",
         "İçecekler, kişisel harcamalar ve hediyelikler"
        ],
        "bring": [
@@ -3772,6 +3803,7 @@
        ],
        "excluded": [
         "Kleopatra Antik Havuzu'nda yüzme (kişi başı €15, yerinde)",
+        "Pamukkale üzerinde yamaç paraşütü (isteğe bağlı, yaklaşık €100)",
         "İçecekler, kişisel harcamalar ve hediyelikler"
        ],
        "bring": [
@@ -3800,6 +3832,10 @@
         },
         {
          "mark": "03",
+         "name": "Salda Gölü — \"Türkiye'nin Maldivleri\" (fotoğraf molası)"
+        },
+        {
+         "mark": "04",
          "name": "Pamukkale'nin beyaz travertenleri",
          "info": {
           "title": "Beyaz Traverten Teraslar",
@@ -3814,7 +3850,7 @@
          }
         },
         {
-         "mark": "04",
+         "mark": "05",
          "name": "Hierapolis Antik Kenti & Roma tiyatrosu",
          "info": {
           "title": "Hierapolis Antik Kenti",
@@ -3829,7 +3865,7 @@
          }
         },
         {
-         "mark": "05",
+         "mark": "06",
          "name": "Kleopatra Antik Havuzu (isteğe bağlı yüzme)",
          "info": {
           "title": "Kleopatra Antik Havuzu",
@@ -3844,15 +3880,19 @@
          }
         },
         {
-         "mark": "06",
+         "mark": "07",
          "name": "Öğle yemeği (açık büfe)"
         },
         {
-         "mark": "07",
+         "mark": "08",
          "name": "Serbest zaman & fotoğraf molaları"
         },
         {
-         "mark": "08",
+         "mark": "09",
+         "name": "Oniks atölyesi ve yerel şarap dükkânı molaları"
+        },
+        {
+         "mark": "10",
          "name": "Alanya / Side'ye dönüş"
         }
        ]
@@ -3865,7 +3905,7 @@
       },
       {
        "q": "Nereden ve ne zaman alınacağım?",
-       "a": "Alanya ve Side (ve çevre tatil bölgeleri) otellerinden ücretsiz alış sunuyoruz. Pamukkale birkaç saat uzakta olduğundan alış erkendir — otelinize göre genellikle 02:00–04:00 arası. Kesin saatiniz bir önceki akşam WhatsApp, Viber, Telegram veya MAX'ten onaylanır."
+       "a": "Alanya ve Side (ve çevre tatil bölgeleri) otellerinden ücretsiz alış sunuyoruz. Pamukkale birkaç saat uzakta olduğundan alış erkendir — otelinize göre genellikle 01:45–05:00 arası. Kesin saatiniz bir önceki akşam WhatsApp, Viber, Telegram veya MAX'ten onaylanır."
       },
       {
        "q": "Tura ne getirmeliyim?",
@@ -3923,8 +3963,8 @@
      "tagline": "Бавовняний замок і стародавній Ієраполіс",
      "short": "Одноденний тур із гідом з Аланьї та Сіде у Памуккале — білі травертинові тераси, стародавнє місто Ієраполіс та античний басейн Клеопатри.",
      "duration": "Цілий день",
-     "days": "Щодня",
-     "schedule": "Тури в Памуккале проходять щодня.",
+     "days": "Вт, чт, нд",
+     "schedule": "Тури в Памуккале проходять у вівторок, четвер і неділю.",
      "desc": [
       "Пройдіться босоніж сліпучо-білими травертиновими терасами з бірюзовою термальною водою, дослідіть стародавнє місто Ієраполіс і відкрийте для себе античний басейн Клеопатри — в одноденному турі з гідом з Аланьї та Сіде."
      ],
@@ -3932,18 +3972,19 @@
       {
        "name": "Бюджет",
        "title": "Базовий тур",
-       "desc": "Транспорт, гід, сніданок, вечеря і страховка включені — оплачуєте лише вхід до Памуккале та Ієраполіса на місці.",
+       "desc": "Транспорт, гід, сніданок, обід, вечеря і страховка включені — оплачуєте лише вхід до Памуккале та Ієраполіса на місці.",
        "note": "Вхідні квитки оплачуються на місці",
        "included": [
         "Автобус з кондиціонером (туди й назад)",
         "Професійний гід (EN / RU / TR)",
         "Сніданок",
-        "Вечеря",
+        "Обід і вечеря (шведський стіл)",
         "Страхування"
        ],
        "excluded": [
-        "Вхідні квитки до Памуккале та Ієраполіса",
+        "Вхідні квитки до Памуккале та Ієраполіса (близько €30 з особи, на місці)",
         "Купання в басейні Клеопатри (€15 з особи, на місці)",
+        "Політ на параплані над Памуккале (за бажанням, близько €100)",
         "Напої, особисті витрати та сувеніри"
        ],
        "bring": [
@@ -3973,6 +4014,7 @@
        ],
        "excluded": [
         "Купання в басейні Клеопатри (€15 з особи, на місці)",
+        "Політ на параплані над Памуккале (за бажанням, близько €100)",
         "Напої, особисті витрати та сувеніри"
        ],
        "bring": [
@@ -4001,6 +4043,10 @@
         },
         {
          "mark": "03",
+         "name": "Озеро Салда — «турецькі Мальдіви» (фотостоп)"
+        },
+        {
+         "mark": "04",
          "name": "Білі травертинові тераси Памуккале",
          "info": {
           "title": "Білі травертинові тераси",
@@ -4015,7 +4061,7 @@
          }
         },
         {
-         "mark": "04",
+         "mark": "05",
          "name": "Стародавнє місто Ієраполіс і римський театр",
          "info": {
           "title": "Стародавнє місто Ієраполіс",
@@ -4030,7 +4076,7 @@
          }
         },
         {
-         "mark": "05",
+         "mark": "06",
          "name": "Античний басейн Клеопатри (купання за бажанням)",
          "info": {
           "title": "Античний басейн Клеопатри",
@@ -4045,15 +4091,19 @@
          }
         },
         {
-         "mark": "06",
+         "mark": "07",
          "name": "Обід (шведський стіл)"
         },
         {
-         "mark": "07",
+         "mark": "08",
          "name": "Вільний час і фотопаузи"
         },
         {
-         "mark": "08",
+         "mark": "09",
+         "name": "Зупинки в майстерні онікса та місцевій винній крамниці"
+        },
+        {
+         "mark": "10",
          "name": "Повернення до Аланьї / Сіде"
         }
        ]
@@ -4066,7 +4116,7 @@
       },
       {
        "q": "Де і коли мене заберуть?",
-       "a": "Ми пропонуємо безкоштовний трансфер від готелів Аланьї та Сіде (і сусідніх курортів). Памуккале за кілька годин їзди, тож виїзд ранній — зазвичай з 02:00 до 04:00, залежно від готелю. Точний час підтверджуємо у WhatsApp, Viber, Telegram або MAX напередодні ввечері."
+       "a": "Ми пропонуємо безкоштовний трансфер від готелів Аланьї та Сіде (і сусідніх курортів). Памуккале за кілька годин їзди, тож виїзд ранній — зазвичай з 01:45 до 05:00, залежно від готелю. Точний час підтверджуємо у WhatsApp, Viber, Telegram або MAX напередодні ввечері."
       },
       {
        "q": "Що взяти із собою в тур?",
@@ -4124,8 +4174,8 @@
      "tagline": "Pamučni zamak i antički Hijerapolis",
      "short": "Celodnevna tura sa vodičem iz Alanje i Side u Pamukkale — bele travertinske terase, antički grad Hijerapolis i Kleopatrin antički bazen.",
      "duration": "Celodnevna",
-     "days": "Svakog dana",
-     "schedule": "Ture za Pamukkale se organizuju svakog dana.",
+     "days": "Uto, čet, ned",
+     "schedule": "Ture za Pamukkale se organizuju utorkom, četvrtkom i nedeljom.",
      "desc": [
       "Prošetajte bosi blistavo belim travertinskim terasama punim tirkizne termalne vode, istražite antički grad Hijerapolis i otkrijte Kleopatrin antički bazen — na celodnevnoj turi sa vodičem iz Alanje i Side-a."
      ],
@@ -4133,18 +4183,19 @@
       {
        "name": "Budžet",
        "title": "Osnovna tura",
-       "desc": "Prevoz, vodič, doručak, večera i osiguranje su uključeni — plaćate samo ulaz u Pamukkale i Hijerapolis na licu mesta.",
+       "desc": "Prevoz, vodič, doručak, ručak, večera i osiguranje su uključeni — plaćate samo ulaz u Pamukkale i Hijerapolis na licu mesta.",
        "note": "Ulaznice se plaćaju na licu mesta",
        "included": [
         "Klimatizovani autobus (u oba pravca)",
         "Profesionalni vodič (EN / RU / TR)",
         "Doručak",
-        "Večera",
+        "Ručak i večera (švedski sto)",
         "Putno osiguranje"
        ],
        "excluded": [
-        "Ulaznice za Pamukkale i Hijerapolis",
+        "Ulaznice za Pamukkale i Hijerapolis (oko €30 po osobi, na licu mesta)",
         "Kupanje u Kleopatrinom bazenu (€15 po osobi, na licu mesta)",
+        "Paraglajding iznad Pamukkale (opciono, oko €100)",
         "Pića, lični troškovi i suveniri"
        ],
        "bring": [
@@ -4174,6 +4225,7 @@
        ],
        "excluded": [
         "Kupanje u Kleopatrinom bazenu (€15 po osobi, na licu mesta)",
+        "Paraglajding iznad Pamukkale (opciono, oko €100)",
         "Pića, lični troškovi i suveniri"
        ],
        "bring": [
@@ -4202,6 +4254,10 @@
         },
         {
          "mark": "03",
+         "name": "Jezero Salda — „turski Maldivi“ (foto-pauza)"
+        },
+        {
+         "mark": "04",
          "name": "Bele travertinske terase Pamukkale",
          "info": {
           "title": "Bele travertinske terase",
@@ -4216,7 +4272,7 @@
          }
         },
         {
-         "mark": "04",
+         "mark": "05",
          "name": "Antički grad Hijerapolis i rimsko pozorište",
          "info": {
           "title": "Antički grad Hijerapolis",
@@ -4231,7 +4287,7 @@
          }
         },
         {
-         "mark": "05",
+         "mark": "06",
          "name": "Kleopatrin antički bazen (kupanje opciono)",
          "info": {
           "title": "Kleopatrin antički bazen",
@@ -4246,15 +4302,19 @@
          }
         },
         {
-         "mark": "06",
+         "mark": "07",
          "name": "Ručak (švedski sto)"
         },
         {
-         "mark": "07",
+         "mark": "08",
          "name": "Slobodno vreme i foto-pauze"
         },
         {
-         "mark": "08",
+         "mark": "09",
+         "name": "Pauze u radionici oniksa i lokalnoj vinoteci"
+        },
+        {
+         "mark": "10",
          "name": "Povratak u Alanju / Side"
         }
        ]
@@ -4267,7 +4327,7 @@
       },
       {
        "q": "Gde i kada me preuzimaju?",
-       "a": "Nudimo besplatno preuzimanje iz hotela u Alanji i Sideu (i okolnim mestima). Pošto je Pamukkale nekoliko sati daleko, polazak je rani — obično između 02:00 i 04:00, zavisno od hotela. Tačno vreme potvrđujemo preko WhatsApp-a, Viber-a, Telegram-a ili MAX-a uveče pre ture."
+       "a": "Nudimo besplatno preuzimanje iz hotela u Alanji i Sideu (i okolnim mestima). Pošto je Pamukkale nekoliko sati daleko, polazak je rani — obično između 01:45 i 05:00, zavisno od hotela. Tačno vreme potvrđujemo preko WhatsApp-a, Viber-a, Telegram-a ili MAX-a uveče pre ture."
       },
       {
        "q": "Šta da ponesem na turu?",
@@ -4325,8 +4385,8 @@
      "tagline": "棉花堡与希拉波利斯古城",
      "short": "从阿拉尼亚和锡德出发的棉花堡一日导游团：白色石灰华梯田、希拉波利斯古城和埃及艳后古泳池。",
      "duration": "全天",
-     "days": "每天",
-     "schedule": "棉花堡行程每天出发。",
+     "days": "周二、周四、周日",
+     "schedule": "棉花堡行程每周二、周四和周日出发。",
      "desc": [
       "赤脚走过盛满碧蓝温泉水的耀眼白色石灰华梯田，探索希拉波利斯古城，发现埃及艳后古泳池，这是一次从阿拉尼亚和锡德出发的全天导游之旅。"
      ],
@@ -4334,18 +4394,19 @@
       {
        "name": "经济",
        "title": "基础行程",
-       "desc": "含交通、导游、早餐、晚餐和保险，只需在现场按自己的节奏支付棉花堡和希拉波利斯门票。",
+       "desc": "含交通、导游、早餐、午餐、晚餐和保险，只需在现场按自己的节奏支付棉花堡和希拉波利斯门票。",
        "note": "门票现场支付",
        "included": [
         "空调大巴往返",
         "专业导游（英语/俄语/土耳其语）",
         "早餐",
-        "晚餐",
+        "午餐和晚餐（自助餐）",
         "旅游保险"
        ],
        "excluded": [
-        "棉花堡和希拉波利斯门票",
+        "棉花堡和希拉波利斯门票（约 €30/人，现场支付）",
         "埃及艳后古泳池游泳（每人 €15，现场支付）",
+        "棉花堡滑翔伞（可选，约 €100）",
         "饮品、个人消费和纪念品"
        ],
        "bring": [
@@ -4375,6 +4436,7 @@
        ],
        "excluded": [
         "埃及艳后古泳池游泳（每人 €15，现场支付）",
+        "棉花堡滑翔伞（可选，约 €100）",
         "饮品、个人消费和纪念品"
        ],
        "bring": [
@@ -4403,6 +4465,10 @@
         },
         {
          "mark": "03",
+         "name": "萨尔达湖——“土耳其的马尔代夫”（拍照停留）"
+        },
+        {
+         "mark": "04",
          "name": "棉花堡白色石灰华梯田",
          "info": {
           "title": "白色石灰华梯田",
@@ -4417,7 +4483,7 @@
          }
         },
         {
-         "mark": "04",
+         "mark": "05",
          "name": "希拉波利斯古城和罗马剧场",
          "info": {
           "title": "希拉波利斯古城",
@@ -4432,7 +4498,7 @@
          }
         },
         {
-         "mark": "05",
+         "mark": "06",
          "name": "埃及艳后古泳池（可选游泳）",
          "info": {
           "title": "埃及艳后古泳池",
@@ -4447,15 +4513,19 @@
          }
         },
         {
-         "mark": "06",
+         "mark": "07",
          "name": "午餐（自助餐）"
         },
         {
-         "mark": "07",
+         "mark": "08",
          "name": "自由活动和拍照"
         },
         {
-         "mark": "08",
+         "mark": "09",
+         "name": "参观缟玛瑙工坊和当地葡萄酒商店"
+        },
+        {
+         "mark": "10",
          "name": "返回阿拉尼亚 / 锡德"
         }
        ]
@@ -4468,7 +4538,7 @@
       },
       {
        "q": "在哪里、什么时候接人？",
-       "a": "我们提供阿拉尼亚和锡德（及附近度假区）的免费酒店接送。由于棉花堡距离几个小时车程，接人时间较早，通常在 02:00 至 04:00 之间，视酒店而定。具体时间会在前一天晚上通过微信、WhatsApp、Viber、Telegram 或 MAX 确认。"
+       "a": "我们提供阿拉尼亚和锡德（及附近度假区）的免费酒店接送。由于棉花堡距离几个小时车程，接人时间较早，通常在 01:45 至 05:00 之间，视酒店而定。具体时间会在前一天晚上通过微信、WhatsApp、Viber、Telegram 或 MAX 确认。"
       },
       {
        "q": "行程需要带什么？",
@@ -4548,8 +4618,8 @@
      "adult": 55,
      "child": 28,
      "ages": [
-      "11+",
-      "4–10",
+      "8+",
+      "4–7",
       "0–3"
      ]
     },
@@ -4558,8 +4628,8 @@
      "adult": 80,
      "child": 40,
      "ages": [
-      "11+",
-      "4–10",
+      "8+",
+      "4–7",
       "0–3"
      ]
     }
@@ -4571,8 +4641,8 @@
      "tagline": "Ancient Lycia & the Sunken City",
      "short": "Full-day guided tour from Alanya & Side to St. Nicholas Church in Demre, the ancient rock-cut tombs and theatre of Myra, and a boat cruise over the sunken city of Kekova.",
      "duration": "Full day",
-     "days": "Wed, Sun",
-     "schedule": "Demre · Myra · Kekova tours are organized on Wednesdays and Sundays.",
+     "days": "Sun",
+     "schedule": "Demre · Myra · Kekova tours are organized on Sundays.",
      "desc": [
       "Cruise over the Sunken City of Kekova, explore Lycian rock tombs and the Roman theatre at Myra, and visit the church of St. Nicholas — the real Santa Claus — on a full-day guided tour."
      ],
@@ -4590,7 +4660,7 @@
         "Travel insurance"
        ],
        "excluded": [
-        "Entrance fees to Myra & St. Nicholas Church",
+        "Entrance fees to Myra & St. Nicholas Church (Myra €13, St. Nicholas Church €17)",
         "Drinks at lunch",
         "Personal expenses and souvenirs"
        ],
@@ -4732,7 +4802,7 @@
       },
       {
        "q": "Where and when will I be picked up?",
-       "a": "We offer free hotel pickup from Alanya and Side (and nearby hotels). Pickup times are typically between 07:00–08:00, depending on your hotel's location. Your exact pickup time will be confirmed via WhatsApp, Viber, Telegram or MAX the evening before the tour."
+       "a": "We offer free hotel pickup from Alanya and Side (and nearby hotels). Pickup times are typically between 01:45–05:00, depending on your hotel's location. Your exact pickup time will be confirmed via WhatsApp, Viber, Telegram or MAX the evening before the tour."
       },
       {
        "q": "What should I bring on the tour?",
@@ -4798,8 +4868,8 @@
      "tagline": "Древняя Ликия и Затонувший город",
      "short": "Однодневный тур с гидом из Аланьи и Сиде: церковь Святого Николая в Демре, древние скальные гробницы и театр Миры, круиз над затонувшим городом Кекова.",
      "duration": "Весь день",
-     "days": "Ср, вс",
-     "schedule": "Туры Демре · Мира · Кекова проводятся по средам и воскресеньям.",
+     "days": "Вс",
+     "schedule": "Туры Демре · Мира · Кекова проводятся по воскресеньям.",
      "desc": [
       "Круиз над Затонувшим городом Кекова, ликийские скальные гробницы и римский театр в Мире, церковь Святого Николая — настоящего Санта-Клауса — в однодневном туре."
      ],
@@ -4817,7 +4887,7 @@
         "Туристическая страховка"
        ],
        "excluded": [
-        "Входные билеты в Миру и церковь Св. Николая",
+        "Входные билеты в Миру и церковь Св. Николая (Мира €13, церковь Св. Николая €17)",
         "Напитки за обедом",
         "Личные расходы и сувениры"
        ],
@@ -4959,7 +5029,7 @@
       },
       {
        "q": "Где и когда меня заберут?",
-       "a": "Мы предлагаем бесплатный трансфер от отелей Аланьи, Сиде и близлежащих курортов. Время выезда обычно с 03:00 до 05:00, в зависимости от расположения вашего отеля. Точное время будет подтверждено через WhatsApp, Viber, Telegram или MAX вечером накануне тура."
+       "a": "Мы предлагаем бесплатный трансфер от отелей Аланьи, Сиде и близлежащих курортов. Время выезда обычно с 01:45 до 05:00, в зависимости от расположения вашего отеля. Точное время будет подтверждено через WhatsApp, Viber, Telegram или MAX вечером накануне тура."
       },
       {
        "q": "Что взять с собой на тур?",
@@ -5025,8 +5095,8 @@
      "tagline": "Antikes Lykien & die versunkene Stadt",
      "short": "Ganztägige geführte Tour ab Alanya und Side zur Nikolauskirche in Demre, zu den antiken Felsengräbern und dem Theater von Myra sowie mit einer Bootsfahrt über die versunkene Stadt Kekova.",
      "duration": "Ganztags",
-     "days": "Mi, So",
-     "schedule": "Demre · Myra · Kekova Touren werden mittwochs und sonntags organisiert.",
+     "days": "So",
+     "schedule": "Demre · Myra · Kekova Touren werden sonntags organisiert.",
      "desc": [
       "Fahren Sie über die versunkene Stadt Kekova, erkunden Sie lykische Felsgräber und besuchen Sie die Kirche des Hl. Nikolaus."
      ],
@@ -5044,7 +5114,7 @@
         "Reiseversicherung"
        ],
        "excluded": [
-        "Eintrittsgelder für Myra & St.-Nikolaus-Kirche",
+        "Eintrittsgelder für Myra & St.-Nikolaus-Kirche (Myra €13, St.-Nikolaus-Kirche €17)",
         "Getränke beim Mittagessen",
         "Persönliche Ausgaben und Souvenirs"
        ],
@@ -5186,7 +5256,7 @@
       },
       {
        "q": "Wo und wann werde ich abgeholt?",
-       "a": "Wir bieten kostenlose Hotelabholung von Alanya und Side (und umliegenden Hotels). Die Abholzeiten liegen je nach Lage Ihres Hotels in der Regel zwischen 03:00 und 05:00 Uhr. Ihre genaue Abholzeit wird am Abend vor der Tour über WhatsApp, Viber, Telegram oder MAX bestätigt."
+       "a": "Wir bieten kostenlose Hotelabholung von Alanya und Side (und umliegenden Hotels). Die Abholzeiten liegen je nach Lage Ihres Hotels in der Regel zwischen 01:45 und 05:00 Uhr. Ihre genaue Abholzeit wird am Abend vor der Tour über WhatsApp, Viber, Telegram oder MAX bestätigt."
       },
       {
        "q": "Was sollte ich auf die Tour mitbringen?",
@@ -5252,8 +5322,8 @@
      "tagline": "Antik Likya ve Batık Şehir",
      "short": "Alanya ve Side'den tam günlük rehberli tur: Demre'deki Aziz Nikolaos Kilisesi, Myra'nın antik kaya mezarları ve tiyatrosu, Kekova batık şehri üzerinde tekne turu.",
      "duration": "Tam gün",
-     "days": "Çar, Paz",
-     "schedule": "Demre · Myra · Kekova turları Çarşamba ve Pazar günleri düzenlenir.",
+     "days": "Paz",
+     "schedule": "Demre · Myra · Kekova turları Pazar günleri düzenlenir.",
      "desc": [
       "Kekova'nın Batık Şehri üzerinde tekne turu, Myra'daki Likya kaya mezarları ve Roma tiyatrosu ve gerçek Noel Baba'nın kilisesi Aziz Nikolaos — tam günlük rehberli tur."
      ],
@@ -5271,7 +5341,7 @@
         "Seyahat sigortası"
        ],
        "excluded": [
-        "Myra ve Aziz Nikolaos Kilisesi giriş ücretleri",
+        "Myra ve Aziz Nikolaos Kilisesi giriş ücretleri (Myra €13, Aziz Nikolaos Kilisesi €17)",
         "Öğle yemeğinde içecekler",
         "Kişisel harcamalar ve hediyelik eşyalar"
        ],
@@ -5413,7 +5483,7 @@
       },
       {
        "q": "Beni nereden ve ne zaman alacaksınız?",
-       "a": "Alanya ve Side (ve yakın oteller) için ücretsiz otel transferi sunuyoruz. Alış saatleri genellikle otelinizin konumuna bağlı olarak 03:00–05:00 arasındadır. Kesin alış saatiniz, tur gününden bir önceki akşam WhatsApp, Viber, Telegram veya MAX üzerinden onaylanacaktır."
+       "a": "Alanya ve Side (ve yakın oteller) için ücretsiz otel transferi sunuyoruz. Alış saatleri genellikle otelinizin konumuna bağlı olarak 01:45–05:00 arasındadır. Kesin alış saatiniz, tur gününden bir önceki akşam WhatsApp, Viber, Telegram veya MAX üzerinden onaylanacaktır."
       },
       {
        "q": "Tura ne getirmeliyim?",
@@ -5479,8 +5549,8 @@
      "tagline": "Стародавня Лікія та Затонуле місто",
      "short": "Одноденний тур із гідом з Аланьї та Сіде: церква Святого Миколая в Демре, стародавні скельні гробниці й театр Міри, круїз над затонулим містом Кекова.",
      "duration": "Цілий день",
-     "days": "Ср, нд",
-     "schedule": "Тури Демре · Міра · Кекова проводяться по середах і неділях.",
+     "days": "Нд",
+     "schedule": "Тури Демре · Міра · Кекова проводяться щонеділі.",
      "desc": [
       "Круїз над Затонулим містом Кекова, лікійські скельні гробниці та римський театр у Мірі, церква Святого Миколая."
      ],
@@ -5498,7 +5568,7 @@
         "Страховка"
        ],
        "excluded": [
-        "Вхідні квитки до Міри та церкви Святого Миколая",
+        "Вхідні квитки до Міри та церкви Святого Миколая (Міра €13, церква Св. Миколая €17)",
         "Напої за обідом",
         "Особисті витрати та сувеніри"
        ],
@@ -5640,7 +5710,7 @@
       },
       {
        "q": "Де і коли мене заберуть?",
-       "a": "Ми пропонуємо безкоштовний трансфер від готелів Аланії, Сіде та найближчих курортів. Час виїзду зазвичай з 03:00 до 05:00, залежно від розташування вашого готелю. Точний час буде підтверджено через WhatsApp, Viber, Telegram або MAX ввечері напередодні туру."
+       "a": "Ми пропонуємо безкоштовний трансфер від готелів Аланії, Сіде та найближчих курортів. Час виїзду зазвичай з 01:45 до 05:00, залежно від розташування вашого готелю. Точний час буде підтверджено через WhatsApp, Viber, Telegram або MAX ввечері напередодні туру."
       },
       {
        "q": "Що взяти із собою на тур?",
@@ -5706,8 +5776,8 @@
      "tagline": "Antička Likija i Potopljeni grad",
      "short": "Celodnevna tura sa vodičem iz Alanje i Side: crkva Svetog Nikole u Demreu, antičke stenske grobnice i pozorište Mire, krstarenje nad potopljenim gradom Kekova.",
      "duration": "Celodnevna",
-     "days": "Sre, ned",
-     "schedule": "Demre · Myra · Kekova ture se organizuju sredom i nedeljom.",
+     "days": "Ned",
+     "schedule": "Demre · Myra · Kekova ture se organizuju nedeljom.",
      "desc": [
       "Krstarenje nad Potopljenim gradom Kekova, likijske grobnice i Rimski teatar u Miri, crkva Svetog Nikole — pravog Deda Mraza."
      ],
@@ -5725,7 +5795,7 @@
         "Putno osiguranje"
        ],
        "excluded": [
-        "Ulaznice za Miru i crkvu Svetog Nikole",
+        "Ulaznice za Miru i crkvu Svetog Nikole (Mira €13, crkva Sv. Nikole €17)",
         "Pića uz ručak",
         "Lični troškovi i suveniri"
        ],
@@ -5867,7 +5937,7 @@
       },
       {
        "q": "Gde i kada ću biti preuzet?",
-       "a": "Nudimo besplatno preuzimanje iz hotela u Alanji i Side-u (i okolnim hotelima). Vremena preuzimanja su obično između 03:00 i 05:00 sati, u zavisnosti od lokacije vašeg hotela. Tačno vreme preuzimanja biće potvrđeno putem WhatsApp-a, Viber-a, Telegram-a ili MAX-a, veče pre ture."
+       "a": "Nudimo besplatno preuzimanje iz hotela u Alanji i Side-u (i okolnim hotelima). Vremena preuzimanja su obično između 01:45 i 05:00 sati, u zavisnosti od lokacije vašeg hotela. Tačno vreme preuzimanja biće potvrđeno putem WhatsApp-a, Viber-a, Telegram-a ili MAX-a, veče pre ture."
       },
       {
        "q": "Šta da ponesem na turu?",
@@ -5933,8 +6003,8 @@
      "tagline": "古吕基亚与沉没之城",
      "short": "从阿拉尼亚和锡德出发的全天导游团：代姆雷的圣尼古拉教堂、米拉古城的岩墓和剧场，以及乘船游览凯考瓦沉没之城。",
      "duration": "全天",
-     "days": "周三、周日",
-     "schedule": "代姆雷 · 米拉 · 凯考瓦行程每周三和周日出发。",
+     "days": "周日",
+     "schedule": "代姆雷 · 米拉 · 凯考瓦行程每周日出发。",
      "desc": [
       "乘船游览凯考瓦沉没之城，探索米拉的吕基亚岩墓和罗马剧场，参观圣尼古拉教堂（真正的圣诞老人），这是一次全天导游之旅。"
      ],
@@ -5952,7 +6022,7 @@
         "旅游保险"
        ],
        "excluded": [
-        "米拉古城和圣尼古拉教堂门票",
+        "米拉古城和圣尼古拉教堂门票（米拉 €13，圣尼古拉教堂 €17）",
         "午餐时的饮品",
         "个人消费和纪念品"
        ],
@@ -6094,7 +6164,7 @@
       },
       {
        "q": "在哪里、什么时候接人？",
-       "a": "我们提供阿拉尼亚和锡德（及附近酒店）的免费酒店接送。接人时间通常在 07:00–08:00 之间，视酒店位置而定。具体接人时间会在出团前一天晚上通过微信、WhatsApp、Viber、Telegram 或 MAX 确认。"
+       "a": "我们提供阿拉尼亚和锡德（及附近酒店）的免费酒店接送。接人时间通常在 01:45–05:00 之间，视酒店位置而定。具体接人时间会在出团前一天晚上通过微信、WhatsApp、Viber、Telegram 或 MAX 确认。"
       },
       {
        "q": "行程需要带什么？",
@@ -6195,8 +6265,8 @@
      "tagline": "Emerald Lake & Boat Cruise in the Taurus Mountains",
      "short": "Day tour from Alanya & Side to Green Canyon — a boat cruise on the emerald Oymapınar Lake, the Big Canyon, a swimming break and lunch at Green Lake.",
      "duration": "Relaxed day",
-     "days": "Every day",
-     "schedule": "Green Canyon tours run daily.",
+     "days": "Mon, Thu, Sat",
+     "schedule": "Green Canyon tours run on Mondays, Thursdays and Saturdays.",
      "desc": [
       "Cruise across the emerald waters of Oymapınar Lake, glide between the towering cliffs of the Big Canyon, swim in crystal-clear mountain water and enjoy lunch by the Green Lake — on a relaxed day tour from Alanya & Side."
      ],
@@ -6368,8 +6438,8 @@
      "tagline": "Изумрудное озеро и прогулка на яхте в Таврских горах",
      "short": "Однодневный тур из Аланьи и Сиде в Грин-Каньон — прогулка на яхте по изумрудному озеру Оймапынар, Большой каньон, купание и обед у Грин-Лейк.",
      "duration": "Спокойный день",
-     "days": "Каждый день",
-     "schedule": "Туры в Грин-Каньон проводятся ежедневно.",
+     "days": "Пн, чт, сб",
+     "schedule": "Туры в Грин-Каньон проводятся по понедельникам, четвергам и субботам.",
      "desc": [
       "Прокатитесь по изумрудным водам озера Оймапынар, пройдите на яхте между отвесными скалами Большого каньона, искупайтесь в кристально чистой горной воде и пообедайте на берегу Грин-Лейк — расслабленный тур на день из Аланьи и Сиде."
      ],
@@ -6541,8 +6611,8 @@
      "tagline": "Smaragdsee & Bootsfahrt im Taurusgebirge",
      "short": "Tagestour ab Alanya und Side zum Green Canyon — Bootsfahrt auf dem smaragdgrünen Oymapınar-See, Großer Canyon, Badepause und Mittagessen am Green Lake.",
      "duration": "Entspannter Tag",
-     "days": "Täglich",
-     "schedule": "Green-Canyon-Touren finden täglich statt.",
+     "days": "Mo, Do, Sa",
+     "schedule": "Green-Canyon-Touren finden montags, donnerstags und samstags statt.",
      "desc": [
       "Gleiten Sie über das smaragdgrüne Wasser des Oymapınar-Sees, fahren Sie zwischen den steilen Felswänden des Großen Canyons hindurch, schwimmen Sie im kristallklaren Bergwasser und genießen Sie das Mittagessen am Green Lake — eine entspannte Tagestour ab Alanya & Side."
      ],
@@ -6714,8 +6784,8 @@
      "tagline": "Toros Dağları'nda Zümrüt Göl ve Tekne Turu",
      "short": "Alanya ve Side'den Green Canyon'a günlük tur — zümrüt Oymapınar Gölü'nde tekne turu, Büyük Kanyon, yüzme molası ve Green Lake'te öğle yemeği.",
      "duration": "Sakin gün",
-     "days": "Her gün",
-     "schedule": "Green Canyon turları her gün düzenlenmektedir.",
+     "days": "Pzt, Per, Cmt",
+     "schedule": "Green Canyon turları Pazartesi, Perşembe ve Cumartesi günleri düzenlenmektedir.",
      "desc": [
       "Oymapınar Gölü'nün zümrüt sularında tekneyle süzülün, Büyük Kanyon'un yüksek kayalıkları arasından geçin, kristal berraklığındaki dağ suyunda yüzün ve Green Lake kıyısında öğle yemeğinin tadını çıkarın — Alanya ve Side'den keyifli bir günlük tur."
      ],
@@ -6887,8 +6957,8 @@
      "tagline": "Смарагдове озеро та прогулянка на яхті в Таврських горах",
      "short": "Одноденний тур з Аланьї та Сіде у Грін-Каньйон — прогулянка на яхті смарагдовим озером Оймапинар, Великий каньйон, купання та обід біля Зеленого озера.",
      "duration": "Спокійний день",
-     "days": "Щодня",
-     "schedule": "Тури в Грін-Каньйон проводяться щодня.",
+     "days": "Пн, чт, сб",
+     "schedule": "Тури в Грін-Каньйон проводяться в понеділок, четвер і суботу.",
      "desc": [
       "Пропливіть смарагдовими водами озера Оймапинар, пройдіть на яхті між стрімкими скелями Великого каньйону, скупайтеся в кришталево чистій гірській воді та пообідайте на березі Грін-Лейк — розслаблений одноденний тур з Аланьї та Сіде."
      ],
@@ -7060,8 +7130,8 @@
      "tagline": "Smaragdno jezero i krstarenje brodom u Taurus planinama",
      "short": "Jednodnevna tura iz Alanje i Side u Grin kanjon — krstarenje brodom po smaragdnom jezeru Ojmapinar, Veliki kanjon, kupanje i ručak kod Zelenog jezera.",
      "duration": "Opuštena dnevna",
-     "days": "Svakog dana",
-     "schedule": "Izleti u Zeleni kanjon organizuju se svakog dana.",
+     "days": "Pon, čet, sub",
+     "schedule": "Izleti u Zeleni kanjon organizuju se ponedeljkom, četvrtkom i subotom.",
      "desc": [
       "Zaplovite smaragdnim vodama jezera Ojmapinar, prođite brodom između strmih litica Velikog kanjona, okupajte se u kristalno čistoj planinskoj vodi i uživajte u ručku na obali Zelenog jezera — opušten jednodnevni izlet iz Alanje i Side-a."
      ],
@@ -7233,8 +7303,8 @@
      "tagline": "托罗斯山脉中的翡翠湖与游船",
      "short": "从阿拉尼亚和锡德出发的绿色峡谷一日游：乘船游览翡翠色的奥伊马珀纳尔湖和大峡谷，中途游泳，在绿湖畔享用午餐。",
      "duration": "轻松的一天",
-     "days": "每天",
-     "schedule": "绿色峡谷行程每天出发。",
+     "days": "周一、周四、周六",
+     "schedule": "绿色峡谷行程每周一、周四和周六出发。",
      "desc": [
       "乘船驶过奥伊马珀纳尔湖翡翠般的湖水，穿行于大峡谷高耸的峭壁之间，在清澈的山泉水中游泳，在绿湖畔享用午餐，这是一次从阿拉尼亚和锡德出发的轻松一日游。"
      ],

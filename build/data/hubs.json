@@ -39,7 +39,7 @@
      "cells": [
       "Cappadocia (2 days)",
       "2 days / 1 night",
-      "Mon, Thu, Sat",
+      "Mon, Thu",
       "€50 From",
       "€100",
       "View tour →"
@@ -51,7 +51,7 @@
      "cells": [
       "Pamukkale",
       "Full day",
-      "Every day",
+      "Tue, Thu, Sun",
       "€40 From",
       "€70",
       "View tour →"
@@ -63,7 +63,7 @@
      "cells": [
       "Demre · Myra · Kekova",
       "Full day",
-      "Wed, Sun",
+      "Sun",
       "€55 From",
       "€80",
       "View tour →"
@@ -75,7 +75,7 @@
      "cells": [
       "Green Canyon",
       "Relaxed day",
-      "Every day",
+      "Mon, Thu, Sat",
       "€30 From",
       "One package",
       "View tour →"
@@ -194,7 +194,7 @@
      "cells": [
       "Каппадокия (2 дня)",
       "2 дня / 1 ночь",
-      "Пн, чт, сб",
+      "Пн, чт",
       "€50 От",
       "€100",
       "Смотреть тур →"
@@ -206,7 +206,7 @@
      "cells": [
       "Памуккале",
       "Весь день",
-      "Каждый день",
+      "Вт, чт, вс",
       "€40 От",
       "€70",
       "Смотреть тур →"
@@ -218,7 +218,7 @@
      "cells": [
       "Демре · Мира · Кекова",
       "Весь день",
-      "Ср, вс",
+      "Вс",
       "€55 От",
       "€80",
       "Смотреть тур →"
@@ -230,7 +230,7 @@
      "cells": [
       "Зелёный каньон",
       "Спокойный день",
-      "Каждый день",
+      "Пн, чт, сб",
       "€30 От",
       "Один пакет",
       "Смотреть тур →"
@@ -349,7 +349,7 @@
      "cells": [
       "Kappadokien (2 Tage)",
       "2 Tage / 1 Nacht",
-      "Mo, Do, Sa",
+      "Mo, Do",
       "€50 Ab",
       "€100",
       "Zur Tour →"
@@ -361,7 +361,7 @@
      "cells": [
       "Pamukkale",
       "Ganztags",
-      "Täglich",
+      "Di, Do, So",
       "€40 Ab",
       "€70",
       "Zur Tour →"
@@ -373,7 +373,7 @@
      "cells": [
       "Demre · Myra · Kekova",
       "Ganztags",
-      "Mi, So",
+      "So",
       "€55 Ab",
       "€80",
       "Zur Tour →"
@@ -385,7 +385,7 @@
      "cells": [
       "Green Canyon",
       "Entspannter Tag",
-      "Täglich",
+      "Mo, Do, Sa",
       "€30 Ab",
       "Ein Paket",
       "Zur Tour →"
@@ -504,7 +504,7 @@
      "cells": [
       "Kapadokya (2 gün)",
       "2 gün / 1 gece",
-      "Pzt, Per, Cmt",
+      "Pzt, Per",
       "€50 Başlangıç",
       "€100",
       "Turu görüntüle →"
@@ -516,7 +516,7 @@
      "cells": [
       "Pamukkale",
       "Tam gün",
-      "Her gün",
+      "Sal, Per, Paz",
       "€40 Başlangıç",
       "€70",
       "Turu görüntüle →"
@@ -528,7 +528,7 @@
      "cells": [
       "Demre · Myra · Kekova",
       "Tam gün",
-      "Çar, Paz",
+      "Paz",
       "€55 Başlangıç",
       "€80",
       "Turu görüntüle →"
@@ -540,7 +540,7 @@
      "cells": [
       "Green Canyon",
       "Sakin gün",
-      "Her gün",
+      "Pzt, Per, Cmt",
       "€30 Başlangıç",
       "Tek paket",
       "Turu görüntüle →"
@@ -659,7 +659,7 @@
      "cells": [
       "Каппадокія (2 дні)",
       "2 дні / 1 ніч",
-      "Пн, чт, сб",
+      "Пн, чт",
       "€50 Від",
       "€100",
       "Дивитися тур →"
@@ -671,7 +671,7 @@
      "cells": [
       "Памуккале",
       "Цілий день",
-      "Щодня",
+      "Вт, чт, нд",
       "€40 Від",
       "€70",
       "Дивитися тур →"
@@ -683,7 +683,7 @@
      "cells": [
       "Демре · Міра · Кекова",
       "Цілий день",
-      "Ср, нд",
+      "Нд",
       "€55 Від",
       "€80",
       "Дивитися тур →"
@@ -695,7 +695,7 @@
      "cells": [
       "Зелений каньйон",
       "Спокійний день",
-      "Щодня",
+      "Пн, чт, сб",
       "€30 Від",
       "Один пакет",
       "Дивитися тур →"
@@ -814,7 +814,7 @@
      "cells": [
       "Kapadokija (2 dana)",
       "2 dana / 1 noć",
-      "Pon, čet, sub",
+      "Pon, čet",
       "€50 Od",
       "€100",
       "Vidi turu →"
@@ -826,7 +826,7 @@
      "cells": [
       "Pamukkale",
       "Celodnevna",
-      "Svakog dana",
+      "Uto, čet, ned",
       "€40 Od",
       "€70",
       "Vidi turu →"
@@ -838,7 +838,7 @@
      "cells": [
       "Demre · Mira · Kekova",
       "Celodnevna",
-      "Sre, ned",
+      "Ned",
       "€55 Od",
       "€80",
       "Vidi turu →"
@@ -850,7 +850,7 @@
      "cells": [
       "Zeleni kanjon",
       "Opuštena dnevna",
-      "Svakog dana",
+      "Pon, čet, sub",
       "€30 Od",
       "Jedan paket",
       "Vidi turu →"
@@ -969,7 +969,7 @@
      "cells": [
       "卡帕多奇亚（2 天）",
       "2 天 1 晚",
-      "周一、周四、周六",
+      "周一、周四",
       "€50 起",
       "€100",
       "查看行程 →"
@@ -981,7 +981,7 @@
      "cells": [
       "棉花堡",
       "全天",
-      "每天",
+      "周二、周四、周日",
       "€40 起",
       "€70",
       "查看行程 →"
@@ -993,7 +993,7 @@
      "cells": [
       "代姆雷 · 米拉 · 凯考瓦",
       "全天",
-      "周三、周日",
+      "周日",
       "€55 起",
       "€80",
       "查看行程 →"
@@ -1005,7 +1005,7 @@
      "cells": [
       "绿色峡谷",
       "轻松的一天",
-      "每天",
+      "周一、周四、周六",
       "€30 起",
       "仅一种套餐",
       "查看行程 →"
@@ -1095,7 +1095,7 @@
     "ogDesc": "Tours from Side, Manavgat and nearby resorts with free hotel pickup. 2026 prices: Green Canyon €30, Pamukkale €40, Demre-Myra-Kekova €55, Cappadocia €50."
    },
    "jsonld": [
-    "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"How much do excursions from Side cost in 2026?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Green Canyon starts at €30 per adult, Pamukkale at €40 and Demre-Myra-Kekova at €55. The 2-day Cappadocia tour starts at €50 per adult in the budget package. Children pay a reduced rate and infants under 3 travel free.\"}}, {\"@type\": \"Question\", \"name\": \"Which resorts around Side do you pick up from?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Free hotel pickup covers Side centre, Manavgat, Çolaklı, Kızılağaç, Evrenseki, Kumköy, Titreyengöl, Sorgun and Gündoğdu. The exact time is confirmed on WhatsApp the evening before.\"}}, {\"@type\": \"Question\", \"name\": \"What is the best short excursion from Side?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Green Canyon. The Oymapınar reservoir sits just above Manavgat, roughly half an hour from Side, so pickup is late morning and you are back the same afternoon — the most relaxed day we run.\"}}, {\"@type\": \"Question\", \"name\": \"Can I join the Cappadocia tour starting from Side?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. The 2-day Cappadocia tour picks up from Side hotels on the same schedule as Alanya — Mondays, Thursdays and Saturdays. The distance is exactly why it is a 2-day tour with an overnight stay.\"}}, {\"@type\": \"Question\", \"name\": \"Do I have to pay online in advance?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. You send a booking request through the site, we confirm availability and your pickup time on WhatsApp, and you pay on the day of the tour.\"}}]}",
+    "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"How much do excursions from Side cost in 2026?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Green Canyon starts at €30 per adult, Pamukkale at €40 and Demre-Myra-Kekova at €55. The 2-day Cappadocia tour starts at €50 per adult in the budget package. Children pay a reduced rate and infants under 3 travel free.\"}}, {\"@type\": \"Question\", \"name\": \"Which resorts around Side do you pick up from?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Free hotel pickup covers Side centre, Manavgat, Çolaklı, Kızılağaç, Evrenseki, Kumköy, Titreyengöl, Sorgun and Gündoğdu. The exact time is confirmed on WhatsApp the evening before.\"}}, {\"@type\": \"Question\", \"name\": \"What is the best short excursion from Side?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Green Canyon. The Oymapınar reservoir sits just above Manavgat, roughly half an hour from Side, so pickup is late morning and you are back the same afternoon — the most relaxed day we run.\"}}, {\"@type\": \"Question\", \"name\": \"Can I join the Cappadocia tour starting from Side?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. The 2-day Cappadocia tour picks up from Side hotels on the same schedule as Alanya — Mondays and Thursdays. The distance is exactly why it is a 2-day tour with an overnight stay.\"}}, {\"@type\": \"Question\", \"name\": \"Do I have to pay online in advance?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. You send a booking request through the site, we confirm availability and your pickup time on WhatsApp, and you pay on the day of the tour.\"}}]}",
     "{\"@context\": \"https://schema.org\", \"@type\": \"ItemList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Green Canyon\", \"url\": \"https://myvalanyatravel.com/green-canyon\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Pamukkale\", \"url\": \"https://myvalanyatravel.com/pamukkale\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Demre · Myra · Kekova\", \"url\": \"https://myvalanyatravel.com/demre-myra-kekova\"}, {\"@type\": \"ListItem\", \"position\": 4, \"name\": \"Cappadocia (2 days)\", \"url\": \"https://myvalanyatravel.com/\"}]}"
    ],
    "h1": "Excursions from Side & Manavgat",
@@ -1127,7 +1127,7 @@
      "cells": [
       "Green Canyon",
       "Relaxed day",
-      "Every day",
+      "Mon, Thu, Sat",
       "approx. 08:30–09:00",
       "€30 From",
       "One package",
@@ -1140,8 +1140,8 @@
      "cells": [
       "Pamukkale",
       "Full day",
-      "Every day",
-      "02:00–04:00",
+      "Tue, Thu, Sun",
+      "04:30–05:00",
       "€40 From",
       "€70",
       "View tour →"
@@ -1153,8 +1153,8 @@
      "cells": [
       "Demre · Myra · Kekova",
       "Full day",
-      "Wed, Sun",
-      "03:00–05:00",
+      "Sun",
+      "04:30–05:00",
       "€55 From",
       "€80",
       "View tour →"
@@ -1166,7 +1166,7 @@
      "cells": [
       "Cappadocia (2 days)",
       "2 days / 1 night",
-      "Mon, Thu, Sat",
+      "Mon, Thu",
       "early morning",
       "€50 From",
       "€100",
@@ -1192,7 +1192,7 @@
     },
     {
      "q": "Can I join the Cappadocia tour starting from Side?",
-     "a": "Yes. The 2-day Cappadocia tour picks up from Side hotels on the same schedule as Alanya — Mondays, Thursdays and Saturdays. The distance is exactly why it is a 2-day tour with an overnight stay."
+     "a": "Yes. The 2-day Cappadocia tour picks up from Side hotels on the same schedule as Alanya — Mondays and Thursdays. The distance is exactly why it is a 2-day tour with an overnight stay."
     },
     {
      "q": "Do I have to pay online in advance?",
@@ -1247,7 +1247,7 @@
     "ogDesc": "Экскурсии из Сиде, Манавгата и окрестных курортов с бесплатным трансфером. Цены 2026: Зелёный каньон €30, Памуккале €40, Демре-Мира-Кекова €55, Каппадокия €50."
    },
    "jsonld": [
-    "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Сколько стоят экскурсии из Сиде в 2026 году?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Зелёный каньон — от €30 со взрослого, Памуккале — от €40, Демре-Мира-Кекова — от €55. Двухдневный тур в Каппадокию — от €50 со взрослого в бюджетном пакете. Для детей действует сниженная цена, дети до 3 лет — бесплатно.\"}}, {\"@type\": \"Question\", \"name\": \"Из каких курортов рядом с Сиде вы забираете?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Бесплатный трансфер действует для центра Сиде, Манавгата, Чолаклы, Кызылагача, Эвренсеки, Кумкёя, Титреенгёля, Соргуна и Гюндогду. Точное время подтверждаем в WhatsApp накануне вечером.\"}}, {\"@type\": \"Question\", \"name\": \"Какая экскурсия из Сиде самая короткая?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Зелёный каньон. Водохранилище Оймапынар находится сразу над Манавгатом, примерно в получасе от Сиде, поэтому выезд поздний, а возвращение — во второй половине того же дня. Самый спокойный день из всех наших туров.\"}}, {\"@type\": \"Question\", \"name\": \"Можно ли поехать в Каппадокию из Сиде?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Да. Двухдневный тур в Каппадокию забирает из отелей Сиде по тому же расписанию, что и из Аланьи — понедельник, четверг и суббота. Именно из-за расстояния тур рассчитан на 2 дня с ночёвкой.\"}}, {\"@type\": \"Question\", \"name\": \"Нужна ли предоплата онлайн?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Нет. Вы оставляете заявку на сайте, мы подтверждаем наличие мест и время выезда в WhatsApp, а оплата производится в день тура.\"}}]}",
+    "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Сколько стоят экскурсии из Сиде в 2026 году?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Зелёный каньон — от €30 со взрослого, Памуккале — от €40, Демре-Мира-Кекова — от €55. Двухдневный тур в Каппадокию — от €50 со взрослого в бюджетном пакете. Для детей действует сниженная цена, дети до 3 лет — бесплатно.\"}}, {\"@type\": \"Question\", \"name\": \"Из каких курортов рядом с Сиде вы забираете?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Бесплатный трансфер действует для центра Сиде, Манавгата, Чолаклы, Кызылагача, Эвренсеки, Кумкёя, Титреенгёля, Соргуна и Гюндогду. Точное время подтверждаем в WhatsApp накануне вечером.\"}}, {\"@type\": \"Question\", \"name\": \"Какая экскурсия из Сиде самая короткая?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Зелёный каньон. Водохранилище Оймапынар находится сразу над Манавгатом, примерно в получасе от Сиде, поэтому выезд поздний, а возвращение — во второй половине того же дня. Самый спокойный день из всех наших туров.\"}}, {\"@type\": \"Question\", \"name\": \"Можно ли поехать в Каппадокию из Сиде?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Да. Двухдневный тур в Каппадокию забирает из отелей Сиде по тому же расписанию, что и из Аланьи — понедельник и четверг. Именно из-за расстояния тур рассчитан на 2 дня с ночёвкой.\"}}, {\"@type\": \"Question\", \"name\": \"Нужна ли предоплата онлайн?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Нет. Вы оставляете заявку на сайте, мы подтверждаем наличие мест и время выезда в WhatsApp, а оплата производится в день тура.\"}}]}",
     "{\"@context\": \"https://schema.org\", \"@type\": \"ItemList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Зелёный каньон\", \"url\": \"https://myvalanyatravel.com/ru/green-canyon\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Памуккале\", \"url\": \"https://myvalanyatravel.com/ru/pamukkale\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Демре · Мира · Кекова\", \"url\": \"https://myvalanyatravel.com/ru/demre-myra-kekova\"}, {\"@type\": \"ListItem\", \"position\": 4, \"name\": \"Каппадокия (2 дня)\", \"url\": \"https://myvalanyatravel.com/ru/\"}]}"
    ],
    "h1": "Экскурсии из Сиде и Манавгата",
@@ -1279,7 +1279,7 @@
      "cells": [
       "Зелёный каньон",
       "Спокойный день",
-      "Ежедневно",
+      "Пн, чт, сб",
       "прим. 08:30–09:00",
       "€30 От",
       "Один пакет",
@@ -1292,8 +1292,8 @@
      "cells": [
       "Памуккале",
       "Целый день",
-      "Ежедневно",
-      "02:00–04:00",
+      "Вт, чт, вс",
+      "04:30–05:00",
       "€40 От",
       "€70",
       "Смотреть тур →"
@@ -1305,8 +1305,8 @@
      "cells": [
       "Демре · Мира · Кекова",
       "Целый день",
-      "Ср, Вс",
-      "03:00–05:00",
+      "Вс",
+      "04:30–05:00",
       "€55 От",
       "€80",
       "Смотреть тур →"
@@ -1318,7 +1318,7 @@
      "cells": [
       "Каппадокия (2 дня)",
       "2 дня / 1 ночь",
-      "Пн, Чт, Сб",
+      "Пн, чт",
       "раннее утро",
       "€50 От",
       "€100",
@@ -1344,7 +1344,7 @@
     },
     {
      "q": "Можно ли поехать в Каппадокию из Сиде?",
-     "a": "Да. Двухдневный тур в Каппадокию забирает из отелей Сиде по тому же расписанию, что и из Аланьи — понедельник, четверг и суббота. Именно из-за расстояния тур рассчитан на 2 дня с ночёвкой."
+     "a": "Да. Двухдневный тур в Каппадокию забирает из отелей Сиде по тому же расписанию, что и из Аланьи — понедельник и четверг. Именно из-за расстояния тур рассчитан на 2 дня с ночёвкой."
     },
     {
      "q": "Нужна ли предоплата онлайн?",
@@ -1399,7 +1399,7 @@
     "ogDesc": "Ausflüge ab Side, Manavgat und Umgebung mit kostenloser Hotelabholung. Preise 2026: Green Canyon 30 €, Pamukkale 40 €, Demre-Myra-Kekova 55 €, Kappadokien 50 €."
    },
    "jsonld": [
-    "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Was kosten Ausflüge ab Side im Jahr 2026?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Green Canyon ab 30 € pro Erwachsenem, Pamukkale ab 40 € und Demre-Myra-Kekova ab 55 €. Die 2-Tages-Tour nach Kappadokien beginnt bei 50 € pro Erwachsenem im Budget-Paket. Kinder zahlen ermäßigt, Kleinkinder unter 3 Jahren fahren kostenlos.\"}}, {\"@type\": \"Question\", \"name\": \"Aus welchen Orten rund um Side holen Sie ab?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Die kostenlose Abholung gilt für das Zentrum von Side, Manavgat, Çolaklı, Kızılağaç, Evrenseki, Kumköy, Titreyengöl, Sorgun und Gündoğdu. Die genaue Zeit bestätigen wir am Vorabend per WhatsApp.\"}}, {\"@type\": \"Question\", \"name\": \"Welcher Ausflug ab Side ist der kürzeste?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Der Green Canyon. Der Oymapınar-Stausee liegt direkt oberhalb von Manavgat, etwa eine halbe Stunde von Side entfernt — die Abholung ist spät am Vormittag und Sie sind am selben Nachmittag zurück.\"}}, {\"@type\": \"Question\", \"name\": \"Ist die Kappadokien-Tour auch ab Side möglich?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Ja. Die 2-Tages-Tour nach Kappadokien holt Hotels in Side nach dem gleichen Plan ab wie in Alanya — montags, donnerstags und samstags. Genau wegen der Entfernung ist es eine 2-Tages-Tour mit Übernachtung.\"}}, {\"@type\": \"Question\", \"name\": \"Muss ich online im Voraus bezahlen?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Nein. Sie senden eine Buchungsanfrage über die Website, wir bestätigen Verfügbarkeit und Abholzeit per WhatsApp, und Sie zahlen am Tag der Tour.\"}}]}",
+    "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Was kosten Ausflüge ab Side im Jahr 2026?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Green Canyon ab 30 € pro Erwachsenem, Pamukkale ab 40 € und Demre-Myra-Kekova ab 55 €. Die 2-Tages-Tour nach Kappadokien beginnt bei 50 € pro Erwachsenem im Budget-Paket. Kinder zahlen ermäßigt, Kleinkinder unter 3 Jahren fahren kostenlos.\"}}, {\"@type\": \"Question\", \"name\": \"Aus welchen Orten rund um Side holen Sie ab?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Die kostenlose Abholung gilt für das Zentrum von Side, Manavgat, Çolaklı, Kızılağaç, Evrenseki, Kumköy, Titreyengöl, Sorgun und Gündoğdu. Die genaue Zeit bestätigen wir am Vorabend per WhatsApp.\"}}, {\"@type\": \"Question\", \"name\": \"Welcher Ausflug ab Side ist der kürzeste?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Der Green Canyon. Der Oymapınar-Stausee liegt direkt oberhalb von Manavgat, etwa eine halbe Stunde von Side entfernt — die Abholung ist spät am Vormittag und Sie sind am selben Nachmittag zurück.\"}}, {\"@type\": \"Question\", \"name\": \"Ist die Kappadokien-Tour auch ab Side möglich?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Ja. Die 2-Tages-Tour nach Kappadokien holt Hotels in Side nach dem gleichen Plan ab wie in Alanya — montags und donnerstags. Genau wegen der Entfernung ist es eine 2-Tages-Tour mit Übernachtung.\"}}, {\"@type\": \"Question\", \"name\": \"Muss ich online im Voraus bezahlen?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Nein. Sie senden eine Buchungsanfrage über die Website, wir bestätigen Verfügbarkeit und Abholzeit per WhatsApp, und Sie zahlen am Tag der Tour.\"}}]}",
     "{\"@context\": \"https://schema.org\", \"@type\": \"ItemList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Green Canyon\", \"url\": \"https://myvalanyatravel.com/de/green-canyon\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Pamukkale\", \"url\": \"https://myvalanyatravel.com/de/pamukkale\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Demre · Myra · Kekova\", \"url\": \"https://myvalanyatravel.com/de/demre-myra-kekova\"}, {\"@type\": \"ListItem\", \"position\": 4, \"name\": \"Kappadokien (2 Tage)\", \"url\": \"https://myvalanyatravel.com/de/\"}]}"
    ],
    "h1": "Ausflüge ab Side & Manavgat",
@@ -1431,7 +1431,7 @@
      "cells": [
       "Green Canyon",
       "Entspannter Tag",
-      "Täglich",
+      "Mo, Do, Sa",
       "ca. 08:30–09:00",
       "30 € Ab",
       "Ein Paket",
@@ -1444,8 +1444,8 @@
      "cells": [
       "Pamukkale",
       "Ganzer Tag",
-      "Täglich",
-      "02:00–04:00",
+      "Di, Do, So",
+      "04:30–05:00",
       "40 € Ab",
       "70 €",
       "Zur Tour →"
@@ -1457,8 +1457,8 @@
      "cells": [
       "Demre · Myra · Kekova",
       "Ganzer Tag",
-      "Mi, So",
-      "03:00–05:00",
+      "So",
+      "04:30–05:00",
       "55 € Ab",
       "80 €",
       "Zur Tour →"
@@ -1470,7 +1470,7 @@
      "cells": [
       "Kappadokien (2 Tage)",
       "2 Tage / 1 Nacht",
-      "Mo, Do, Sa",
+      "Mo, Do",
       "früher Morgen",
       "50 € Ab",
       "100 €",
@@ -1496,7 +1496,7 @@
     },
     {
      "q": "Ist die Kappadokien-Tour auch ab Side möglich?",
-     "a": "Ja. Die 2-Tages-Tour nach Kappadokien holt Hotels in Side nach dem gleichen Plan ab wie in Alanya — montags, donnerstags und samstags. Genau wegen der Entfernung ist es eine 2-Tages-Tour mit Übernachtung."
+     "a": "Ja. Die 2-Tages-Tour nach Kappadokien holt Hotels in Side nach dem gleichen Plan ab wie in Alanya — montags und donnerstags. Genau wegen der Entfernung ist es eine 2-Tages-Tour mit Übernachtung."
     },
     {
      "q": "Muss ich online im Voraus bezahlen?",
@@ -1551,7 +1551,7 @@
     "ogDesc": "Side, Manavgat ve çevre beldelerden ücretsiz otel alışlı turlar. 2026 fiyatları: Yeşil Kanyon 30 €, Pamukkale 40 €, Demre-Myra-Kekova 55 €, Kapadokya 50 €."
    },
    "jsonld": [
-    "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"2026'da Side'den turlar ne kadar?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yeşil Kanyon yetişkin başına 30 €'dan, Pamukkale 40 €'dan ve Demre-Myra-Kekova 55 €'dan başlar. 2 günlük Kapadokya turu ekonomik pakette yetişkin başına 50 €'dan başlar. Çocuklar indirimli öder, 3 yaş altı bebekler ücretsizdir.\"}}, {\"@type\": \"Question\", \"name\": \"Side çevresinde hangi beldelerden alış yapıyorsunuz?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Ücretsiz otel alışı Side merkez, Manavgat, Çolaklı, Kızılağaç, Evrenseki, Kumköy, Titreyengöl, Sorgun ve Gündoğdu'yu kapsar. Kesin saat bir önceki akşam WhatsApp'tan teyit edilir.\"}}, {\"@type\": \"Question\", \"name\": \"Side'den en kısa tur hangisi?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yeşil Kanyon. Oymapınar Barajı Manavgat'ın hemen yukarısında, Side'ye yaklaşık yarım saat mesafede. Alış geç sabah olur ve aynı gün öğleden sonra dönersiniz — en rahat günümüz.\"}}, {\"@type\": \"Question\", \"name\": \"Kapadokya turuna Side'den katılabilir miyim?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Evet. 2 günlük Kapadokya turu, Side otellerinden Alanya ile aynı programda alış yapar — pazartesi, perşembe ve cumartesi. Mesafe nedeniyle tur 2 gün ve 1 gece konaklamalıdır.\"}}, {\"@type\": \"Question\", \"name\": \"Önceden online ödeme yapmam gerekir mi?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Hayır. Site üzerinden rezervasyon talebi gönderirsiniz, müsaitliği ve alış saatinizi WhatsApp'tan teyit ederiz, ödemeyi tur günü yaparsınız.\"}}]}",
+    "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"2026'da Side'den turlar ne kadar?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yeşil Kanyon yetişkin başına 30 €'dan, Pamukkale 40 €'dan ve Demre-Myra-Kekova 55 €'dan başlar. 2 günlük Kapadokya turu ekonomik pakette yetişkin başına 50 €'dan başlar. Çocuklar indirimli öder, 3 yaş altı bebekler ücretsizdir.\"}}, {\"@type\": \"Question\", \"name\": \"Side çevresinde hangi beldelerden alış yapıyorsunuz?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Ücretsiz otel alışı Side merkez, Manavgat, Çolaklı, Kızılağaç, Evrenseki, Kumköy, Titreyengöl, Sorgun ve Gündoğdu'yu kapsar. Kesin saat bir önceki akşam WhatsApp'tan teyit edilir.\"}}, {\"@type\": \"Question\", \"name\": \"Side'den en kısa tur hangisi?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yeşil Kanyon. Oymapınar Barajı Manavgat'ın hemen yukarısında, Side'ye yaklaşık yarım saat mesafede. Alış geç sabah olur ve aynı gün öğleden sonra dönersiniz — en rahat günümüz.\"}}, {\"@type\": \"Question\", \"name\": \"Kapadokya turuna Side'den katılabilir miyim?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Evet. 2 günlük Kapadokya turu, Side otellerinden Alanya ile aynı programda alış yapar — pazartesi ve perşembe. Mesafe nedeniyle tur 2 gün ve 1 gece konaklamalıdır.\"}}, {\"@type\": \"Question\", \"name\": \"Önceden online ödeme yapmam gerekir mi?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Hayır. Site üzerinden rezervasyon talebi gönderirsiniz, müsaitliği ve alış saatinizi WhatsApp'tan teyit ederiz, ödemeyi tur günü yaparsınız.\"}}]}",
     "{\"@context\": \"https://schema.org\", \"@type\": \"ItemList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Yeşil Kanyon\", \"url\": \"https://myvalanyatravel.com/tr/green-canyon\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Pamukkale\", \"url\": \"https://myvalanyatravel.com/tr/pamukkale\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Demre · Myra · Kekova\", \"url\": \"https://myvalanyatravel.com/tr/demre-myra-kekova\"}, {\"@type\": \"ListItem\", \"position\": 4, \"name\": \"Kapadokya (2 gün)\", \"url\": \"https://myvalanyatravel.com/tr/\"}]}"
    ],
    "h1": "Side & Manavgat'tan Turlar",
@@ -1583,7 +1583,7 @@
      "cells": [
       "Yeşil Kanyon",
       "Rahat bir gün",
-      "Her gün",
+      "Pzt, Per, Cmt",
       "yaklaşık 08:30–09:00",
       "30 € Başlangıç",
       "Tek paket",
@@ -1596,8 +1596,8 @@
      "cells": [
       "Pamukkale",
       "Tam gün",
-      "Her gün",
-      "02:00–04:00",
+      "Sal, Per, Paz",
+      "04:30–05:00",
       "40 € Başlangıç",
       "70 €",
       "Turu görüntüle →"
@@ -1609,8 +1609,8 @@
      "cells": [
       "Demre · Myra · Kekova",
       "Tam gün",
-      "Çar, Paz",
-      "03:00–05:00",
+      "Paz",
+      "04:30–05:00",
       "55 € Başlangıç",
       "80 €",
       "Turu görüntüle →"
@@ -1622,7 +1622,7 @@
      "cells": [
       "Kapadokya (2 gün)",
       "2 gün / 1 gece",
-      "Pzt, Per, Cmt",
+      "Pzt, Per",
       "sabah erken",
       "50 € Başlangıç",
       "100 €",
@@ -1648,7 +1648,7 @@
     },
     {
      "q": "Kapadokya turuna Side'den katılabilir miyim?",
-     "a": "Evet. 2 günlük Kapadokya turu, Side otellerinden Alanya ile aynı programda alış yapar — pazartesi, perşembe ve cumartesi. Mesafe nedeniyle tur 2 gün ve 1 gece konaklamalıdır."
+     "a": "Evet. 2 günlük Kapadokya turu, Side otellerinden Alanya ile aynı programda alış yapar — pazartesi ve perşembe. Mesafe nedeniyle tur 2 gün ve 1 gece konaklamalıdır."
     },
     {
      "q": "Önceden online ödeme yapmam gerekir mi?",
@@ -1703,7 +1703,7 @@
     "ogDesc": "Екскурсії із Сіде, Манавгата та довколишніх курортів із безкоштовним трансфером. Ціни 2026: Зелений каньйон €30, Памуккале €40, Демре-Міра-Кекова €55, Каппадокія €50."
    },
    "jsonld": [
-    "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Скільки коштують екскурсії із Сіде у 2026 році?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Зелений каньйон — від €30 з дорослого, Памуккале — від €40, Демре-Міра-Кекова — від €55. Дводенний тур у Каппадокію — від €50 з дорослого в бюджетному пакеті. Для дітей діє знижена ціна, діти до 3 років — безкоштовно.\"}}, {\"@type\": \"Question\", \"name\": \"З яких курортів поблизу Сіде ви забираєте?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Безкоштовний трансфер діє для центру Сіде, Манавгата, Чолакли, Кизилагача, Евренсекі, Кумкея, Тітреєнгеля, Соргуна та Гюндогду. Точний час підтверджуємо у WhatsApp напередодні ввечері.\"}}, {\"@type\": \"Question\", \"name\": \"Яка екскурсія із Сіде найкоротша?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Зелений каньйон. Водосховище Оймапинар розташоване одразу над Манавгатом, приблизно за півгодини від Сіде, тож виїзд пізній, а повернення — того самого дня по обіді.\"}}, {\"@type\": \"Question\", \"name\": \"Чи можна поїхати в Каппадокію із Сіде?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Так. Дводенний тур у Каппадокію забирає з готелів Сіде за тим самим розкладом, що й з Аланії — понеділок, четвер і субота. Саме через відстань тур розрахований на 2 дні з ночівлею.\"}}, {\"@type\": \"Question\", \"name\": \"Чи потрібна передоплата онлайн?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Ні. Ви залишаєте заявку на сайті, ми підтверджуємо наявність місць і час виїзду у WhatsApp, а оплата здійснюється в день туру.\"}}]}",
+    "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Скільки коштують екскурсії із Сіде у 2026 році?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Зелений каньйон — від €30 з дорослого, Памуккале — від €40, Демре-Міра-Кекова — від €55. Дводенний тур у Каппадокію — від €50 з дорослого в бюджетному пакеті. Для дітей діє знижена ціна, діти до 3 років — безкоштовно.\"}}, {\"@type\": \"Question\", \"name\": \"З яких курортів поблизу Сіде ви забираєте?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Безкоштовний трансфер діє для центру Сіде, Манавгата, Чолакли, Кизилагача, Евренсекі, Кумкея, Тітреєнгеля, Соргуна та Гюндогду. Точний час підтверджуємо у WhatsApp напередодні ввечері.\"}}, {\"@type\": \"Question\", \"name\": \"Яка екскурсія із Сіде найкоротша?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Зелений каньйон. Водосховище Оймапинар розташоване одразу над Манавгатом, приблизно за півгодини від Сіде, тож виїзд пізній, а повернення — того самого дня по обіді.\"}}, {\"@type\": \"Question\", \"name\": \"Чи можна поїхати в Каппадокію із Сіде?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Так. Дводенний тур у Каппадокію забирає з готелів Сіде за тим самим розкладом, що й з Аланії — понеділок і четвер. Саме через відстань тур розрахований на 2 дні з ночівлею.\"}}, {\"@type\": \"Question\", \"name\": \"Чи потрібна передоплата онлайн?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Ні. Ви залишаєте заявку на сайті, ми підтверджуємо наявність місць і час виїзду у WhatsApp, а оплата здійснюється в день туру.\"}}]}",
     "{\"@context\": \"https://schema.org\", \"@type\": \"ItemList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Зелений каньйон\", \"url\": \"https://myvalanyatravel.com/uk/green-canyon\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Памуккале\", \"url\": \"https://myvalanyatravel.com/uk/pamukkale\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Демре · Міра · Кекова\", \"url\": \"https://myvalanyatravel.com/uk/demre-myra-kekova\"}, {\"@type\": \"ListItem\", \"position\": 4, \"name\": \"Каппадокія (2 дні)\", \"url\": \"https://myvalanyatravel.com/uk/\"}]}"
    ],
    "h1": "Екскурсії із Сіде та Манавгата",
@@ -1735,7 +1735,7 @@
      "cells": [
       "Зелений каньйон",
       "Спокійний день",
-      "Щодня",
+      "Пн, чт, сб",
       "прибл. 08:30–09:00",
       "€30 Від",
       "Один пакет",
@@ -1748,8 +1748,8 @@
      "cells": [
       "Памуккале",
       "Цілий день",
-      "Щодня",
-      "02:00–04:00",
+      "Вт, чт, нд",
+      "04:30–05:00",
       "€40 Від",
       "€70",
       "Дивитися тур →"
@@ -1761,8 +1761,8 @@
      "cells": [
       "Демре · Міра · Кекова",
       "Цілий день",
-      "Ср, Нд",
-      "03:00–05:00",
+      "Нд",
+      "04:30–05:00",
       "€55 Від",
       "€80",
       "Дивитися тур →"
@@ -1774,7 +1774,7 @@
      "cells": [
       "Каппадокія (2 дні)",
       "2 дні / 1 ніч",
-      "Пн, Чт, Сб",
+      "Пн, чт",
       "рано вранці",
       "€50 Від",
       "€100",
@@ -1800,7 +1800,7 @@
     },
     {
      "q": "Чи можна поїхати в Каппадокію із Сіде?",
-     "a": "Так. Дводенний тур у Каппадокію забирає з готелів Сіде за тим самим розкладом, що й з Аланії — понеділок, четвер і субота. Саме через відстань тур розрахований на 2 дні з ночівлею."
+     "a": "Так. Дводенний тур у Каппадокію забирає з готелів Сіде за тим самим розкладом, що й з Аланії — понеділок і четвер. Саме через відстань тур розрахований на 2 дні з ночівлею."
     },
     {
      "q": "Чи потрібна передоплата онлайн?",
@@ -1855,7 +1855,7 @@
     "ogDesc": "Izleti iz Side, Manavgata i okolnih mesta uz besplatno preuzimanje iz hotela. Cene 2026: Zeleni kanjon €30, Pamukale €40, Demre-Mira-Kekova €55, Kapadokija €50."
    },
    "jsonld": [
-    "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Koliko koštaju izleti iz Side u 2026?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Zeleni kanjon počinje od €30 po odrasloj osobi, Pamukale od €40, a Demre-Mira-Kekova od €55. Dvodnevna tura u Kapadokiju počinje od €50 po odrasloj osobi u budžet paketu. Deca plaćaju manje, a bebe do 3 godine putuju besplatno.\"}}, {\"@type\": \"Question\", \"name\": \"Iz kojih mesta oko Side preuzimate goste?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Besplatno preuzimanje pokriva centar Side, Manavgat, Čolakli, Kizilagač, Evrenseki, Kumkoj, Titrejengel, Sorgun i Gundogdu. Tačno vreme potvrđujemo preko WhatsApp-a veče ranije.\"}}, {\"@type\": \"Question\", \"name\": \"Koji je najkraći izlet iz Side?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Zeleni kanjon. Akumulacija Ojmapinar nalazi se odmah iznad Manavgata, oko pola sata od Side, pa je polazak kasno ujutru, a povratak istog popodneva — najopušteniji dan koji vozimo.\"}}, {\"@type\": \"Question\", \"name\": \"Mogu li na turu u Kapadokiju iz Side?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Da. Dvodnevna tura u Kapadokiju preuzima goste iz hotela u Sideu po istom rasporedu kao i iz Alanje — ponedeljkom, četvrtkom i subotom. Baš zbog udaljenosti tura traje 2 dana sa noćenjem.\"}}, {\"@type\": \"Question\", \"name\": \"Da li moram da platim unapred onlajn?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Ne. Pošaljete zahtev preko sajta, mi potvrdimo slobodna mesta i vreme polaska preko WhatsApp-a, a plaćate na dan ture.\"}}]}",
+    "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Koliko koštaju izleti iz Side u 2026?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Zeleni kanjon počinje od €30 po odrasloj osobi, Pamukale od €40, a Demre-Mira-Kekova od €55. Dvodnevna tura u Kapadokiju počinje od €50 po odrasloj osobi u budžet paketu. Deca plaćaju manje, a bebe do 3 godine putuju besplatno.\"}}, {\"@type\": \"Question\", \"name\": \"Iz kojih mesta oko Side preuzimate goste?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Besplatno preuzimanje pokriva centar Side, Manavgat, Čolakli, Kizilagač, Evrenseki, Kumkoj, Titrejengel, Sorgun i Gundogdu. Tačno vreme potvrđujemo preko WhatsApp-a veče ranije.\"}}, {\"@type\": \"Question\", \"name\": \"Koji je najkraći izlet iz Side?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Zeleni kanjon. Akumulacija Ojmapinar nalazi se odmah iznad Manavgata, oko pola sata od Side, pa je polazak kasno ujutru, a povratak istog popodneva — najopušteniji dan koji vozimo.\"}}, {\"@type\": \"Question\", \"name\": \"Mogu li na turu u Kapadokiju iz Side?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Da. Dvodnevna tura u Kapadokiju preuzima goste iz hotela u Sideu po istom rasporedu kao i iz Alanje — ponedeljkom i četvrtkom. Baš zbog udaljenosti tura traje 2 dana sa noćenjem.\"}}, {\"@type\": \"Question\", \"name\": \"Da li moram da platim unapred onlajn?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Ne. Pošaljete zahtev preko sajta, mi potvrdimo slobodna mesta i vreme polaska preko WhatsApp-a, a plaćate na dan ture.\"}}]}",
     "{\"@context\": \"https://schema.org\", \"@type\": \"ItemList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Zeleni kanjon\", \"url\": \"https://myvalanyatravel.com/sr/green-canyon\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Pamukale\", \"url\": \"https://myvalanyatravel.com/sr/pamukkale\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Demre · Mira · Kekova\", \"url\": \"https://myvalanyatravel.com/sr/demre-myra-kekova\"}, {\"@type\": \"ListItem\", \"position\": 4, \"name\": \"Kapadokija (2 dana)\", \"url\": \"https://myvalanyatravel.com/sr/\"}]}"
    ],
    "h1": "Izleti iz Side & Manavgata",
@@ -1887,7 +1887,7 @@
      "cells": [
       "Zeleni kanjon",
       "Opušten dan",
-      "Svaki dan",
+      "Pon, čet, sub",
       "oko 08:30–09:00",
       "€30 Od",
       "Jedan paket",
@@ -1900,8 +1900,8 @@
      "cells": [
       "Pamukale",
       "Ceo dan",
-      "Svaki dan",
-      "02:00–04:00",
+      "Uto, čet, ned",
+      "04:30–05:00",
       "€40 Od",
       "€70",
       "Pogledaj turu →"
@@ -1913,8 +1913,8 @@
      "cells": [
       "Demre · Mira · Kekova",
       "Ceo dan",
-      "Sre, Ned",
-      "03:00–05:00",
+      "Ned",
+      "04:30–05:00",
       "€55 Od",
       "€80",
       "Pogledaj turu →"
@@ -1926,7 +1926,7 @@
      "cells": [
       "Kapadokija (2 dana)",
       "2 dana / 1 noć",
-      "Pon, Čet, Sub",
+      "Pon, čet",
       "rano ujutru",
       "€50 Od",
       "€100",
@@ -1952,7 +1952,7 @@
     },
     {
      "q": "Mogu li na turu u Kapadokiju iz Side?",
-     "a": "Da. Dvodnevna tura u Kapadokiju preuzima goste iz hotela u Sideu po istom rasporedu kao i iz Alanje — ponedeljkom, četvrtkom i subotom. Baš zbog udaljenosti tura traje 2 dana sa noćenjem."
+     "a": "Da. Dvodnevna tura u Kapadokiju preuzima goste iz hotela u Sideu po istom rasporedu kao i iz Alanje — ponedeljkom i četvrtkom. Baš zbog udaljenosti tura traje 2 dana sa noćenjem."
     },
     {
      "q": "Da li moram da platim unapred onlajn?",
@@ -2039,7 +2039,7 @@
      "cells": [
       "绿色峡谷",
       "轻松的一天",
-      "每天",
+      "周一、周四、周六",
       "约 08:30–09:00",
       "€30 起",
       "仅一种套餐",
@@ -2052,8 +2052,8 @@
      "cells": [
       "棉花堡",
       "全天",
-      "每天",
-      "02:00–04:00",
+      "周二、周四、周日",
+      "04:30–05:00",
       "€40 起",
       "€70",
       "查看行程 →"
@@ -2065,8 +2065,8 @@
      "cells": [
       "代姆雷 · 米拉 · 凯考瓦",
       "全天",
-      "周三、周日",
-      "03:00–05:00",
+      "周日",
+      "04:30–05:00",
       "€55 起",
       "€80",
       "查看行程 →"
@@ -2078,7 +2078,7 @@
      "cells": [
       "卡帕多奇亚（2 天）",
       "2 天 1 晚",
-      "周一、周四、周六",
+      "周一、周四",
       "清晨",
       "€50 起",
       "€100",
@@ -2104,7 +2104,7 @@
     },
     {
      "q": "可以从锡德出发参加卡帕多奇亚行程吗？",
-     "a": "可以。卡帕多奇亚两日游从锡德酒店接人，日期与阿拉尼亚相同：每周一、周四和周六。正因为距离较远，这才是含一晚住宿的两日游。"
+     "a": "可以。卡帕多奇亚两日游从锡德酒店接人，日期与阿拉尼亚相同：每周一和周四。正因为距离较远，这才是含一晚住宿的两日游。"
     },
     {
      "q": "需要提前在线付款吗？",
