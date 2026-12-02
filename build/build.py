@@ -651,6 +651,26 @@ def itinerary_html(lang, tid):
     return ''.join(out), ''.join(tpls)
 
 
+
+def season_html(lang, tid=None):
+    txt = ui(lang, 'season.sea') if tid and T[tid].get('kind') == 'boat' or tid == 'pirate' else ui(lang, 'season.p')
+    if tid in ('demre', 'greencanyon'):
+        txt += ' ' + ui(lang, 'season.swim')
+    return '<p class="season"><b>%s</b> %s</p>' % (e(ui(lang, 'season.h')), e(txt))
+
+
+def pickup_html(lang, tid):
+    pk = T[tid].get('pickup')
+    if not pk:
+        return ''
+    u = lambda k: e(ui(lang, k))
+    name = lambda p: ui(lang, 'pk.alanyaC') if p == '@alanya' else ui(lang, 'pk.sideC') if p == '@side' else p
+    cols = ''.join('<div class="pk"><h3>%s</h3><table><thead><tr><th scope="col">%s</th><th scope="col">%s</th></tr></thead><tbody>%s</tbody></table></div>' % (
+        u('pk.' + reg), u('pk.place'), u('pk.time'), ''.join('<tr><td>%s</td><td>%s</td></tr>' % (e(name(p)), e(t)) for p, t in pk[reg]))
+        for reg in ('alanya', 'side') if pk.get(reg))
+    return '<h2 class="h2" id="pickup">%s</h2><div class="pickup">%s</div><p class="pknote">%s</p>' % (u('pk.h'), cols, u('pk.note'))
+
+
 def build_tour(lang, tid):
     CUR_TOUR[0] = tid
     u = lambda k: e(ui(lang, k))
@@ -731,10 +751,13 @@ def build_tour(lang, tid):
       <div class="cta-row" id="book-now"><button class="btn btn-gold" type="button" data-book="{tid}">{u('t.book')}</button><span>{u('t.noPrepay')}</span></div>
       <div class="hr"></div>
       <div class="desc">{''.join('<p>%s</p>' % e(p) for p in d['desc'])}{'<p>%s</p>' % e(d['schedule']) if d['schedule'] != d['days'] else ''}</div>
+      {season_html(lang, tid)}
       {video}
       <h2 class="h2">{u('t.prices')}</h2>
       {packages_html(lang, tid)}
       {itin}
+      {'<p class="pknote">%s</p>' % u('season.prog') if tid == 'cappadocia' else ''}
+      {pickup_html(lang, tid)}
       {about}
       {thumbs}
       {'<div class="revwrap">%s</div>' % rsec if rsec else ''}
@@ -843,6 +866,7 @@ def build_hub(lang, key):
   <section class="cards"><div class="inner">{tour_cards(lang, ORDER)}</div></section>
   <section class="hub hub-after"><div class="inner">
     {'<p class="upd">%s</p>' % e(hd['upd']) if hd.get('upd') else ''}
+    {season_html(lang)}
     <div class="tablewrap"><table><thead><tr>{th}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>
     <div class="hubcards">{secs}</div>
     {faq}

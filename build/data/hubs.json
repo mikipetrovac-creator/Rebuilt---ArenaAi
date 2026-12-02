@@ -13,7 +13,7 @@
    ],
    "h1": "Excursions from Alanya & Side",
    "sub": "All our tours with honest 2026 prices. Hotel pickup included, licensed guides, and you pay on the day — no online prepayment.",
-   "upd": "Updated: July 2026",
+   "upd": "Updated: December 2026",
    "switch": [
     {
      "href": "/excursions-from-alanya",
@@ -40,7 +40,7 @@
       "Cappadocia (2 days)",
       "2 days / 1 night",
       "Mon, Thu",
-      "€50 From",
+      "from €50",
       "€100",
       "View tour →"
      ],
@@ -52,7 +52,7 @@
       "Pamukkale",
       "Full day",
       "Tue, Thu, Sun",
-      "€40 From",
+      "from €40",
       "€70",
       "View tour →"
      ],
@@ -64,7 +64,7 @@
       "Demre · Myra · Kekova",
       "Full day",
       "Sun",
-      "€55 From",
+      "from €55",
       "€80",
       "View tour →"
      ],
@@ -76,7 +76,7 @@
       "Green Canyon",
       "Relaxed day",
       "Mon, Thu, Sat",
-      "€30 From",
+      "from €30",
       "One package",
       "View tour →"
      ],
@@ -88,7 +88,7 @@
       "Private boat",
       "4 hours",
       "Every day",
-      "€350 From",
+      "from €350",
       "One package",
       "View tour →"
      ],
@@ -99,7 +99,7 @@
       "Pirate ship",
       "4 hours on board",
       "On board 10:00–14:00",
-      "€20 From",
+      "from €20",
       "One package",
       "View tour →"
      ],
@@ -132,7 +132,7 @@
      "li": [
       "Hotel pickup and drop-off in Alanya, Side and nearby resorts",
       "Air-conditioned transport",
-      "Licensed professional guide (EN / RU / TR)",
+      "Licensed professional guide (EN / RU / TR / DE)",
       "Meals as listed on each tour page",
       "Travel insurance"
      ]
@@ -168,7 +168,7 @@
    ],
    "h1": "Экскурсии из Аланьи и Сиде",
    "sub": "Все наши туры с честными ценами на 2026 год. Трансфер от отеля включён, гиды лицензированы, а оплата — в день экскурсии, без предоплаты онлайн.",
-   "upd": "Обновлено: июль 2026 г.",
+   "upd": "Обновлено: декабрь 2026",
    "switch": [
     {
      "href": "/ru/excursions-from-alanya",
@@ -195,7 +195,7 @@
       "Каппадокия (2 дня)",
       "2 дня / 1 ночь",
       "Пн, чт",
-      "€50 От",
+      "от €50",
       "€100",
       "Смотреть тур →"
      ],
@@ -207,7 +207,7 @@
       "Памуккале",
       "Весь день",
       "Вт, чт, вс",
-      "€40 От",
+      "от €40",
       "€70",
       "Смотреть тур →"
      ],
@@ -219,7 +219,7 @@
       "Демре · Мира · Кекова",
       "Весь день",
       "Вс",
-      "€55 От",
+      "от €55",
       "€80",
       "Смотреть тур →"
      ],
@@ -231,7 +231,7 @@
       "Зелёный каньон",
       "Спокойный день",
       "Пн, чт, сб",
-      "€30 От",
+      "от €30",
       "Один пакет",
       "Смотреть тур →"
      ],
@@ -243,7 +243,7 @@
       "Частная яхта",
       "4 часа",
       "Каждый день",
-      "€350 От",
+      "от €350",
       "Один пакет",
       "Смотреть тур →"
      ],
@@ -254,7 +254,7 @@
       "Пиратский корабль",
       "4 часа на борту",
       "На борту 10:00–14:00",
-      "€20 От",
+      "от €20",
       "Один пакет",
       "Смотреть тур →"
      ],
@@ -287,7 +287,7 @@
      "li": [
       "Трансфер от отеля и обратно в Аланье, Сиде и окрестных курортах",
       "Транспорт с кондиционером",
-      "Лицензированный профессиональный гид (EN / RU / TR)",
+      "Лицензированный профессиональный гид (EN / RU / TR / DE)",
       "Питание, указанное на странице тура",
       "Страховка"
      ]
@@ -323,7 +323,7 @@
    ],
    "h1": "Ausflüge ab Alanya & Side",
    "sub": "Alle unsere Touren mit ehrlichen Preisen für 2026. Hotelabholung inklusive, lizenzierte Guides, und Sie zahlen am Tag der Tour — keine Online-Vorauszahlung.",
-   "upd": "Aktualisiert: Juli 2026",
+   "upd": "Aktualisiert: Dezember 2026",
    "switch": [
     {
      "href": "/de/excursions-from-alanya",
@@ -350,7 +350,7 @@
       "Kappadokien (2 Tage)",
       "2 Tage / 1 Nacht",
       "Mo, Do",
-      "€50 Ab",
+      "ab €50",
       "€100",
       "Zur Tour →"
      ],
@@ -362,7 +362,7 @@
       "Pamukkale",
       "Ganztags",
       "Di, Do, So",
-      "€40 Ab",
+      "ab €40",
       "€70",
       "Zur Tour →"
      ],
@@ -374,7 +374,7 @@
       "Demre · Myra · Kekova",
       "Ganztags",
       "So",
-      "€55 Ab",
+      "ab €55",
       "€80",
       "Zur Tour →"
      ],
@@ -386,7 +386,7 @@
       "Green Canyon",
       "Entspannter Tag",
       "Mo, Do, Sa",
-      "€30 Ab",
+      "ab €30",
       "Ein Paket",
       "Zur Tour →"
      ],
@@ -398,7 +398,7 @@
       "Privatboot",
       "4 Stunden",
       "Täglich",
-      "€350 Ab",
+      "ab €350",
       "Ein Paket",
       "Zur Tour →"
      ],
@@ -409,7 +409,7 @@
       "Piratenschiff",
       "4 Stunden an Bord",
       "An Bord 10:00–14:00",
-      "€20 Ab",
+      "ab €20",
       "Ein Paket",
       "Zur Tour →"
      ],
@@ -442,7 +442,7 @@
      "li": [
       "Hotelabholung und -rückfahrt in Alanya, Side und den umliegenden Orten",
       "Klimatisierter Transport",
-      "Lizenzierter professioneller Guide (EN / RU / TR)",
+      "Lizenzierter professioneller Guide (EN / RU / TR / DE)",
       "Mahlzeiten laut Tourseite",
       "Reiseversicherung"
      ]
@@ -478,7 +478,7 @@
    ],
    "h1": "Alanya ve Side'den Turlar",
    "sub": "Tüm turlarımız ve dürüst 2026 fiyatları. Otelden alış dahil, rehberlerimiz lisanslı ve ödemeyi tur günü yapıyorsunuz — online ön ödeme yok.",
-   "upd": "Güncellendi: Temmuz 2026",
+   "upd": "Güncellendi: Aralık 2026",
    "switch": [
     {
      "href": "/tr/excursions-from-alanya",
@@ -505,7 +505,7 @@
       "Kapadokya (2 gün)",
       "2 gün / 1 gece",
       "Pzt, Per",
-      "€50 Başlangıç",
+      "€50'den",
       "€100",
       "Turu görüntüle →"
      ],
@@ -517,7 +517,7 @@
       "Pamukkale",
       "Tam gün",
       "Sal, Per, Paz",
-      "€40 Başlangıç",
+      "€40'den",
       "€70",
       "Turu görüntüle →"
      ],
@@ -529,7 +529,7 @@
       "Demre · Myra · Kekova",
       "Tam gün",
       "Paz",
-      "€55 Başlangıç",
+      "€55'den",
       "€80",
       "Turu görüntüle →"
      ],
@@ -541,7 +541,7 @@
       "Green Canyon",
       "Sakin gün",
       "Pzt, Per, Cmt",
-      "€30 Başlangıç",
+      "€30'den",
       "Tek paket",
       "Turu görüntüle →"
      ],
@@ -553,7 +553,7 @@
       "Özel tekne",
       "4 saat",
       "Her gün",
-      "€350 Başlangıç",
+      "€350'den",
       "Tek paket",
       "Turu görüntüle →"
      ],
@@ -564,7 +564,7 @@
       "Korsan gemisi",
       "Teknede 4 saat",
       "Teknede 10:00–14:00",
-      "€20 Başlangıç",
+      "€20'den",
       "Tek paket",
       "Turu görüntüle →"
      ],
@@ -597,7 +597,7 @@
      "li": [
       "Alanya, Side ve çevre tatil beldelerinde otelden alış ve bırakış",
       "Klimalı ulaşım",
-      "Lisanslı profesyonel rehber (EN / RU / TR)",
+      "Lisanslı profesyonel rehber (EN / RU / TR / DE)",
       "Tur sayfasında belirtilen öğünler",
       "Seyahat sigortası"
      ]
@@ -633,7 +633,7 @@
    ],
    "h1": "Екскурсії з Аланії та Сіде",
    "sub": "Усі наші тури з чесними цінами на 2026 рік. Трансфер від готелю включено, гіди ліцензовані, а оплата — у день екскурсії, без передоплати онлайн.",
-   "upd": "Оновлено: липень 2026 р.",
+   "upd": "Оновлено: грудень 2026",
    "switch": [
     {
      "href": "/uk/excursions-from-alanya",
@@ -660,7 +660,7 @@
       "Каппадокія (2 дні)",
       "2 дні / 1 ніч",
       "Пн, чт",
-      "€50 Від",
+      "від €50",
       "€100",
       "Дивитися тур →"
      ],
@@ -672,7 +672,7 @@
       "Памуккале",
       "Цілий день",
       "Вт, чт, нд",
-      "€40 Від",
+      "від €40",
       "€70",
       "Дивитися тур →"
      ],
@@ -684,7 +684,7 @@
       "Демре · Міра · Кекова",
       "Цілий день",
       "Нд",
-      "€55 Від",
+      "від €55",
       "€80",
       "Дивитися тур →"
      ],
@@ -696,7 +696,7 @@
       "Зелений каньйон",
       "Спокійний день",
       "Пн, чт, сб",
-      "€30 Від",
+      "від €30",
       "Один пакет",
       "Дивитися тур →"
      ],
@@ -708,7 +708,7 @@
       "Приватна яхта",
       "4 години",
       "Щодня",
-      "€350 Від",
+      "від €350",
       "Один пакет",
       "Дивитися тур →"
      ],
@@ -719,7 +719,7 @@
       "Піратський корабель",
       "4 години на борту",
       "На борту 10:00–14:00",
-      "€20 Від",
+      "від €20",
       "Один пакет",
       "Дивитися тур →"
      ],
@@ -752,7 +752,7 @@
      "li": [
       "Трансфер від готелю та назад в Аланії, Сіде й довколишніх курортах",
       "Транспорт із кондиціонером",
-      "Ліцензований професійний гід (EN / RU / TR)",
+      "Ліцензований професійний гід (EN / RU / TR / DE)",
       "Харчування, зазначене на сторінці туру",
       "Страхування"
      ]
@@ -788,7 +788,7 @@
    ],
    "h1": "Izleti iz Alanje i Sidea",
    "sub": "Sve naše ture sa poštenim cenama za 2026. Preuzimanje iz hotela je uključeno, vodiči su licencirani, a plaćate na dan ture — bez plaćanja unapred.",
-   "upd": "Ažurirano: jul 2026.",
+   "upd": "Ažurirano: decembar 2026.",
    "switch": [
     {
      "href": "/sr/excursions-from-alanya",
@@ -815,7 +815,7 @@
       "Kapadokija (2 dana)",
       "2 dana / 1 noć",
       "Pon, čet",
-      "€50 Od",
+      "od €50",
       "€100",
       "Vidi turu →"
      ],
@@ -827,7 +827,7 @@
       "Pamukkale",
       "Celodnevna",
       "Uto, čet, ned",
-      "€40 Od",
+      "od €40",
       "€70",
       "Vidi turu →"
      ],
@@ -839,7 +839,7 @@
       "Demre · Mira · Kekova",
       "Celodnevna",
       "Ned",
-      "€55 Od",
+      "od €55",
       "€80",
       "Vidi turu →"
      ],
@@ -851,7 +851,7 @@
       "Zeleni kanjon",
       "Opuštena dnevna",
       "Pon, čet, sub",
-      "€30 Od",
+      "od €30",
       "Jedan paket",
       "Vidi turu →"
      ],
@@ -863,7 +863,7 @@
       "Privatni brod",
       "4 sata",
       "Svakog dana",
-      "€350 Od",
+      "od €350",
       "Jedan paket",
       "Vidi turu →"
      ],
@@ -874,7 +874,7 @@
       "Gusarski brod",
       "4 sata na brodu",
       "Na brodu 10:00–14:00",
-      "€20 Od",
+      "od €20",
       "Jedan paket",
       "Vidi turu →"
      ],
@@ -907,7 +907,7 @@
      "li": [
       "Preuzimanje i povratak do hotela u Alanji, Sideu i okolnim mestima",
       "Klimatizovani prevoz",
-      "Licencirani profesionalni vodič (EN / RU / TR)",
+      "Licencirani profesionalni vodič (EN / RU / TR / DE)",
       "Obroci navedeni na stranici svake ture",
       "Putno osiguranje"
      ]
@@ -943,7 +943,7 @@
    ],
    "h1": "阿拉尼亚和锡德出发的行程",
    "sub": "全部行程，2026 年透明价格。含酒店接送，持证导游，出团当天付款，无需在线预付。",
-   "upd": "更新：2026 年 7 月",
+   "upd": "更新：2026 年 12 月",
    "switch": [
     {
      "href": "/excursions-from-alanya",
@@ -1062,7 +1062,7 @@
      "li": [
       "阿拉尼亚、锡德及附近度假区的酒店接送",
       "空调交通",
-      "持证专业导游（英语/俄语/土耳其语）",
+      "持证专业导游（英语/俄语/土耳其语/德语）",
       "各行程页面列出的餐食",
       "旅游保险"
      ]
@@ -1100,7 +1100,7 @@
    ],
    "h1": "Excursions from Side & Manavgat",
    "sub": "Every tour we run picks up free of charge from Side and the resorts around it. Honest 2026 prices, licensed guides, and you pay on the day — no online prepayment.",
-   "upd": "Updated: July 2026",
+   "upd": "Updated: December 2026",
    "switch": [
     {
      "href": "/excursions-from-alanya",
@@ -1128,8 +1128,8 @@
       "Green Canyon",
       "Relaxed day",
       "Mon, Thu, Sat",
-      "approx. 08:30–09:00",
-      "€30 From",
+      "approx. 09:30–10:00",
+      "from €30",
       "One package",
       "View tour →"
      ],
@@ -1142,7 +1142,7 @@
       "Full day",
       "Tue, Thu, Sun",
       "04:30–05:00",
-      "€40 From",
+      "from €40",
       "€70",
       "View tour →"
      ],
@@ -1155,7 +1155,7 @@
       "Full day",
       "Sun",
       "04:30–05:00",
-      "€55 From",
+      "from €55",
       "€80",
       "View tour →"
      ],
@@ -1167,8 +1167,8 @@
       "Cappadocia (2 days)",
       "2 days / 1 night",
       "Mon, Thu",
-      "early morning",
-      "€50 From",
+      "04:30–04:45",
+      "from €50",
       "€100",
       "View tour →"
      ],
@@ -1216,7 +1216,7 @@
      "li": [
       "Free hotel pickup and drop-off around Side and Manavgat",
       "Air-conditioned transport",
-      "Licensed professional guide (EN / RU / TR)",
+      "Licensed professional guide (EN / RU / TR / DE)",
       "Meals as listed on each tour page",
       "Travel insurance"
      ]
@@ -1252,7 +1252,7 @@
    ],
    "h1": "Экскурсии из Сиде и Манавгата",
    "sub": "Все наши туры включают бесплатный трансфер из отелей Сиде и окрестных курортов. Честные цены 2026 года, лицензированные гиды, оплата в день экскурсии — без предоплаты онлайн.",
-   "upd": "Обновлено: июль 2026",
+   "upd": "Обновлено: декабрь 2026",
    "switch": [
     {
      "href": "/ru/excursions-from-alanya",
@@ -1280,8 +1280,8 @@
       "Зелёный каньон",
       "Спокойный день",
       "Пн, чт, сб",
-      "прим. 08:30–09:00",
-      "€30 От",
+      "прим. 09:30–10:00",
+      "от €30",
       "Один пакет",
       "Смотреть тур →"
      ],
@@ -1294,7 +1294,7 @@
       "Целый день",
       "Вт, чт, вс",
       "04:30–05:00",
-      "€40 От",
+      "от €40",
       "€70",
       "Смотреть тур →"
      ],
@@ -1307,7 +1307,7 @@
       "Целый день",
       "Вс",
       "04:30–05:00",
-      "€55 От",
+      "от €55",
       "€80",
       "Смотреть тур →"
      ],
@@ -1319,8 +1319,8 @@
       "Каппадокия (2 дня)",
       "2 дня / 1 ночь",
       "Пн, чт",
-      "раннее утро",
-      "€50 От",
+      "04:30–04:45",
+      "от €50",
       "€100",
       "Смотреть тур →"
      ],
@@ -1368,7 +1368,7 @@
      "li": [
       "Бесплатный трансфер из отеля и обратно по Сиде и Манавгату",
       "Транспорт с кондиционером",
-      "Лицензированный профессиональный гид (EN / RU / TR)",
+      "Лицензированный профессиональный гид (EN / RU / TR / DE)",
       "Питание согласно программе тура",
       "Страховка"
      ]
@@ -1404,7 +1404,7 @@
    ],
    "h1": "Ausflüge ab Side & Manavgat",
    "sub": "Alle unsere Touren beinhalten die kostenlose Abholung in Side und den umliegenden Ferienorten. Ehrliche Preise für 2026, lizenzierte Guides, Zahlung am Tag der Tour — keine Online-Vorauszahlung.",
-   "upd": "Aktualisiert: Juli 2026",
+   "upd": "Aktualisiert: Dezember 2026",
    "switch": [
     {
      "href": "/de/excursions-from-alanya",
@@ -1432,8 +1432,8 @@
       "Green Canyon",
       "Entspannter Tag",
       "Mo, Do, Sa",
-      "ca. 08:30–09:00",
-      "30 € Ab",
+      "ca. 09:30–10:00",
+      "ab €30",
       "Ein Paket",
       "Zur Tour →"
      ],
@@ -1446,7 +1446,7 @@
       "Ganzer Tag",
       "Di, Do, So",
       "04:30–05:00",
-      "40 € Ab",
+      "ab €40",
       "70 €",
       "Zur Tour →"
      ],
@@ -1459,7 +1459,7 @@
       "Ganzer Tag",
       "So",
       "04:30–05:00",
-      "55 € Ab",
+      "ab €55",
       "80 €",
       "Zur Tour →"
      ],
@@ -1471,8 +1471,8 @@
       "Kappadokien (2 Tage)",
       "2 Tage / 1 Nacht",
       "Mo, Do",
-      "früher Morgen",
-      "50 € Ab",
+      "04:30–04:45",
+      "ab €50",
       "100 €",
       "Zur Tour →"
      ],
@@ -1520,7 +1520,7 @@
      "li": [
       "Kostenlose Hotelabholung und Rückfahrt rund um Side und Manavgat",
       "Klimatisierter Transport",
-      "Lizenzierter Guide (EN / RU / TR)",
+      "Lizenzierter Guide (EN / RU / TR / DE)",
       "Mahlzeiten laut Beschreibung der jeweiligen Tour",
       "Reiseversicherung"
      ]
@@ -1556,7 +1556,7 @@
    ],
    "h1": "Side & Manavgat'tan Turlar",
    "sub": "Tüm turlarımız Side ve çevresindeki tatil beldelerinden ücretsiz otel alışı içerir. Dürüst 2026 fiyatları, profesyonel rehberler ve tur günü ödeme — online ön ödeme yok.",
-   "upd": "Güncellendi: Temmuz 2026",
+   "upd": "Güncellendi: Aralık 2026",
    "switch": [
     {
      "href": "/tr/excursions-from-alanya",
@@ -1584,8 +1584,8 @@
       "Yeşil Kanyon",
       "Rahat bir gün",
       "Pzt, Per, Cmt",
-      "yaklaşık 08:30–09:00",
-      "30 € Başlangıç",
+      "yaklaşık 09:30–10:00",
+      "€30'den",
       "Tek paket",
       "Turu görüntüle →"
      ],
@@ -1598,7 +1598,7 @@
       "Tam gün",
       "Sal, Per, Paz",
       "04:30–05:00",
-      "40 € Başlangıç",
+      "€40'den",
       "70 €",
       "Turu görüntüle →"
      ],
@@ -1611,7 +1611,7 @@
       "Tam gün",
       "Paz",
       "04:30–05:00",
-      "55 € Başlangıç",
+      "€55'den",
       "80 €",
       "Turu görüntüle →"
      ],
@@ -1623,8 +1623,8 @@
       "Kapadokya (2 gün)",
       "2 gün / 1 gece",
       "Pzt, Per",
-      "sabah erken",
-      "50 € Başlangıç",
+      "04:30–04:45",
+      "€50'den",
       "100 €",
       "Turu görüntüle →"
      ],
@@ -1672,7 +1672,7 @@
      "li": [
       "Side ve Manavgat çevresinde ücretsiz otel alış ve bırakış",
       "Klimalı ulaşım",
-      "Lisanslı profesyonel rehber (EN / RU / TR)",
+      "Lisanslı profesyonel rehber (EN / RU / TR / DE)",
       "Her tur sayfasında belirtilen öğünler",
       "Seyahat sigortası"
      ]
@@ -1708,7 +1708,7 @@
    ],
    "h1": "Екскурсії із Сіде та Манавгата",
    "sub": "Усі наші тури включають безкоштовний трансфер із готелів Сіде та довколишніх курортів. Чесні ціни 2026 року, ліцензовані гіди, оплата в день екскурсії — без передоплати онлайн.",
-   "upd": "Оновлено: липень 2026",
+   "upd": "Оновлено: грудень 2026",
    "switch": [
     {
      "href": "/uk/excursions-from-alanya",
@@ -1736,8 +1736,8 @@
       "Зелений каньйон",
       "Спокійний день",
       "Пн, чт, сб",
-      "прибл. 08:30–09:00",
-      "€30 Від",
+      "прибл. 09:30–10:00",
+      "від €30",
       "Один пакет",
       "Дивитися тур →"
      ],
@@ -1750,7 +1750,7 @@
       "Цілий день",
       "Вт, чт, нд",
       "04:30–05:00",
-      "€40 Від",
+      "від €40",
       "€70",
       "Дивитися тур →"
      ],
@@ -1763,7 +1763,7 @@
       "Цілий день",
       "Нд",
       "04:30–05:00",
-      "€55 Від",
+      "від €55",
       "€80",
       "Дивитися тур →"
      ],
@@ -1775,8 +1775,8 @@
       "Каппадокія (2 дні)",
       "2 дні / 1 ніч",
       "Пн, чт",
-      "рано вранці",
-      "€50 Від",
+      "04:30–04:45",
+      "від €50",
       "€100",
       "Дивитися тур →"
      ],
@@ -1824,7 +1824,7 @@
      "li": [
       "Безкоштовний трансфер із готелю та назад у межах Сіде й Манавгата",
       "Транспорт із кондиціонером",
-      "Ліцензований професійний гід (EN / RU / TR)",
+      "Ліцензований професійний гід (EN / RU / TR / DE)",
       "Харчування згідно з програмою туру",
       "Страхування"
      ]
@@ -1860,7 +1860,7 @@
    ],
    "h1": "Izleti iz Side & Manavgata",
    "sub": "Sve naše ture uključuju besplatno preuzimanje iz hotela u Sideu i okolnim mestima. Poštene cene za 2026, licencirani vodiči i plaćanje na dan izleta — bez onlajn pretplate.",
-   "upd": "Ažurirano: jul 2026.",
+   "upd": "Ažurirano: decembar 2026.",
    "switch": [
     {
      "href": "/sr/excursions-from-alanya",
@@ -1888,8 +1888,8 @@
       "Zeleni kanjon",
       "Opušten dan",
       "Pon, čet, sub",
-      "oko 08:30–09:00",
-      "€30 Od",
+      "oko 09:30–10:00",
+      "od €30",
       "Jedan paket",
       "Pogledaj turu →"
      ],
@@ -1898,11 +1898,11 @@
     },
     {
      "cells": [
-      "Pamukale",
+      "Pamukkale",
       "Ceo dan",
       "Uto, čet, ned",
       "04:30–05:00",
-      "€40 Od",
+      "od €40",
       "€70",
       "Pogledaj turu →"
      ],
@@ -1915,7 +1915,7 @@
       "Ceo dan",
       "Ned",
       "04:30–05:00",
-      "€55 Od",
+      "od €55",
       "€80",
       "Pogledaj turu →"
      ],
@@ -1927,8 +1927,8 @@
       "Kapadokija (2 dana)",
       "2 dana / 1 noć",
       "Pon, čet",
-      "rano ujutru",
-      "€50 Od",
+      "04:30–04:45",
+      "od €50",
       "€100",
       "Pogledaj turu →"
      ],
@@ -1976,7 +1976,7 @@
      "li": [
       "Besplatno preuzimanje i povratak do hotela u Sideu i Manavgatu",
       "Prevoz sa klimom",
-      "Licencirani profesionalni vodič (EN / RU / TR)",
+      "Licencirani profesionalni vodič (EN / RU / TR / DE)",
       "Obroci navedeni na stranici svake ture",
       "Putno osiguranje"
      ]
@@ -2012,7 +2012,7 @@
    ],
    "h1": "锡德和马纳夫加特出发的行程",
    "sub": "我们所有行程都提供锡德及周边度假区的免费接送。2026 年透明价格，持证导游，出团当天付款，无需在线预付。",
-   "upd": "更新：2026 年 7 月",
+   "upd": "更新：2026 年 12 月",
    "switch": [
     {
      "href": "/excursions-from-alanya",
@@ -2040,7 +2040,7 @@
       "绿色峡谷",
       "轻松的一天",
       "周一、周四、周六",
-      "约 08:30–09:00",
+      "约 09:30–10:00",
       "€30 起",
       "仅一种套餐",
       "查看行程 →"
@@ -2079,7 +2079,7 @@
       "卡帕多奇亚（2 天）",
       "2 天 1 晚",
       "周一、周四",
-      "清晨",
+      "04:30–04:45",
       "€50 起",
       "€100",
       "查看行程 →"
@@ -2128,7 +2128,7 @@
      "li": [
       "锡德和马纳夫加特周边免费酒店接送",
       "空调交通",
-      "持证专业导游（英语/俄语/土耳其语）",
+      "持证专业导游（英语/俄语/土耳其语/德语）",
       "各行程页面列出的餐食",
       "旅游保险"
      ]

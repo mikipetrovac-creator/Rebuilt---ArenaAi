@@ -93,7 +93,7 @@
         "Round-trip transportation in air-conditioned bus",
         "1-night accommodation in a hotel",
         "Dinner and breakfast at the hotel",
-        "Professional EN / RUS / TUR speaking guide",
+        "Professional EN / RU / TR / DE speaking guide",
         "Entrance fees to Underground City",
         "Travel insurance"
        ],
@@ -129,7 +129,7 @@
         "Round-trip transportation in air-conditioned bus",
         "1-night accommodation in a hotel",
         "2 breakfasts, 2 lunches, 1 dinner",
-        "Professional EN / RUS / TUR speaking guide",
+        "Professional EN / RU / TR / DE speaking guide",
         "Entrance fees to museums and sites",
         "Travel insurance"
        ],
@@ -287,7 +287,7 @@
         },
         {
          "mark": "10",
-         "name": "Red Valley at sunset",
+         "name": "Red Valley at sunset (optional, €15)",
          "info": {
           "title": "Red Valley at Sunset",
           "badge": "Special Highlight • Day 1 • Sunset Experience",
@@ -438,7 +438,7 @@
      "faq": [
       {
        "q": "What is the hotel accommodation like on this tour?",
-       "a": "We stay in a comfortable, standard boutique hotel in Cappadocia. Double or triple rooms equipped with private bathrooms, hot water, and heating/cooling are fully included in the tour price. A single room option is available upon request for a €15 supplement. If you prefer accommodation in a premium cave hotel, this can also be arranged upon request for an additional charge. Dinner on Day 1 and breakfast on Day 2 are included at the hotel."
+       "a": "We stay in a comfortable 4-star hotel in Cappadocia. Double or triple rooms equipped with private bathrooms, hot water, and heating/cooling are fully included in the tour price. A single room option is available upon request for a €15 supplement. If you prefer accommodation in a premium cave hotel, this can also be arranged upon request for an additional charge. Dinner on Day 1 and breakfast on Day 2 are included at the hotel."
       },
       {
        "q": "How do we book the Hot Air Balloon flight?",
@@ -459,6 +459,10 @@
       {
        "q": "What time do the balloons take off in Cappadocia?",
        "a": "Balloons launch at first light, about 30–60 minutes before sunrise — in summer that means roughly 05:00–05:30, in winter closer to 06:30–07:00. Pickup from your hotel in Cappadocia is about an hour before takeoff, so you arrive while the balloons are still being inflated. The flight itself lasts around one hour."
+      },
+      {
+       "q": "What happens if the weather is bad?",
+       "a": "From 15 November we run our winter schedule. Tours go ahead on the days shown, but every departure, and sometimes the order of the stops, depends on the weather and road conditions. If a tour cannot run safely, we contact you in advance via WhatsApp, Viber, Telegram or MAX and arrange another date. You pay only on the day of the tour, so a cancelled departure never costs you anything."
       }
      ],
      "about": {
@@ -516,7 +520,7 @@
         "Трансфер туда и обратно на комфортабельном автобусе",
         "Проживание 1 ночь в отеле",
         "Ужин и завтрак в отеле",
-        "Профессиональный гид (EN / RUS / TUR)",
+        "Профессиональный гид (EN / RU / TR / DE)",
         "Вход в подземный город",
         "Туристическая страховка"
        ],
@@ -552,7 +556,7 @@
         "Трансфер туда и обратно на комфортабельном автобусе",
         "Проживание 1 ночь в отеле",
         "2 завтрака, 2 обеда, 1 ужин",
-        "Профессиональный гид (EN / RUS / TUR)",
+        "Профессиональный гид (EN / RU / TR / DE)",
         "Входные билеты в музеи и достопримечательности",
         "Туристическая страховка"
        ],
@@ -710,7 +714,7 @@
         },
         {
          "mark": "10",
-         "name": "Красная долина на закате",
+         "name": "Красная долина на закате (по желанию, €15)",
          "info": {
           "title": "Красная Долина на закате",
           "badge": "Особое событие • День 1 • Закатный обзор",
@@ -861,7 +865,7 @@
      "faq": [
       {
        "q": "Каков отель размещения в этом туре?",
-       "a": "Мы размещаемся в комфортабельном стандартном бутик-отеле в Каппадокии. Двухместные или трёхместные номера с собственной ванной комнатой, горячей водой и системой отопления/охлаждения полностью включены в стоимость тура. Одноместное размещение доступно по запросу за доплату €15. Если вы предпочитаете размещение в премиум пещерном отеле, это также можно организовать по запросу за дополнительную плату. Ужин в первый день и завтрак во второй день включены в отеле."
+       "a": "Мы размещаемся в комфортабельном отеле 4* в Каппадокии. Двухместные или трёхместные номера с собственной ванной комнатой, горячей водой и системой отопления/охлаждения полностью включены в стоимость тура. Одноместное размещение доступно по запросу за доплату €15. Если вы предпочитаете размещение в премиум пещерном отеле, это также можно организовать по запросу за дополнительную плату. Ужин в первый день и завтрак во второй день включены в отеле."
       },
       {
        "q": "Как забронировать полёт на воздушном шаре?",
@@ -882,6 +886,10 @@
       {
        "q": "Во сколько взлетают воздушные шары в Каппадокии?",
        "a": "Шары поднимаются на рассвете, примерно за 30–60 минут до восхода солнца: летом это около 05:00–05:30, зимой ближе к 06:30–07:00. Из отеля в Каппадокии вас забирают примерно за час до взлёта, чтобы вы застали момент наполнения шаров. Сам полёт длится около часа."
+      },
+      {
+       "q": "Что будет, если погода плохая?",
+       "a": "С 15 ноября действует зимнее расписание. Туры проводятся в указанные дни, но каждый выезд, а иногда и порядок остановок, зависит от погоды и состояния дорог. Если тур нельзя провести безопасно, мы заранее свяжемся с вами в WhatsApp, Viber, Telegram или MAX и согласуем другую дату. Оплата — только в день тура, поэтому отменённый выезд ничего вам не стоит."
       }
      ],
      "about": {
@@ -939,7 +947,7 @@
         "Hin- und Rücktransfer im klimatisierten Bus",
         "1 Übernachtung im Hotel",
         "Abendessen und Frühstück im Hotel",
-        "Professioneller EN / RUS / TUR sprechender Reiseführer",
+        "Professioneller EN / RU / TR / DE sprechender Reiseführer",
         "Eintritt zur unterirdischen Stadt",
         "Reiseversicherung"
        ],
@@ -975,7 +983,7 @@
         "Hin- und Rücktransfer im klimatisierten Bus",
         "1 Übernachtung im Hotel",
         "2 Frühstücke, 2 Mittagessen, 1 Abendessen",
-        "Professioneller EN / RUS / TUR sprechender Reiseführer",
+        "Professioneller EN / RU / TR / DE sprechender Reiseführer",
         "Eintrittsgelder für Museen und Sehenswürdigkeiten",
         "Reiseversicherung"
        ],
@@ -1133,7 +1141,7 @@
         },
         {
          "mark": "10",
-         "name": "Rotes Tal bei Sonnenuntergang",
+         "name": "Rotes Tal bei Sonnenuntergang (optional, €15)",
          "info": {
           "title": "Red Valley (Rotes Tal) zum Sonnenuntergang",
           "badge": "Besonderes Highlight • Tag 1 • Sonnenuntergangs-Erlebnis",
@@ -1284,7 +1292,7 @@
      "faq": [
       {
        "q": "Wie ist die Hotelunterkunft auf dieser Tour?",
-       "a": "Wir übernachten in einem komfortablen, standardmäßigen Boutique-Hotel in Kappadokien. Doppel- oder Dreibettzimmer mit privatem Badezimmer, warmem Wasser und Heizung/Klimaanlage sind im Tourpreis vollständig enthalten. Eine Einzelzimmeroption ist gegen einen Aufpreis von €15 auf Anfrage verfügbar. Wenn Sie eine Unterkunft in einem Premium-Höhlenhotel bevorzugen, kann dies auch auf Anfrage gegen Aufpreis arrangiert werden. Abendessen am 1. Tag und Frühstück am 2. Tag sind im Hotel inbegriffen."
+       "a": "Wir übernachten in einem komfortablen 4-Sterne-Hotel in Kappadokien. Doppel- oder Dreibettzimmer mit privatem Badezimmer, warmem Wasser und Heizung/Klimaanlage sind im Tourpreis vollständig enthalten. Eine Einzelzimmeroption ist gegen einen Aufpreis von €15 auf Anfrage verfügbar. Wenn Sie eine Unterkunft in einem Premium-Höhlenhotel bevorzugen, kann dies auch auf Anfrage gegen Aufpreis arrangiert werden. Abendessen am 1. Tag und Frühstück am 2. Tag sind im Hotel inbegriffen."
       },
       {
        "q": "Wie buchen wir den Heißluftballonflug?",
@@ -1305,6 +1313,10 @@
       {
        "q": "Wann starten die Ballons in Kappadokien?",
        "a": "Die Ballons starten im ersten Tageslicht, etwa 30–60 Minuten vor Sonnenaufgang — im Sommer also gegen 05:00–05:30 Uhr, im Winter eher gegen 06:30–07:00 Uhr. Die Abholung vom Hotel in Kappadokien erfolgt rund eine Stunde vor dem Start, sodass Sie das Aufblasen der Ballons noch miterleben. Die Fahrt selbst dauert etwa eine Stunde."
+      },
+      {
+       "q": "Was passiert bei schlechtem Wetter?",
+       "a": "Ab dem 15. November gilt unser Winterfahrplan. Die Touren finden an den angegebenen Tagen statt, doch jede Abfahrt und manchmal auch die Reihenfolge der Stopps hängen von Wetter und Straßenverhältnissen ab. Kann eine Tour nicht sicher stattfinden, melden wir uns rechtzeitig per WhatsApp, Viber, Telegram oder MAX und vereinbaren einen anderen Termin. Sie zahlen erst am Tourtag, daher kostet Sie eine abgesagte Abfahrt nichts."
       }
      ],
      "about": {
@@ -1362,7 +1374,7 @@
         "Klimalı otobüsle gidiş-dönüş ulaşım",
         "Otelde 1 gece konaklama",
         "Otelde akşam yemeği ve kahvaltı",
-        "Profesyonel EN / RUS / TUR konuşan rehber",
+        "Profesyonel EN / RU / TR / DE konuşan rehber",
         "Yeraltı Şehri giriş ücretleri",
         "Seyahat sigortası"
        ],
@@ -1398,7 +1410,7 @@
         "Klimalı otobüsle gidiş-dönüş ulaşım",
         "Otelde 1 gece konaklama",
         "2 kahvaltı, 2 öğle yemeği, 1 akşam yemeği",
-        "Profesyonel EN / RUS / TUR konuşan rehber",
+        "Profesyonel EN / RU / TR / DE konuşan rehber",
         "Müze ve mekanlara giriş ücretleri",
         "Seyahat sigortası"
        ],
@@ -1556,7 +1568,7 @@
         },
         {
          "mark": "10",
-         "name": "Gün batımında Kızıl Vadi",
+         "name": "Gün batımında Kızıl Vadi (isteğe bağlı, €15)",
          "info": {
           "title": "Gün Batımında Kızıl Vadi",
           "badge": "Özel Detay • 1. Gün • Gün Batımı Deneyimi",
@@ -1707,7 +1719,7 @@
      "faq": [
       {
        "q": "Bu turda otel konaklaması nasıl?",
-       "a": "Kapadokya'da konforlu, standart bir butik otelde kalıyoruz. Özel banyo, sıcak su ve ısıtma/soğutma sistemi ile donatılmış çift veya üç kişilik odalar tur fiyatına tamamen dahildir. Tek kişilik oda seçeneği talep üzerine €15 ek ücretle mevcuttur. Premium bir mağara otelde konaklamayı tercih ederseniz, bu da ek ücret karşılığında talep üzerine ayarlanabilir. 1. gün akşam yemeği ve 2. gün kahvaltı otelde dahildir."
+       "a": "Kapadokya'da konforlu, 4 yıldızlı bir otelde kalıyoruz. Özel banyo, sıcak su ve ısıtma/soğutma sistemi ile donatılmış çift veya üç kişilik odalar tur fiyatına tamamen dahildir. Tek kişilik oda seçeneği talep üzerine €15 ek ücretle mevcuttur. Premium bir mağara otelde konaklamayı tercih ederseniz, bu da ek ücret karşılığında talep üzerine ayarlanabilir. 1. gün akşam yemeği ve 2. gün kahvaltı otelde dahildir."
       },
       {
        "q": "Sıcak Hava Balonu turunu nasıl rezerve ederiz?",
@@ -1728,6 +1740,10 @@
       {
        "q": "Kapadokya'da balonlar saat kaçta kalkar?",
        "a": "Balonlar gün ağarırken, gün doğumundan yaklaşık 30–60 dakika önce havalanır — yazın 05:00–05:30, kışın ise 06:30–07:00 civarı. Kapadokya'daki otelinizden alım kalkıştan yaklaşık bir saat önce yapılır, böylece balonların şişirilme anına yetişirsiniz. Uçuşun kendisi yaklaşık bir saat sürer."
+      },
+      {
+       "q": "Hava kötü olursa ne olur?",
+       "a": "15 Kasım'dan itibaren kış programımız geçerlidir. Turlar belirtilen günlerde düzenlenir, ancak her hareket ve bazen ziyaret sırası hava ve yol koşullarına bağlıdır. Bir tur güvenli şekilde yapılamıyorsa sizinle önceden WhatsApp, Viber, Telegram veya MAX üzerinden iletişime geçer ve başka bir tarih belirleriz. Ödeme yalnızca tur günü yapıldığı için iptal edilen bir hareket size hiçbir maliyet getirmez."
       }
      ],
      "about": {
@@ -1785,7 +1801,7 @@
         "Трансфер туди і назад на комфортабельному автобусі",
         "Проживання 1 ніч у готелі",
         "Вечеря та сніданок у готелі",
-        "Професійний гід (EN / RUS / TUR)",
+        "Професійний гід (EN / RU / TR / DE)",
         "Вхід до підземного міста",
         "Туристична страховка"
        ],
@@ -1821,7 +1837,7 @@
         "Трансфер туди і назад на комфортабельному автобусі",
         "Проживання 1 ніч у готелі",
         "2 сніданки, 2 обіди, 1 вечеря",
-        "Професійний гід (EN / RUS / TUR)",
+        "Професійний гід (EN / RU / TR / DE)",
         "Вхідні квитки до музеїв та пам'яток",
         "Туристична страховка"
        ],
@@ -1979,7 +1995,7 @@
         },
         {
          "mark": "10",
-         "name": "Червона долина на заході сонця",
+         "name": "Червона долина на заході сонця (за бажанням, €15)",
          "info": {
           "title": "Червона Долина на заході сонця",
           "badge": "Особлива подія • День 1 • Захід сонця",
@@ -2130,7 +2146,7 @@
      "faq": [
       {
        "q": "Який готель для проживання в цьому турі?",
-       "a": "Ми зупиняємось у комфортабельному стандартному бутик-готелі в Каппадокії. Двомісні або тримісні номери з приватною ванною кімнатою, гарячою водою та системою опалення/охолодження повністю включені у вартість туру. Одномісний номер доступний за запитом за доплату €15. Якщо ви віддаєте перевагу проживанню у преміум печерному готелі, це також можна організувати за запитом за додаткову плату. Вечеря в перший день та сніданок у другий день включені в готелі."
+       "a": "Ми зупиняємось у комфортабельному готелі 4* в Каппадокії. Двомісні або тримісні номери з приватною ванною кімнатою, гарячою водою та системою опалення/охолодження повністю включені у вартість туру. Одномісний номер доступний за запитом за доплату €15. Якщо ви віддаєте перевагу проживанню у преміум печерному готелі, це також можна організувати за запитом за додаткову плату. Вечеря в перший день та сніданок у другий день включені в готелі."
       },
       {
        "q": "Як забронювати політ на повітряній кулі?",
@@ -2151,6 +2167,10 @@
       {
        "q": "О котрій злітають повітряні кулі в Каппадокії?",
        "a": "Кулі піднімаються на світанку, приблизно за 30–60 хвилин до сходу сонця: влітку це близько 05:00–05:30, взимку ближче до 06:30–07:00. З готелю в Каппадокії вас забирають десь за годину до зльоту, щоб ви застали момент наповнення куль. Сам політ триває близько години."
+      },
+      {
+       "q": "Що буде, якщо погода погана?",
+       "a": "З 15 листопада діє зимовий розклад. Тури проводяться у вказані дні, але кожен виїзд, а іноді й порядок зупинок, залежить від погоди та стану доріг. Якщо тур неможливо провести безпечно, ми заздалегідь зв'яжемося з вами у WhatsApp, Viber, Telegram або MAX і погодимо іншу дату. Оплата — лише в день туру, тож скасований виїзд нічого вам не коштує."
       }
      ],
      "about": {
@@ -2208,7 +2228,7 @@
         "Povratni prevoz klimatizovanim autobusom",
         "1 noćenje u hotelu",
         "Večera i doručak u hotelu",
-        "Profesionalni vodič (EN / RUS / TUR)",
+        "Profesionalni vodič (EN / RU / TR / DE)",
         "Ulaz u podzemni grad",
         "Putno osiguranje"
        ],
@@ -2244,7 +2264,7 @@
         "Povratni prevoz klimatizovanim autobusom",
         "1 noćenje u hotelu",
         "2 doručka, 2 ručka, 1 večera",
-        "Profesionalni vodič (EN / RUS / TUR)",
+        "Profesionalni vodič (EN / RU / TR / DE)",
         "Ulaznice za muzeje i znamenitosti",
         "Putno osiguranje"
        ],
@@ -2402,7 +2422,7 @@
         },
         {
          "mark": "10",
-         "name": "Crvena dolina na zalasku sunca",
+         "name": "Crvena dolina na zalasku sunca (opciono, €15)",
          "info": {
           "title": "Crvena Dolina u suton",
           "badge": "Specijalni detalj • Dan 1 • Zalazak sunca",
@@ -2553,7 +2573,7 @@
      "faq": [
       {
        "q": "Kakav je hotel za smeštaj na ovoj turi?",
-       "a": "Smeštamo se u udobnom, standardnom butik hotelu u Kapadokiji. Dvokrevetne ili trokrevetne sobe sa privatnim kupatilom, toplom vodom i grejanjem/hlađenjem u potpunosti su uključene u cenu ture. Jednokrevetna soba je dostupna na zahtev, uz doplatu od €15. Ako preferirate smeštaj u premium pećinskom hotelu, to se takođe može organizovati na zahtev uz doplatu. Večera prvog dana i doručak drugog dana uključeni su u hotelu."
+       "a": "Smeštamo se u udobnom hotelu sa 4 zvezdice u Kapadokiji. Dvokrevetne ili trokrevetne sobe sa privatnim kupatilom, toplom vodom i grejanjem/hlađenjem u potpunosti su uključene u cenu ture. Jednokrevetna soba je dostupna na zahtev, uz doplatu od €15. Ako preferirate smeštaj u premium pećinskom hotelu, to se takođe može organizovati na zahtev uz doplatu. Večera prvog dana i doručak drugog dana uključeni su u hotelu."
       },
       {
        "q": "Kako rezervišemo let balonom na topli vazduh?",
@@ -2574,6 +2594,10 @@
       {
        "q": "U koliko sati poleću baloni u Kapadokiji?",
        "a": "Baloni poleću u prvo svetlo, oko 30–60 minuta pre izlaska sunca — leti je to oko 05:00–05:30, a zimi bliže 06:30–07:00. Preuzimanje iz hotela u Kapadokiji je otprilike sat vremena pre poletanja, tako da stignete da vidite punjenje balona. Sam let traje oko sat vremena."
+      },
+      {
+       "q": "Šta ako je loše vreme?",
+       "a": "Od 15. novembra važi zimski raspored. Ture se održavaju u navedene dane, ali svaki polazak, a ponekad i redosled obilazaka, zavisi od vremenskih prilika i stanja na putevima. Ako tura ne može bezbedno da se održi, javljamo vam se na vreme preko WhatsApp-a, Viber-a, Telegram-a ili MAX-a i dogovaramo drugi termin. Plaća se tek na dan ture, pa vas otkazan polazak ništa ne košta."
       }
      ],
      "about": {
@@ -2631,7 +2655,7 @@
         "空调大巴往返交通",
         "酒店住宿 1 晚",
         "酒店晚餐和早餐",
-        "专业导游（英语/俄语/土耳其语）",
+        "专业导游（英语/俄语/土耳其语/德语）",
         "地下城门票",
         "旅游保险"
        ],
@@ -2667,7 +2691,7 @@
         "空调大巴往返交通",
         "酒店住宿 1 晚",
         "2 顿早餐、2 顿午餐、1 顿晚餐",
-        "专业导游（英语/俄语/土耳其语）",
+        "专业导游（英语/俄语/土耳其语/德语）",
         "博物馆和景点门票",
         "旅游保险"
        ],
@@ -2825,7 +2849,7 @@
         },
         {
          "mark": "10",
-         "name": "日落时分的红谷",
+         "name": "日落时分的红谷（可选，€15）",
          "info": {
           "title": "日落时分的红谷",
           "badge": "必看亮点 • 第 1 天 • 日落体验",
@@ -2976,7 +3000,7 @@
      "faq": [
       {
        "q": "这个行程住什么样的酒店？",
-       "a": "我们入住卡帕多奇亚舒适的标准精品酒店。双人间或三人间，带独立卫浴、热水和冷暖空调，全部包含在团费中。如需单人间，可另付 €15。如果您想住高级洞穴酒店，也可以按需安排，需额外付费。第 1 天晚餐和第 2 天早餐在酒店享用，均已包含。"
+       "a": "我们入住卡帕多奇亚舒适的四星级酒店。双人间或三人间，带独立卫浴、热水和冷暖空调，全部包含在团费中。如需单人间，可另付 €15。如果您想住高级洞穴酒店，也可以按需安排，需额外付费。第 1 天晚餐和第 2 天早餐在酒店享用，均已包含。"
       },
       {
        "q": "热气球怎么预订？",
@@ -2997,6 +3021,10 @@
       {
        "q": "卡帕多奇亚的热气球几点起飞？",
        "a": "热气球在破晓时分起飞，大约在日出前 30–60 分钟：夏季约 05:00–05:30，冬季约 06:30–07:00。在卡帕多奇亚酒店的接送时间约为起飞前一小时，您到达时热气球还在充气。飞行本身约一小时。"
+      },
+      {
+       "q": "天气不好怎么办？",
+       "a": "自 11 月 15 日起执行冬季时间表。行程按所列日期出发，但每次出发以及有时的游览顺序都取决于天气和路况。如果行程无法安全进行，我们会提前通过微信、WhatsApp、Viber、Telegram 或 MAX 联系您并另行安排日期。您只需在出团当天付款，因此取消的出发不会让您产生任何费用。"
       }
      ],
      "about": {
@@ -3037,6 +3065,64 @@
    },
    "video": {
     "yt": "RBwqravYIQo"
+   },
+   "pickup": {
+    "alanya": [
+     [
+      "Mahmutlar",
+      "02:45"
+     ],
+     [
+      "Oba",
+      "03:00"
+     ],
+     [
+      "@alanya",
+      "03:15"
+     ],
+     [
+      "Konaklı",
+      "03:30–03:45"
+     ],
+     [
+      "Türkler",
+      "04:00"
+     ],
+     [
+      "Avsallar",
+      "04:15"
+     ],
+     [
+      "Okurcalar",
+      "04:45"
+     ],
+     [
+      "Kızılağaç",
+      "05:00"
+     ]
+    ],
+    "side": [
+     [
+      "Titreyengöl",
+      "04:45"
+     ],
+     [
+      "@side",
+      "04:40"
+     ],
+     [
+      "Kumköy",
+      "04:35"
+     ],
+     [
+      "Evrenseki",
+      "04:30"
+     ],
+     [
+      "Gündoğdu",
+      "04:30"
+     ]
+    ]
    }
   },
   "pamukkale": {
@@ -3132,7 +3218,7 @@
        "note": "Entrance fees paid on-site",
        "included": [
         "Round-trip air-conditioned bus",
-        "Professional EN / RUS / TUR guide",
+        "Professional EN / RU / TR / DE guide",
         "Breakfast",
         "Lunch & dinner (Open Buffet)",
         "Travel insurance"
@@ -3148,7 +3234,7 @@
         "Swimwear and towel (for Cleopatra's Antique Pool)",
         "Comfortable walking shoes & flip-flops",
         "Sunglasses, sun cream & sun hat",
-        "Breakfast lunch box (order at hotel reception the day before)",
+        "Warm jacket (winter mornings and evenings are cold)",
         "Bottle of water for the road",
         "Camera or smartphone for photos",
         "Extra money for entrance fees, drinks, personal expenses and souvenirs"
@@ -3165,7 +3251,7 @@
         "Entrance to the Pamukkale travertines",
         "Entrance to Hierapolis Ancient City",
         "Lunch & dinner (Open Buffet)",
-        "Professional EN / RUS / TUR guide",
+        "Professional EN / RU / TR / DE guide",
         "Travel insurance"
        ],
        "excluded": [
@@ -3178,7 +3264,7 @@
         "Swimwear and towel (for Cleopatra's Antique Pool)",
         "Comfortable walking shoes & flip-flops",
         "Sunglasses, sun cream & sun hat",
-        "Breakfast lunch box (order at hotel reception the day before)",
+        "Warm jacket (winter mornings and evenings are cold)",
         "Bottle of water for the road",
         "Camera or smartphone for photos",
         "Extra money for entrance fees, drinks, personal expenses and souvenirs"
@@ -3203,6 +3289,14 @@
         },
         {
          "mark": "04",
+         "name": "Onyx workshop visit"
+        },
+        {
+         "mark": "05",
+         "name": "Lunch (Open Buffet)"
+        },
+        {
+         "mark": "06",
          "name": "The white travertine terraces of Pamukkale",
          "info": {
           "title": "The White Travertine Terraces",
@@ -3217,7 +3311,7 @@
          }
         },
         {
-         "mark": "05",
+         "mark": "07",
          "name": "Hierapolis Ancient City & Roman theatre",
          "info": {
           "title": "Hierapolis Ancient City",
@@ -3232,7 +3326,7 @@
          }
         },
         {
-         "mark": "06",
+         "mark": "08",
          "name": "Cleopatra's Antique Pool (optional swim)",
          "info": {
           "title": "Cleopatra's Antique Pool",
@@ -3247,19 +3341,15 @@
          }
         },
         {
-         "mark": "07",
-         "name": "Lunch (Open Buffet)"
-        },
-        {
-         "mark": "08",
-         "name": "Free time & photo stops"
-        },
-        {
          "mark": "09",
-         "name": "Stops at an onyx workshop and a local wine shop"
+         "name": "Local wine shop"
         },
         {
          "mark": "10",
+         "name": "Dinner at a restaurant"
+        },
+        {
+         "mark": "11",
          "name": "Return to Alanya / Side"
         }
        ]
@@ -3273,6 +3363,10 @@
       {
        "q": "Where and when will I be picked up?",
        "a": "We offer free hotel pickup from Alanya and Side (and nearby resorts). Because Pamukkale is a few hours away, pickup is early — typically between 01:45 and 05:00, depending on your hotel. Your exact time is confirmed via WhatsApp, Viber, Telegram or MAX the evening before."
+      },
+      {
+       "q": "What happens if the weather is bad?",
+       "a": "From 15 November we run our winter schedule. Tours go ahead on the days shown, but every departure, and sometimes the order of the stops, depends on the weather and road conditions. If a tour cannot run safely, we contact you in advance via WhatsApp, Viber, Telegram or MAX and arrange another date. You pay only on the day of the tour, so a cancelled departure never costs you anything."
       },
       {
        "q": "What should I bring on the tour?",
@@ -3343,7 +3437,7 @@
        "note": "Входные билеты оплачиваются на месте",
        "included": [
         "Автобус с кондиционером (туда-обратно)",
-        "Профессиональный гид (EN / RU / TR)",
+        "Профессиональный гид (EN / RU / TR / DE)",
         "Завтрак",
         "Обед и ужин (шведский стол)",
         "Страховка"
@@ -3359,7 +3453,7 @@
         "Купальник и полотенце (для бассейна Клеопатры)",
         "Удобную обувь и шлёпанцы",
         "Солнцезащитные очки, крем и шляпу",
-        "Ланч-бокс с завтраком (закажите на ресепшене за день до выезда)",
+        "Тёплая куртка (зимой утром и вечером холодно)",
         "Бутылку воды в дорогу",
         "Камеру или смартфон для фото",
         "Дополнительные деньги на входные билеты, напитки, личные расходы и сувениры"
@@ -3376,7 +3470,7 @@
         "Вход к травертинам Памуккале",
         "Вход в древний город Иераполис",
         "Обед и ужин (шведский стол)",
-        "Профессиональный гид (EN / RU / TR)",
+        "Профессиональный гид (EN / RU / TR / DE)",
         "Страховка"
        ],
        "excluded": [
@@ -3389,7 +3483,7 @@
         "Купальник и полотенце (для бассейна Клеопатры)",
         "Удобную обувь и шлёпанцы",
         "Солнцезащитные очки, крем и шляпу",
-        "Ланч-бокс с завтраком (закажите на ресепшене за день до выезда)",
+        "Тёплая куртка (зимой утром и вечером холодно)",
         "Бутылку воды в дорогу",
         "Камеру или смартфон для фото",
         "Дополнительные деньги на входные билеты, напитки, личные расходы и сувениры"
@@ -3414,6 +3508,14 @@
         },
         {
          "mark": "04",
+         "name": "Посещение мастерской оникса"
+        },
+        {
+         "mark": "05",
+         "name": "Обед (шведский стол)"
+        },
+        {
+         "mark": "06",
          "name": "Белые травертиновые террасы Памуккале",
          "info": {
           "title": "Белые травертиновые террасы",
@@ -3428,7 +3530,7 @@
          }
         },
         {
-         "mark": "05",
+         "mark": "07",
          "name": "Древний город Иераполис и римский театр",
          "info": {
           "title": "Древний город Иераполис",
@@ -3443,7 +3545,7 @@
          }
         },
         {
-         "mark": "06",
+         "mark": "08",
          "name": "Античный бассейн Клеопатры (купание по желанию)",
          "info": {
           "title": "Античный бассейн Клеопатры",
@@ -3458,19 +3560,15 @@
          }
         },
         {
-         "mark": "07",
-         "name": "Обед (шведский стол)"
-        },
-        {
-         "mark": "08",
-         "name": "Свободное время и фотопаузы"
-        },
-        {
          "mark": "09",
-         "name": "Остановки в мастерской оникса и местном винном магазине"
+         "name": "Местный винный магазин"
         },
         {
          "mark": "10",
+         "name": "Ужин в ресторане"
+        },
+        {
+         "mark": "11",
          "name": "Возвращение в Аланью / Сиде"
         }
        ]
@@ -3484,6 +3582,10 @@
       {
        "q": "Где и когда меня заберут?",
        "a": "Мы предлагаем бесплатный трансфер от отелей Аланьи и Сиде (и соседних курортов). Памуккале находится в нескольких часах пути, поэтому выезд ранний — обычно с 01:45 до 05:00, в зависимости от отеля. Точное время подтверждаем в WhatsApp, Viber, Telegram или MAX накануне вечером."
+      },
+      {
+       "q": "Что будет, если погода плохая?",
+       "a": "С 15 ноября действует зимнее расписание. Туры проводятся в указанные дни, но каждый выезд, а иногда и порядок остановок, зависит от погоды и состояния дорог. Если тур нельзя провести безопасно, мы заранее свяжемся с вами в WhatsApp, Viber, Telegram или MAX и согласуем другую дату. Оплата — только в день тура, поэтому отменённый выезд ничего вам не стоит."
       },
       {
        "q": "Что взять с собой в тур?",
@@ -3554,7 +3656,7 @@
        "note": "Eintritte vor Ort zu zahlen",
        "included": [
         "Klimatisierter Bus (Hin- und Rückfahrt)",
-        "Professioneller Guide (EN / RU / TR)",
+        "Professioneller Guide (EN / RU / TR / DE)",
         "Frühstück",
         "Mittag- & Abendessen (Buffet)",
         "Reiseversicherung"
@@ -3570,7 +3672,7 @@
         "Badesachen und Handtuch (für den Antiken Pool der Kleopatra)",
         "Bequeme Wanderschuhe & Flip-Flops",
         "Sonnenbrille, Sonnencreme & Hut",
-        "Frühstücks-Lunchbox (am Vortag an der Hotelrezeption bestellen)",
+        "Warme Jacke (im Winter sind Morgen und Abend kalt)",
         "Flasche Wasser für unterwegs",
         "Kamera oder Smartphone für Fotos",
         "Zusätzliches Geld für Eintrittsgelder, Getränke, persönliche Ausgaben und Souvenirs"
@@ -3587,7 +3689,7 @@
         "Eintritt zu den Sinterterrassen von Pamukkale",
         "Eintritt zur antiken Stadt Hierapolis",
         "Mittag- & Abendessen (Buffet)",
-        "Professioneller Guide (EN / RU / TR)",
+        "Professioneller Guide (EN / RU / TR / DE)",
         "Reiseversicherung"
        ],
        "excluded": [
@@ -3600,7 +3702,7 @@
         "Badesachen und Handtuch (für den Antiken Pool der Kleopatra)",
         "Bequeme Wanderschuhe & Flip-Flops",
         "Sonnenbrille, Sonnencreme & Hut",
-        "Frühstücks-Lunchbox (am Vortag an der Hotelrezeption bestellen)",
+        "Warme Jacke (im Winter sind Morgen und Abend kalt)",
         "Flasche Wasser für unterwegs",
         "Kamera oder Smartphone für Fotos",
         "Zusätzliches Geld für Eintrittsgelder, Getränke, persönliche Ausgaben und Souvenirs"
@@ -3625,6 +3727,14 @@
         },
         {
          "mark": "04",
+         "name": "Besuch einer Onyx-Werkstatt"
+        },
+        {
+         "mark": "05",
+         "name": "Mittagessen (Buffet)"
+        },
+        {
+         "mark": "06",
          "name": "Die weißen Sinterterrassen von Pamukkale",
          "info": {
           "title": "Die weißen Sinterterrassen",
@@ -3639,7 +3749,7 @@
          }
         },
         {
-         "mark": "05",
+         "mark": "07",
          "name": "Antike Stadt Hierapolis & römisches Theater",
          "info": {
           "title": "Antike Stadt Hierapolis",
@@ -3654,7 +3764,7 @@
          }
         },
         {
-         "mark": "06",
+         "mark": "08",
          "name": "Antiker Pool der Kleopatra (Baden optional)",
          "info": {
           "title": "Antiker Pool der Kleopatra",
@@ -3669,19 +3779,15 @@
          }
         },
         {
-         "mark": "07",
-         "name": "Mittagessen (Buffet)"
-        },
-        {
-         "mark": "08",
-         "name": "Freizeit & Fotostopps"
-        },
-        {
          "mark": "09",
-         "name": "Stopps in einer Onyx-Werkstatt und einem lokalen Weinladen"
+         "name": "Lokaler Weinladen"
         },
         {
          "mark": "10",
+         "name": "Abendessen in einem Restaurant"
+        },
+        {
+         "mark": "11",
          "name": "Rückkehr nach Alanya / Side"
         }
        ]
@@ -3695,6 +3801,10 @@
       {
        "q": "Wo und wann werde ich abgeholt?",
        "a": "Wir bieten kostenlose Abholung von Hotels in Alanya und Side (und Umgebung). Da Pamukkale einige Stunden entfernt ist, erfolgt die Abholung früh — meist zwischen 01:45 und 05:00 Uhr, je nach Hotel. Ihre genaue Zeit bestätigen wir am Vorabend per WhatsApp, Viber, Telegram oder MAX."
+      },
+      {
+       "q": "Was passiert bei schlechtem Wetter?",
+       "a": "Ab dem 15. November gilt unser Winterfahrplan. Die Touren finden an den angegebenen Tagen statt, doch jede Abfahrt und manchmal auch die Reihenfolge der Stopps hängen von Wetter und Straßenverhältnissen ab. Kann eine Tour nicht sicher stattfinden, melden wir uns rechtzeitig per WhatsApp, Viber, Telegram oder MAX und vereinbaren einen anderen Termin. Sie zahlen erst am Tourtag, daher kostet Sie eine abgesagte Abfahrt nichts."
       },
       {
        "q": "Was soll ich zur Tour mitbringen?",
@@ -3765,7 +3875,7 @@
        "note": "Giriş ücretleri yerinde ödenir",
        "included": [
         "Klimalı otobüs (gidiş-dönüş)",
-        "Profesyonel EN / RUS / TUR rehber",
+        "Profesyonel EN / RU / TR / DE rehber",
         "Kahvaltı",
         "Öğle ve akşam yemeği (açık büfe)",
         "Seyahat sigortası"
@@ -3781,7 +3891,7 @@
         "Mayo ve havlu (Kleopatra Antik Havuzu için)",
         "Rahat yürüyüş ayakkabısı ve terlik",
         "Güneş gözlüğü, güneş kremi ve şapka",
-        "Kahvaltı paketi (hareket gününden bir gün önce resepsiyondan sipariş edin)",
+        "Sıcak bir mont (kışın sabahlar ve akşamlar soğuk)",
         "Yolculuk için bir şişe su",
         "Fotoğraflar için kamera veya akıllı telefon",
         "Giriş ücretleri, içecekler, kişisel harcamalar ve hediyelik eşyalar için ekstra para"
@@ -3798,7 +3908,7 @@
         "Pamukkale travertenlerine giriş",
         "Hierapolis Antik Kenti'ne giriş",
         "Öğle ve akşam yemeği (açık büfe)",
-        "Profesyonel EN / RUS / TUR rehber",
+        "Profesyonel EN / RU / TR / DE rehber",
         "Seyahat sigortası"
        ],
        "excluded": [
@@ -3811,7 +3921,7 @@
         "Mayo ve havlu (Kleopatra Antik Havuzu için)",
         "Rahat yürüyüş ayakkabısı ve terlik",
         "Güneş gözlüğü, güneş kremi ve şapka",
-        "Kahvaltı paketi (hareket gününden bir gün önce resepsiyondan sipariş edin)",
+        "Sıcak bir mont (kışın sabahlar ve akşamlar soğuk)",
         "Yolculuk için bir şişe su",
         "Fotoğraflar için kamera veya akıllı telefon",
         "Giriş ücretleri, içecekler, kişisel harcamalar ve hediyelik eşyalar için ekstra para"
@@ -3836,6 +3946,14 @@
         },
         {
          "mark": "04",
+         "name": "Oniks atölyesi ziyareti"
+        },
+        {
+         "mark": "05",
+         "name": "Öğle yemeği (açık büfe)"
+        },
+        {
+         "mark": "06",
          "name": "Pamukkale'nin beyaz travertenleri",
          "info": {
           "title": "Beyaz Traverten Teraslar",
@@ -3850,7 +3968,7 @@
          }
         },
         {
-         "mark": "05",
+         "mark": "07",
          "name": "Hierapolis Antik Kenti & Roma tiyatrosu",
          "info": {
           "title": "Hierapolis Antik Kenti",
@@ -3865,7 +3983,7 @@
          }
         },
         {
-         "mark": "06",
+         "mark": "08",
          "name": "Kleopatra Antik Havuzu (isteğe bağlı yüzme)",
          "info": {
           "title": "Kleopatra Antik Havuzu",
@@ -3880,19 +3998,15 @@
          }
         },
         {
-         "mark": "07",
-         "name": "Öğle yemeği (açık büfe)"
-        },
-        {
-         "mark": "08",
-         "name": "Serbest zaman & fotoğraf molaları"
-        },
-        {
          "mark": "09",
-         "name": "Oniks atölyesi ve yerel şarap dükkânı molaları"
+         "name": "Yerel şarap mağazası"
         },
         {
          "mark": "10",
+         "name": "Restoranda akşam yemeği"
+        },
+        {
+         "mark": "11",
          "name": "Alanya / Side'ye dönüş"
         }
        ]
@@ -3906,6 +4020,10 @@
       {
        "q": "Nereden ve ne zaman alınacağım?",
        "a": "Alanya ve Side (ve çevre tatil bölgeleri) otellerinden ücretsiz alış sunuyoruz. Pamukkale birkaç saat uzakta olduğundan alış erkendir — otelinize göre genellikle 01:45–05:00 arası. Kesin saatiniz bir önceki akşam WhatsApp, Viber, Telegram veya MAX'ten onaylanır."
+      },
+      {
+       "q": "Hava kötü olursa ne olur?",
+       "a": "15 Kasım'dan itibaren kış programımız geçerlidir. Turlar belirtilen günlerde düzenlenir, ancak her hareket ve bazen ziyaret sırası hava ve yol koşullarına bağlıdır. Bir tur güvenli şekilde yapılamıyorsa sizinle önceden WhatsApp, Viber, Telegram veya MAX üzerinden iletişime geçer ve başka bir tarih belirleriz. Ödeme yalnızca tur günü yapıldığı için iptal edilen bir hareket size hiçbir maliyet getirmez."
       },
       {
        "q": "Tura ne getirmeliyim?",
@@ -3976,7 +4094,7 @@
        "note": "Вхідні квитки оплачуються на місці",
        "included": [
         "Автобус з кондиціонером (туди й назад)",
-        "Професійний гід (EN / RU / TR)",
+        "Професійний гід (EN / RU / TR / DE)",
         "Сніданок",
         "Обід і вечеря (шведський стіл)",
         "Страхування"
@@ -3992,7 +4110,7 @@
         "Купальник і рушник (для басейну Клеопатри)",
         "Зручне взуття для ходьби та в'єтнамки",
         "Сонцезахисні окуляри, крем та капелюх",
-        "Ланч-бокс із сніданком (замовте на ресепшені готелю напередодні)",
+        "Тепла куртка (взимку вранці та ввечері холодно)",
         "Пляшку води в дорогу",
         "Камеру або смартфон для фото",
         "Додаткові гроші на вхідні квитки, напої, особисті витрати та сувеніри"
@@ -4009,7 +4127,7 @@
         "Вхід до травертинів Памуккале",
         "Вхід до стародавнього міста Ієраполіс",
         "Обід і вечеря (шведський стіл)",
-        "Професійний гід (EN / RU / TR)",
+        "Професійний гід (EN / RU / TR / DE)",
         "Страхування"
        ],
        "excluded": [
@@ -4022,7 +4140,7 @@
         "Купальник і рушник (для басейну Клеопатри)",
         "Зручне взуття для ходьби та в'єтнамки",
         "Сонцезахисні окуляри, крем та капелюх",
-        "Ланч-бокс із сніданком (замовте на ресепшені готелю напередодні)",
+        "Тепла куртка (взимку вранці та ввечері холодно)",
         "Пляшку води в дорогу",
         "Камеру або смартфон для фото",
         "Додаткові гроші на вхідні квитки, напої, особисті витрати та сувеніри"
@@ -4047,6 +4165,14 @@
         },
         {
          "mark": "04",
+         "name": "Відвідування майстерні онікса"
+        },
+        {
+         "mark": "05",
+         "name": "Обід (шведський стіл)"
+        },
+        {
+         "mark": "06",
          "name": "Білі травертинові тераси Памуккале",
          "info": {
           "title": "Білі травертинові тераси",
@@ -4061,7 +4187,7 @@
          }
         },
         {
-         "mark": "05",
+         "mark": "07",
          "name": "Стародавнє місто Ієраполіс і римський театр",
          "info": {
           "title": "Стародавнє місто Ієраполіс",
@@ -4076,7 +4202,7 @@
          }
         },
         {
-         "mark": "06",
+         "mark": "08",
          "name": "Античний басейн Клеопатри (купання за бажанням)",
          "info": {
           "title": "Античний басейн Клеопатри",
@@ -4091,19 +4217,15 @@
          }
         },
         {
-         "mark": "07",
-         "name": "Обід (шведський стіл)"
-        },
-        {
-         "mark": "08",
-         "name": "Вільний час і фотопаузи"
-        },
-        {
          "mark": "09",
-         "name": "Зупинки в майстерні онікса та місцевій винній крамниці"
+         "name": "Місцева винна крамниця"
         },
         {
          "mark": "10",
+         "name": "Вечеря в ресторані"
+        },
+        {
+         "mark": "11",
          "name": "Повернення до Аланьї / Сіде"
         }
        ]
@@ -4117,6 +4239,10 @@
       {
        "q": "Де і коли мене заберуть?",
        "a": "Ми пропонуємо безкоштовний трансфер від готелів Аланьї та Сіде (і сусідніх курортів). Памуккале за кілька годин їзди, тож виїзд ранній — зазвичай з 01:45 до 05:00, залежно від готелю. Точний час підтверджуємо у WhatsApp, Viber, Telegram або MAX напередодні ввечері."
+      },
+      {
+       "q": "Що буде, якщо погода погана?",
+       "a": "З 15 листопада діє зимовий розклад. Тури проводяться у вказані дні, але кожен виїзд, а іноді й порядок зупинок, залежить від погоди та стану доріг. Якщо тур неможливо провести безпечно, ми заздалегідь зв'яжемося з вами у WhatsApp, Viber, Telegram або MAX і погодимо іншу дату. Оплата — лише в день туру, тож скасований виїзд нічого вам не коштує."
       },
       {
        "q": "Що взяти із собою в тур?",
@@ -4187,7 +4313,7 @@
        "note": "Ulaznice se plaćaju na licu mesta",
        "included": [
         "Klimatizovani autobus (u oba pravca)",
-        "Profesionalni vodič (EN / RU / TR)",
+        "Profesionalni vodič (EN / RU / TR / DE)",
         "Doručak",
         "Ručak i večera (švedski sto)",
         "Putno osiguranje"
@@ -4203,7 +4329,7 @@
         "Kupaći kostim i peškir (za Kleopatrin antički bazen)",
         "Udobnu obuću za hodanje i japanke",
         "Naočare, kremu i šešir",
-        "Paket s doručkom (naručite na recepciji hotela dan ranije)",
+        "Topla jakna (zimi su jutra i večeri hladni)",
         "Flašicu vode za put",
         "Fotoaparat ili telefon za fotografisanje",
         "Dodatni novac za ulaznice, pića, lične troškove i suvenire"
@@ -4220,7 +4346,7 @@
         "Ulaz na travertine Pamukkale",
         "Ulaz u antički grad Hijerapolis",
         "Ručak i večera (švedski sto)",
-        "Profesionalni vodič (EN / RU / TR)",
+        "Profesionalni vodič (EN / RU / TR / DE)",
         "Putno osiguranje"
        ],
        "excluded": [
@@ -4233,7 +4359,7 @@
         "Kupaći kostim i peškir (za Kleopatrin antički bazen)",
         "Udobnu obuću za hodanje i japanke",
         "Naočare, kremu i šešir",
-        "Paket s doručkom (naručite na recepciji hotela dan ranije)",
+        "Topla jakna (zimi su jutra i večeri hladni)",
         "Flašicu vode za put",
         "Fotoaparat ili telefon za fotografisanje",
         "Dodatni novac za ulaznice, pića, lične troškove i suvenire"
@@ -4258,6 +4384,14 @@
         },
         {
          "mark": "04",
+         "name": "Poseta radionici oniksa"
+        },
+        {
+         "mark": "05",
+         "name": "Ručak (švedski sto)"
+        },
+        {
+         "mark": "06",
          "name": "Bele travertinske terase Pamukkale",
          "info": {
           "title": "Bele travertinske terase",
@@ -4272,7 +4406,7 @@
          }
         },
         {
-         "mark": "05",
+         "mark": "07",
          "name": "Antički grad Hijerapolis i rimsko pozorište",
          "info": {
           "title": "Antički grad Hijerapolis",
@@ -4287,7 +4421,7 @@
          }
         },
         {
-         "mark": "06",
+         "mark": "08",
          "name": "Kleopatrin antički bazen (kupanje opciono)",
          "info": {
           "title": "Kleopatrin antički bazen",
@@ -4302,19 +4436,15 @@
          }
         },
         {
-         "mark": "07",
-         "name": "Ručak (švedski sto)"
-        },
-        {
-         "mark": "08",
-         "name": "Slobodno vreme i foto-pauze"
-        },
-        {
          "mark": "09",
-         "name": "Pauze u radionici oniksa i lokalnoj vinoteci"
+         "name": "Lokalna vinoteka"
         },
         {
          "mark": "10",
+         "name": "Večera u restoranu"
+        },
+        {
+         "mark": "11",
          "name": "Povratak u Alanju / Side"
         }
        ]
@@ -4328,6 +4458,10 @@
       {
        "q": "Gde i kada me preuzimaju?",
        "a": "Nudimo besplatno preuzimanje iz hotela u Alanji i Sideu (i okolnim mestima). Pošto je Pamukkale nekoliko sati daleko, polazak je rani — obično između 01:45 i 05:00, zavisno od hotela. Tačno vreme potvrđujemo preko WhatsApp-a, Viber-a, Telegram-a ili MAX-a uveče pre ture."
+      },
+      {
+       "q": "Šta ako je loše vreme?",
+       "a": "Od 15. novembra važi zimski raspored. Ture se održavaju u navedene dane, ali svaki polazak, a ponekad i redosled obilazaka, zavisi od vremenskih prilika i stanja na putevima. Ako tura ne može bezbedno da se održi, javljamo vam se na vreme preko WhatsApp-a, Viber-a, Telegram-a ili MAX-a i dogovaramo drugi termin. Plaća se tek na dan ture, pa vas otkazan polazak ništa ne košta."
       },
       {
        "q": "Šta da ponesem na turu?",
@@ -4398,7 +4532,7 @@
        "note": "门票现场支付",
        "included": [
         "空调大巴往返",
-        "专业导游（英语/俄语/土耳其语）",
+        "专业导游（英语/俄语/土耳其语/德语）",
         "早餐",
         "午餐和晚餐（自助餐）",
         "旅游保险"
@@ -4414,7 +4548,7 @@
         "泳衣和毛巾（用于埃及艳后古泳池）",
         "舒适的步行鞋和人字拖",
         "太阳镜、防晒霜和遮阳帽",
-        "早餐便当（前一天在酒店前台预订）",
+        "保暖外套（冬季早晚较冷）",
         "路上饮用的瓶装水",
         "相机或手机",
         "备些零用钱，用于门票、饮品、个人消费和纪念品"
@@ -4431,7 +4565,7 @@
         "棉花堡石灰华梯田门票",
         "希拉波利斯古城门票",
         "午餐和晚餐（自助餐）",
-        "专业导游（英语/俄语/土耳其语）",
+        "专业导游（英语/俄语/土耳其语/德语）",
         "旅游保险"
        ],
        "excluded": [
@@ -4444,7 +4578,7 @@
         "泳衣和毛巾（用于埃及艳后古泳池）",
         "舒适的步行鞋和人字拖",
         "太阳镜、防晒霜和遮阳帽",
-        "早餐便当（前一天在酒店前台预订）",
+        "保暖外套（冬季早晚较冷）",
         "路上饮用的瓶装水",
         "相机或手机",
         "备些零用钱，用于门票、饮品、个人消费和纪念品"
@@ -4469,6 +4603,14 @@
         },
         {
          "mark": "04",
+         "name": "参观缟玛瑙工坊"
+        },
+        {
+         "mark": "05",
+         "name": "午餐（自助餐）"
+        },
+        {
+         "mark": "06",
          "name": "棉花堡白色石灰华梯田",
          "info": {
           "title": "白色石灰华梯田",
@@ -4483,7 +4625,7 @@
          }
         },
         {
-         "mark": "05",
+         "mark": "07",
          "name": "希拉波利斯古城和罗马剧场",
          "info": {
           "title": "希拉波利斯古城",
@@ -4498,7 +4640,7 @@
          }
         },
         {
-         "mark": "06",
+         "mark": "08",
          "name": "埃及艳后古泳池（可选游泳）",
          "info": {
           "title": "埃及艳后古泳池",
@@ -4513,19 +4655,15 @@
          }
         },
         {
-         "mark": "07",
-         "name": "午餐（自助餐）"
-        },
-        {
-         "mark": "08",
-         "name": "自由活动和拍照"
-        },
-        {
          "mark": "09",
-         "name": "参观缟玛瑙工坊和当地葡萄酒商店"
+         "name": "当地葡萄酒商店"
         },
         {
          "mark": "10",
+         "name": "餐厅晚餐"
+        },
+        {
+         "mark": "11",
          "name": "返回阿拉尼亚 / 锡德"
         }
        ]
@@ -4539,6 +4677,10 @@
       {
        "q": "在哪里、什么时候接人？",
        "a": "我们提供阿拉尼亚和锡德（及附近度假区）的免费酒店接送。由于棉花堡距离几个小时车程，接人时间较早，通常在 01:45 至 05:00 之间，视酒店而定。具体时间会在前一天晚上通过微信、WhatsApp、Viber、Telegram 或 MAX 确认。"
+      },
+      {
+       "q": "天气不好怎么办？",
+       "a": "自 11 月 15 日起执行冬季时间表。行程按所列日期出发，但每次出发以及有时的游览顺序都取决于天气和路况。如果行程无法安全进行，我们会提前通过微信、WhatsApp、Viber、Telegram 或 MAX 联系您并另行安排日期。您只需在出团当天付款，因此取消的出发不会让您产生任何费用。"
       },
       {
        "q": "行程需要带什么？",
@@ -4594,6 +4736,64 @@
    },
    "video": {
     "yt": "vda519GzESM"
+   },
+   "pickup": {
+    "alanya": [
+     [
+      "Mahmutlar",
+      "01:45"
+     ],
+     [
+      "Oba",
+      "02:10"
+     ],
+     [
+      "@alanya",
+      "02:30"
+     ],
+     [
+      "Konaklı",
+      "02:45–03:00"
+     ],
+     [
+      "Türkler",
+      "03:15"
+     ],
+     [
+      "Avsallar",
+      "03:30"
+     ],
+     [
+      "Okurcalar",
+      "03:45"
+     ],
+     [
+      "Kızılağaç",
+      "04:10"
+     ]
+    ],
+    "side": [
+     [
+      "Titreyengöl",
+      "04:30"
+     ],
+     [
+      "@side",
+      "04:40"
+     ],
+     [
+      "Kumköy",
+      "04:45"
+     ],
+     [
+      "Evrenseki",
+      "04:50"
+     ],
+     [
+      "Gündoğdu",
+      "05:00"
+     ]
+    ]
    }
   },
   "demre": {
@@ -4654,7 +4854,7 @@
        "note": "Monument entrance fees paid on-site",
        "included": [
         "Round-trip air-conditioned bus",
-        "Professional EN / RUS / TUR guide",
+        "Professional EN / RU / TR / DE guide",
         "Boat cruise ticket",
         "Lunch on tour",
         "Travel insurance"
@@ -4672,6 +4872,7 @@
         "Breakfast lunch box (order at hotel reception the day before)",
         "Bottle of water for the road",
         "Camera or smartphone for photos",
+        "Warm jacket (winter mornings and evenings are cold)",
         "Extra money for entrance fees, drinks, icons, personal expenses and souvenirs"
        ]
       },
@@ -4686,7 +4887,7 @@
         "Entrance to Myra Antique City & Roman Theatre",
         "Entrance to St. Nicholas Church",
         "Lunch on tour (Open Buffet)",
-        "Professional EN / RUS / TUR guide",
+        "Professional EN / RU / TR / DE guide",
         "Travel insurance"
        ],
        "excluded": [
@@ -4701,6 +4902,7 @@
         "Breakfast lunch box (order at hotel reception the day before)",
         "Bottle of water for the road",
         "Camera or smartphone for photos",
+        "Warm jacket (winter mornings and evenings are cold)",
         "Extra money for drinks and icons"
        ]
       }
@@ -4715,7 +4917,7 @@
         },
         {
          "mark": "02",
-         "name": "Breakfast stop en route"
+         "name": "Breakfast stop en route (not included)"
         },
         {
          "mark": "03",
@@ -4740,14 +4942,10 @@
         },
         {
          "mark": "04",
-         "name": "Swimming stop in turquoise bay"
+         "name": "Swimming stop in turquoise bay (in warm weather)"
         },
         {
          "mark": "05",
-         "name": "Lunch (Open Buffet)"
-        },
-        {
-         "mark": "06",
          "name": "Lycian Rock Tombs & Roman Theatre — Myra",
          "info": {
           "title": "Lycian Rock Tombs & Roman Theatre — Myra",
@@ -4768,7 +4966,7 @@
          }
         },
         {
-         "mark": "07",
+         "mark": "06",
          "name": "St. Nicholas Church — Demre",
          "info": {
           "title": "St. Nicholas Church — Demre",
@@ -4789,7 +4987,15 @@
          }
         },
         {
+         "mark": "07",
+         "name": "Icon shop visit"
+        },
+        {
          "mark": "08",
+         "name": "Lunch (Open Buffet)"
+        },
+        {
+         "mark": "09",
          "name": "Return to Alanya / Side"
         }
        ]
@@ -4803,6 +5009,10 @@
       {
        "q": "Where and when will I be picked up?",
        "a": "We offer free hotel pickup from Alanya and Side (and nearby hotels). Pickup times are typically between 01:45–05:00, depending on your hotel's location. Your exact pickup time will be confirmed via WhatsApp, Viber, Telegram or MAX the evening before the tour."
+      },
+      {
+       "q": "What happens if the weather is bad?",
+       "a": "From 15 November we run our winter schedule. Tours go ahead on the days shown, but every departure, and sometimes the order of the stops, depends on the weather and road conditions. If a tour cannot run safely, we contact you in advance via WhatsApp, Viber, Telegram or MAX and arrange another date. You pay only on the day of the tour, so a cancelled departure never costs you anything."
       },
       {
        "q": "What should I bring on the tour?",
@@ -4881,7 +5091,7 @@
        "note": "Входные билеты оплачиваются на месте",
        "included": [
         "Трансфер туда-обратно на автобусе с кондиционером",
-        "Профессиональный гид (EN / RUS / TUR)",
+        "Профессиональный гид (EN / RU / TR / DE)",
         "Морской круиз",
         "Обед в туре",
         "Туристическая страховка"
@@ -4899,6 +5109,7 @@
         "Ланч-бокс с завтраком (закажите на ресепшене за день до выезда)",
         "Бутылку воды в дорогу",
         "Камеру или смартфон для фото",
+        "Тёплая куртка (зимой утром и вечером холодно)",
         "Дополнительные деньги на входные билеты, напитки, иконы, личные расходы и сувениры"
        ]
       },
@@ -4913,7 +5124,7 @@
         "Вход в античный город Мира и Римский театр",
         "Вход в церковь Святого Николая",
         "Обед (шведский стол)",
-        "Профессиональный гид (EN / RUS / TUR)",
+        "Профессиональный гид (EN / RU / TR / DE)",
         "Туристическая страховка"
        ],
        "excluded": [
@@ -4928,6 +5139,7 @@
         "Ланч-бокс с завтраком (закажите на ресепшене за день до выезда)",
         "Бутылку воды в дорогу",
         "Камеру или смартфон для фото",
+        "Тёплая куртка (зимой утром и вечером холодно)",
         "Дополнительные деньги на входные билеты, напитки, иконы, личные расходы и сувениры"
        ]
       }
@@ -4942,7 +5154,7 @@
         },
         {
          "mark": "02",
-         "name": "Остановка на завтрак в пути"
+         "name": "Остановка на завтрак в пути (не включён)"
         },
         {
          "mark": "03",
@@ -4967,14 +5179,10 @@
         },
         {
          "mark": "04",
-         "name": "Купание в бирюзовой бухте"
+         "name": "Купание в бирюзовой бухте (в тёплую погоду)"
         },
         {
          "mark": "05",
-         "name": "Обед (шведский стол)"
-        },
-        {
-         "mark": "06",
          "name": "Ликийские гробницы и Римский театр — Мира",
          "info": {
           "title": "Ликийские гробницы и Римский театр — Мира",
@@ -4995,7 +5203,7 @@
          }
         },
         {
-         "mark": "07",
+         "mark": "06",
          "name": "Церковь Святого Николая — Демре",
          "info": {
           "title": "Церковь Святого Николая — Демре",
@@ -5016,7 +5224,15 @@
          }
         },
         {
+         "mark": "07",
+         "name": "Посещение лавки икон"
+        },
+        {
          "mark": "08",
+         "name": "Обед (шведский стол)"
+        },
+        {
+         "mark": "09",
          "name": "Возвращение в Аланью / Сиде"
         }
        ]
@@ -5030,6 +5246,10 @@
       {
        "q": "Где и когда меня заберут?",
        "a": "Мы предлагаем бесплатный трансфер от отелей Аланьи, Сиде и близлежащих курортов. Время выезда обычно с 01:45 до 05:00, в зависимости от расположения вашего отеля. Точное время будет подтверждено через WhatsApp, Viber, Telegram или MAX вечером накануне тура."
+      },
+      {
+       "q": "Что будет, если погода плохая?",
+       "a": "С 15 ноября действует зимнее расписание. Туры проводятся в указанные дни, но каждый выезд, а иногда и порядок остановок, зависит от погоды и состояния дорог. Если тур нельзя провести безопасно, мы заранее свяжемся с вами в WhatsApp, Viber, Telegram или MAX и согласуем другую дату. Оплата — только в день тура, поэтому отменённый выезд ничего вам не стоит."
       },
       {
        "q": "Что взять с собой на тур?",
@@ -5108,7 +5328,7 @@
        "note": "Eintrittsgelder vor Ort bezahlt",
        "included": [
         "Hin- und Rücktransfer im klimatisierten Bus",
-        "Professioneller Reiseführer (EN / RUS / TUR)",
+        "Professioneller Reiseführer (EN / RU / TR / DE)",
         "Bootsfahrt",
         "Mittagessen",
         "Reiseversicherung"
@@ -5126,6 +5346,7 @@
         "Frühstücks-Lunchbox (am Vortag an der Hotelrezeption bestellen)",
         "Flasche Wasser für unterwegs",
         "Kamera oder Smartphone für Fotos",
+        "Warme Jacke (im Winter sind Morgen und Abend kalt)",
         "Zusätzliches Geld für Eintrittsgelder, Getränke, Ikonen, persönliche Ausgaben und Souvenirs"
        ]
       },
@@ -5140,7 +5361,7 @@
         "Eintritt zur antiken Stadt Myra & zum römischen Theater",
         "Eintritt zur St.-Nikolaus-Kirche",
         "Mittagessen (offenes Buffet)",
-        "Professioneller Reiseführer (EN / RUS / TUR)",
+        "Professioneller Reiseführer (EN / RU / TR / DE)",
         "Reiseversicherung"
        ],
        "excluded": [
@@ -5155,6 +5376,7 @@
         "Frühstücks-Lunchbox (am Vortag an der Hotelrezeption bestellen)",
         "Flasche Wasser für unterwegs",
         "Kamera oder Smartphone für Fotos",
+        "Warme Jacke (im Winter sind Morgen und Abend kalt)",
         "Zusätzliches Geld für Eintrittsgelder, Getränke, Ikonen, persönliche Ausgaben und Souvenirs"
        ]
       }
@@ -5169,7 +5391,7 @@
         },
         {
          "mark": "02",
-         "name": "Frühstücksstopp"
+         "name": "Frühstücksstopp (nicht inklusive)"
         },
         {
          "mark": "03",
@@ -5194,14 +5416,10 @@
         },
         {
          "mark": "04",
-         "name": "Badestopp in türkisfarbener Bucht"
+         "name": "Badestopp in türkisfarbener Bucht (bei warmem Wetter)"
         },
         {
          "mark": "05",
-         "name": "Mittagessen (Buffet)"
-        },
-        {
-         "mark": "06",
          "name": "Lykische Felsgräber — Myra",
          "info": {
           "title": "Lykische Felsgräber & Römisches Theater — Myra",
@@ -5222,7 +5440,7 @@
          }
         },
         {
-         "mark": "07",
+         "mark": "06",
          "name": "St.-Nikolaus-Kirche — Demre",
          "info": {
           "title": "St.-Nikolaus-Kirche — Demre",
@@ -5243,7 +5461,15 @@
          }
         },
         {
+         "mark": "07",
+         "name": "Besuch eines Ikonenladens"
+        },
+        {
          "mark": "08",
+         "name": "Mittagessen (Buffet)"
+        },
+        {
+         "mark": "09",
          "name": "Rückkehr nach Alanya / Side"
         }
        ]
@@ -5257,6 +5483,10 @@
       {
        "q": "Wo und wann werde ich abgeholt?",
        "a": "Wir bieten kostenlose Hotelabholung von Alanya und Side (und umliegenden Hotels). Die Abholzeiten liegen je nach Lage Ihres Hotels in der Regel zwischen 01:45 und 05:00 Uhr. Ihre genaue Abholzeit wird am Abend vor der Tour über WhatsApp, Viber, Telegram oder MAX bestätigt."
+      },
+      {
+       "q": "Was passiert bei schlechtem Wetter?",
+       "a": "Ab dem 15. November gilt unser Winterfahrplan. Die Touren finden an den angegebenen Tagen statt, doch jede Abfahrt und manchmal auch die Reihenfolge der Stopps hängen von Wetter und Straßenverhältnissen ab. Kann eine Tour nicht sicher stattfinden, melden wir uns rechtzeitig per WhatsApp, Viber, Telegram oder MAX und vereinbaren einen anderen Termin. Sie zahlen erst am Tourtag, daher kostet Sie eine abgesagte Abfahrt nichts."
       },
       {
        "q": "Was sollte ich auf die Tour mitbringen?",
@@ -5335,7 +5565,7 @@
        "note": "Giriş ücretleri yerinde ödenir",
        "included": [
         "Gidiş-dönüş klimalı otobüs",
-        "Profesyonel EN / RUS / TUR rehber",
+        "Profesyonel EN / RU / TR / DE rehber",
         "Tekne turu",
         "Turda öğle yemeği",
         "Seyahat sigortası"
@@ -5353,6 +5583,7 @@
         "Kahvaltı paketi (hareket gününden bir gün önce resepsiyondan sipariş edin)",
         "Yolculuk için bir şişe su",
         "Fotoğraflar için kamera veya akıllı telefon",
+        "Sıcak bir mont (kışın sabahlar ve akşamlar soğuk)",
         "Giriş ücretleri, içecekler, ikonalar, kişisel harcamalar ve hediyelik eşyalar için ekstra para"
        ]
       },
@@ -5367,7 +5598,7 @@
         "Myra Antik Kenti ve Roma Tiyatrosu girişi",
         "Aziz Nikolaos Kilisesi girişi",
         "Turda öğle yemeği (Açık Büfe)",
-        "Profesyonel EN / RUS / TUR rehber",
+        "Profesyonel EN / RU / TR / DE rehber",
         "Seyahat sigortası"
        ],
        "excluded": [
@@ -5382,6 +5613,7 @@
         "Kahvaltı paketi (hareket gününden bir gün önce resepsiyondan sipariş edin)",
         "Yolculuk için bir şişe su",
         "Fotoğraflar için kamera veya akıllı telefon",
+        "Sıcak bir mont (kışın sabahlar ve akşamlar soğuk)",
         "Giriş ücretleri, içecekler, ikonalar, kişisel harcamalar ve hediyelik eşyalar için ekstra para"
        ]
       }
@@ -5396,7 +5628,7 @@
         },
         {
          "mark": "02",
-         "name": "Yolda kahvaltı molası"
+         "name": "Yolda kahvaltı molası (fiyata dahil değil)"
         },
         {
          "mark": "03",
@@ -5421,14 +5653,10 @@
         },
         {
          "mark": "04",
-         "name": "Turkuaz koyda yüzme molası"
+         "name": "Turkuaz koyda yüzme molası (hava sıcaksa)"
         },
         {
          "mark": "05",
-         "name": "Öğle Yemeği (Açık Büfe)"
-        },
-        {
-         "mark": "06",
          "name": "Likya Kaya Mezarları ve Roma Tiyatrosu — Myra",
          "info": {
           "title": "Likya Kaya Mezarları ve Roma Tiyatrosu — Myra",
@@ -5449,7 +5677,7 @@
          }
         },
         {
-         "mark": "07",
+         "mark": "06",
          "name": "Aziz Nikolaos Kilisesi — Demre",
          "info": {
           "title": "Aziz Nikolaos Kilisesi — Demre",
@@ -5470,7 +5698,15 @@
          }
         },
         {
+         "mark": "07",
+         "name": "İkon mağazası ziyareti"
+        },
+        {
          "mark": "08",
+         "name": "Öğle Yemeği (Açık Büfe)"
+        },
+        {
+         "mark": "09",
          "name": "Alanya / Side'ye dönüş"
         }
        ]
@@ -5484,6 +5720,10 @@
       {
        "q": "Beni nereden ve ne zaman alacaksınız?",
        "a": "Alanya ve Side (ve yakın oteller) için ücretsiz otel transferi sunuyoruz. Alış saatleri genellikle otelinizin konumuna bağlı olarak 01:45–05:00 arasındadır. Kesin alış saatiniz, tur gününden bir önceki akşam WhatsApp, Viber, Telegram veya MAX üzerinden onaylanacaktır."
+      },
+      {
+       "q": "Hava kötü olursa ne olur?",
+       "a": "15 Kasım'dan itibaren kış programımız geçerlidir. Turlar belirtilen günlerde düzenlenir, ancak her hareket ve bazen ziyaret sırası hava ve yol koşullarına bağlıdır. Bir tur güvenli şekilde yapılamıyorsa sizinle önceden WhatsApp, Viber, Telegram veya MAX üzerinden iletişime geçer ve başka bir tarih belirleriz. Ödeme yalnızca tur günü yapıldığı için iptal edilen bir hareket size hiçbir maliyet getirmez."
       },
       {
        "q": "Tura ne getirmeliyim?",
@@ -5562,7 +5802,7 @@
        "note": "Вхідні квитки оплачуються на місці",
        "included": [
         "Зворотний трансфер автобусом з кондиціонером",
-        "Професійний гід (EN / RUS / TUR)",
+        "Професійний гід (EN / RU / TR / DE)",
         "Морський круїз",
         "Обід",
         "Страховка"
@@ -5580,6 +5820,7 @@
         "Ланч-бокс із сніданком (замовте на ресепшені готелю напередодні)",
         "Пляшку води в дорогу",
         "Камеру або смартфон для фото",
+        "Тепла куртка (взимку вранці та ввечері холодно)",
         "Додаткові гроші на вхідні квитки, напої, ікони, особисті витрати та сувеніри"
        ]
       },
@@ -5594,7 +5835,7 @@
         "Вхід до античного міста Міра та Римського театру",
         "Вхід до церкви Святого Миколая",
         "Обід (шведський стіл)",
-        "Професійний гід (EN / RUS / TUR)",
+        "Професійний гід (EN / RU / TR / DE)",
         "Страховка"
        ],
        "excluded": [
@@ -5609,6 +5850,7 @@
         "Ланч-бокс із сніданком (замовте на ресепшені готелю напередодні)",
         "Пляшку води в дорогу",
         "Камеру або смартфон для фото",
+        "Тепла куртка (взимку вранці та ввечері холодно)",
         "Додаткові гроші на вхідні квитки, напої, ікони, особисті витрати та сувеніри"
        ]
       }
@@ -5623,7 +5865,7 @@
         },
         {
          "mark": "02",
-         "name": "Зупинка на сніданок"
+         "name": "Зупинка на сніданок (не включений)"
         },
         {
          "mark": "03",
@@ -5648,14 +5890,10 @@
         },
         {
          "mark": "04",
-         "name": "Купання в бірюзовій бухті"
+         "name": "Купання в бірюзовій бухті (у теплу погоду)"
         },
         {
          "mark": "05",
-         "name": "Обід (шведський стіл)"
-        },
-        {
-         "mark": "06",
          "name": "Лікійські гробниці та Римський театр — Міра",
          "info": {
           "title": "Лікійські гробниці та Римський театр — Міра",
@@ -5676,7 +5914,7 @@
          }
         },
         {
-         "mark": "07",
+         "mark": "06",
          "name": "Церква Святого Миколая — Демре",
          "info": {
           "title": "Церква Святого Миколая — Демре",
@@ -5697,7 +5935,15 @@
          }
         },
         {
+         "mark": "07",
+         "name": "Відвідування крамниці ікон"
+        },
+        {
          "mark": "08",
+         "name": "Обід (шведський стіл)"
+        },
+        {
+         "mark": "09",
          "name": "Повернення до Аланії / Сіде"
         }
        ]
@@ -5711,6 +5957,10 @@
       {
        "q": "Де і коли мене заберуть?",
        "a": "Ми пропонуємо безкоштовний трансфер від готелів Аланії, Сіде та найближчих курортів. Час виїзду зазвичай з 01:45 до 05:00, залежно від розташування вашого готелю. Точний час буде підтверджено через WhatsApp, Viber, Telegram або MAX ввечері напередодні туру."
+      },
+      {
+       "q": "Що буде, якщо погода погана?",
+       "a": "З 15 листопада діє зимовий розклад. Тури проводяться у вказані дні, але кожен виїзд, а іноді й порядок зупинок, залежить від погоди та стану доріг. Якщо тур неможливо провести безпечно, ми заздалегідь зв'яжемося з вами у WhatsApp, Viber, Telegram або MAX і погодимо іншу дату. Оплата — лише в день туру, тож скасований виїзд нічого вам не коштує."
       },
       {
        "q": "Що взяти із собою на тур?",
@@ -5789,7 +6039,7 @@
        "note": "Ulaznice se plaćaju na licu mesta",
        "included": [
         "Povratni prevoz klimatizovanim autobusom",
-        "Profesionalni vodič (EN / RUS / TUR)",
+        "Profesionalni vodič (EN / RU / TR / DE)",
         "Krstarenje brodom",
         "Ručak",
         "Putno osiguranje"
@@ -5807,6 +6057,7 @@
         "Paket s doručkom (naručite na recepciji hotela dan ranije)",
         "Flašicu vode za put",
         "Fotoaparat ili telefon za fotografisanje",
+        "Topla jakna (zimi su jutra i večeri hladni)",
         "Dodatni novac za ulaznice, pića, ikone, lične troškove i suvenire"
        ]
       },
@@ -5821,7 +6072,7 @@
         "Ulaz u antički grad Miru i Rimski teatar",
         "Ulaz u crkvu Sv. Nikole",
         "Ručak (otvoreni bife)",
-        "Profesionalni vodič (EN / RUS / TUR)",
+        "Profesionalni vodič (EN / RU / TR / DE)",
         "Putno osiguranje"
        ],
        "excluded": [
@@ -5836,6 +6087,7 @@
         "Paket s doručkom (naručite na recepciji hotela dan ranije)",
         "Flašicu vode za put",
         "Fotoaparat ili telefon za fotografisanje",
+        "Topla jakna (zimi su jutra i večeri hladni)",
         "Dodatni novac za ulaznice, pića, ikone, lične troškove i suvenire"
        ]
       }
@@ -5850,7 +6102,7 @@
         },
         {
          "mark": "02",
-         "name": "Pauza za doručak"
+         "name": "Pauza za doručak (nije uključen)"
         },
         {
          "mark": "03",
@@ -5875,14 +6127,10 @@
         },
         {
          "mark": "04",
-         "name": "Kupanje u tirkiznom zalivu"
+         "name": "Kupanje u tirkiznom zalivu (kad je toplo)"
         },
         {
          "mark": "05",
-         "name": "Ručak (otvoreni bife)"
-        },
-        {
-         "mark": "06",
          "name": "Likijske grobnice — Mira",
          "info": {
           "title": "Likijske grobnice i Rimski teatar — Mira",
@@ -5903,7 +6151,7 @@
          }
         },
         {
-         "mark": "07",
+         "mark": "06",
          "name": "Crkva Sv. Nikole — Demre",
          "info": {
           "title": "Crkva Svetog Nikole — Demre",
@@ -5924,7 +6172,15 @@
          }
         },
         {
+         "mark": "07",
+         "name": "Poseta prodavnici ikona"
+        },
+        {
          "mark": "08",
+         "name": "Ručak (otvoreni bife)"
+        },
+        {
+         "mark": "09",
          "name": "Povratak u Alanju / Side"
         }
        ]
@@ -5938,6 +6194,10 @@
       {
        "q": "Gde i kada ću biti preuzet?",
        "a": "Nudimo besplatno preuzimanje iz hotela u Alanji i Side-u (i okolnim hotelima). Vremena preuzimanja su obično između 01:45 i 05:00 sati, u zavisnosti od lokacije vašeg hotela. Tačno vreme preuzimanja biće potvrđeno putem WhatsApp-a, Viber-a, Telegram-a ili MAX-a, veče pre ture."
+      },
+      {
+       "q": "Šta ako je loše vreme?",
+       "a": "Od 15. novembra važi zimski raspored. Ture se održavaju u navedene dane, ali svaki polazak, a ponekad i redosled obilazaka, zavisi od vremenskih prilika i stanja na putevima. Ako tura ne može bezbedno da se održi, javljamo vam se na vreme preko WhatsApp-a, Viber-a, Telegram-a ili MAX-a i dogovaramo drugi termin. Plaća se tek na dan ture, pa vas otkazan polazak ništa ne košta."
       },
       {
        "q": "Šta da ponesem na turu?",
@@ -6016,7 +6276,7 @@
        "note": "古迹门票现场支付",
        "included": [
         "空调大巴往返",
-        "专业导游（英语/俄语/土耳其语）",
+        "专业导游（英语/俄语/土耳其语/德语）",
         "游船船票",
         "行程中的午餐",
         "旅游保险"
@@ -6034,6 +6294,7 @@
         "早餐便当（前一天在酒店前台预订）",
         "路上饮用的瓶装水",
         "相机或手机",
+        "保暖外套（冬季早晚较冷）",
         "备些零用钱，用于门票、饮品、圣像、个人消费和纪念品"
        ]
       },
@@ -6048,7 +6309,7 @@
         "米拉古城和罗马剧场门票",
         "圣尼古拉教堂门票",
         "行程中的午餐（自助餐）",
-        "专业导游（英语/俄语/土耳其语）",
+        "专业导游（英语/俄语/土耳其语/德语）",
         "旅游保险"
        ],
        "excluded": [
@@ -6063,6 +6324,7 @@
         "早餐便当（前一天在酒店前台预订）",
         "路上饮用的瓶装水",
         "相机或手机",
+        "保暖外套（冬季早晚较冷）",
         "备些零用钱，用于饮品和圣像"
        ]
       }
@@ -6077,7 +6339,7 @@
         },
         {
          "mark": "02",
-         "name": "途中早餐"
+         "name": "途中早餐（不含）"
         },
         {
          "mark": "03",
@@ -6102,14 +6364,10 @@
         },
         {
          "mark": "04",
-         "name": "碧蓝海湾游泳"
+         "name": "碧蓝海湾游泳（天气温暖时）"
         },
         {
          "mark": "05",
-         "name": "午餐（自助餐）"
-        },
-        {
-         "mark": "06",
          "name": "吕基亚岩墓和罗马剧场 — 米拉",
          "info": {
           "title": "吕基亚岩墓和罗马剧场 — 米拉",
@@ -6130,7 +6388,7 @@
          }
         },
         {
-         "mark": "07",
+         "mark": "06",
          "name": "圣尼古拉教堂 — 代姆雷",
          "info": {
           "title": "圣尼古拉教堂 — 代姆雷",
@@ -6151,7 +6409,15 @@
          }
         },
         {
+         "mark": "07",
+         "name": "参观圣像商店"
+        },
+        {
          "mark": "08",
+         "name": "午餐（自助餐）"
+        },
+        {
+         "mark": "09",
          "name": "返回阿拉尼亚 / 锡德"
         }
        ]
@@ -6165,6 +6431,10 @@
       {
        "q": "在哪里、什么时候接人？",
        "a": "我们提供阿拉尼亚和锡德（及附近酒店）的免费酒店接送。接人时间通常在 01:45–05:00 之间，视酒店位置而定。具体接人时间会在出团前一天晚上通过微信、WhatsApp、Viber、Telegram 或 MAX 确认。"
+      },
+      {
+       "q": "天气不好怎么办？",
+       "a": "自 11 月 15 日起执行冬季时间表。行程按所列日期出发，但每次出发以及有时的游览顺序都取决于天气和路况。如果行程无法安全进行，我们会提前通过微信、WhatsApp、Viber、Telegram 或 MAX 联系您并另行安排日期。您只需在出团当天付款，因此取消的出发不会让您产生任何费用。"
       },
       {
        "q": "行程需要带什么？",
@@ -6228,6 +6498,64 @@
    },
    "video": {
     "yt": "HpsO-ZvBU04"
+   },
+   "pickup": {
+    "alanya": [
+     [
+      "Mahmutlar",
+      "01:45"
+     ],
+     [
+      "Oba",
+      "02:10"
+     ],
+     [
+      "@alanya",
+      "02:30"
+     ],
+     [
+      "Konaklı",
+      "02:45–03:00"
+     ],
+     [
+      "Türkler",
+      "03:15"
+     ],
+     [
+      "Avsallar",
+      "03:30"
+     ],
+     [
+      "Okurcalar",
+      "03:45"
+     ],
+     [
+      "Kızılağaç",
+      "04:10"
+     ]
+    ],
+    "side": [
+     [
+      "Titreyengöl",
+      "04:30"
+     ],
+     [
+      "@side",
+      "04:40"
+     ],
+     [
+      "Kumköy",
+      "04:45"
+     ],
+     [
+      "Evrenseki",
+      "04:50"
+     ],
+     [
+      "Gündoğdu",
+      "05:00"
+     ]
+    ]
    }
   },
   "greencanyon": {
@@ -6280,9 +6608,9 @@
         "Round-trip air-conditioned bus (hotel pickup)",
         "Boat cruise on Oymapınar Lake (2–2.5 hours)",
         "Cruise through the Big Canyon",
-        "Swimming break in the emerald water",
+        "Swimming break in the emerald water (in warm weather)",
         "Lunch at the Green Lake restaurant",
-        "Professional EN / RUS / TUR guide",
+        "Professional EN / RU / TR / DE guide",
         "Travel insurance"
        ],
        "excluded": [
@@ -6297,6 +6625,7 @@
         "Bottle of water for the road",
         "Camera or smartphone for photos",
         "Extra money for drinks, personal expenses and souvenirs",
+        "Warm jacket (winter mornings and evenings are cold)",
         "Passport or ID card (recommended)"
        ]
       }
@@ -6330,7 +6659,7 @@
         },
         {
          "mark": "04",
-         "name": "Swimming break in the emerald water (20–25 min)"
+         "name": "Swimming break in the emerald water (20–25 min, in warm weather)"
         },
         {
          "mark": "05",
@@ -6381,6 +6710,10 @@
       {
        "q": "Where and when will I be picked up?",
        "a": "We offer free hotel pickup from Alanya and Side (and nearby resorts). Green Canyon is much closer than most day trips, so pickup is at a comfortable morning hour — we board the boat between 10:00 and 10:30. Your exact time is confirmed via WhatsApp, Viber, Telegram or MAX the evening before."
+      },
+      {
+       "q": "What happens if the weather is bad?",
+       "a": "From 15 November we run our winter schedule. Tours go ahead on the days shown, but every departure, and sometimes the order of the stops, depends on the weather and road conditions. If a tour cannot run safely, we contact you in advance via WhatsApp, Viber, Telegram or MAX and arrange another date. You pay only on the day of the tour, so a cancelled departure never costs you anything."
       },
       {
        "q": "What should I bring on the tour?",
@@ -6453,9 +6786,9 @@
         "Комфортабельный автобус с кондиционером туда и обратно (трансфер из отеля)",
         "Прогулка на яхте по озеру Оймапынар (2–2,5 часа)",
         "Проход через Большой каньон",
-        "Остановка для купания в изумрудной воде",
+        "Остановка для купания в изумрудной воде (в тёплую погоду)",
         "Обед в ресторане на Грин-Лейк",
-        "Профессиональный гид (EN / RU / TR)",
+        "Профессиональный гид (EN / RU / TR / DE)",
         "Страховка"
        ],
        "excluded": [
@@ -6470,6 +6803,7 @@
         "Бутылку воды в дорогу",
         "Камеру или смартфон для фото",
         "Деньги на напитки, личные расходы и сувениры",
+        "Тёплая куртка (зимой утром и вечером холодно)",
         "Паспорт или ID-карта (рекомендуется)"
        ]
       }
@@ -6503,7 +6837,7 @@
         },
         {
          "mark": "04",
-         "name": "Купание в изумрудной воде (20–25 мин)"
+         "name": "Купание в изумрудной воде (20–25 мин, в тёплую погоду)"
         },
         {
          "mark": "05",
@@ -6554,6 +6888,10 @@
       {
        "q": "Где и когда меня заберут?",
        "a": "Мы предлагаем бесплатный трансфер из отелей Аланьи и Сиде (и ближайших курортов). Грин-Каньон гораздо ближе большинства экскурсий, поэтому выезд — в комфортное утреннее время: посадка на яхту с 10:00 до 10:30. Точное время подтверждается по WhatsApp, Viber, Telegram или MAX накануне вечером."
+      },
+      {
+       "q": "Что будет, если погода плохая?",
+       "a": "С 15 ноября действует зимнее расписание. Туры проводятся в указанные дни, но каждый выезд, а иногда и порядок остановок, зависит от погоды и состояния дорог. Если тур нельзя провести безопасно, мы заранее свяжемся с вами в WhatsApp, Viber, Telegram или MAX и согласуем другую дату. Оплата — только в день тура, поэтому отменённый выезд ничего вам не стоит."
       },
       {
        "q": "Что взять с собой в тур?",
@@ -6626,9 +6964,9 @@
         "Klimatisierter Bus hin und zurück (Hotelabholung)",
         "Bootsfahrt auf dem Oymapınar-See (2–2,5 Stunden)",
         "Fahrt durch den Großen Canyon",
-        "Badepause im smaragdgrünen Wasser",
+        "Badepause im smaragdgrünen Wasser (bei warmem Wetter)",
         "Mittagessen im Restaurant am Green Lake",
-        "Professioneller Guide (EN / RU / TR)",
+        "Professioneller Guide (EN / RU / TR / DE)",
         "Reiseversicherung"
        ],
        "excluded": [
@@ -6643,6 +6981,7 @@
         "Flasche Wasser für unterwegs",
         "Kamera oder Smartphone für Fotos",
         "Etwas Geld für Getränke, persönliche Ausgaben und Souvenirs",
+        "Warme Jacke (im Winter sind Morgen und Abend kalt)",
         "Reisepass oder Ausweis (empfohlen)"
        ]
       }
@@ -6676,7 +7015,7 @@
         },
         {
          "mark": "04",
-         "name": "Badepause im smaragdgrünen Wasser (20–25 Min.)"
+         "name": "Badepause im smaragdgrünen Wasser (20–25 Min., bei warmem Wetter)"
         },
         {
          "mark": "05",
@@ -6727,6 +7066,10 @@
       {
        "q": "Wo und wann werde ich abgeholt?",
        "a": "Wir bieten kostenlose Hotelabholung in Alanya und Side (und den umliegenden Ferienorten). Der Green Canyon liegt deutlich näher als die meisten Tagesausflüge, daher erfolgt die Abholung zu einer angenehmen Morgenstunde — wir gehen zwischen 10:00 und 10:30 Uhr an Bord. Ihre genaue Zeit wird am Vorabend per WhatsApp, Viber, Telegram oder MAX bestätigt."
+      },
+      {
+       "q": "Was passiert bei schlechtem Wetter?",
+       "a": "Ab dem 15. November gilt unser Winterfahrplan. Die Touren finden an den angegebenen Tagen statt, doch jede Abfahrt und manchmal auch die Reihenfolge der Stopps hängen von Wetter und Straßenverhältnissen ab. Kann eine Tour nicht sicher stattfinden, melden wir uns rechtzeitig per WhatsApp, Viber, Telegram oder MAX und vereinbaren einen anderen Termin. Sie zahlen erst am Tourtag, daher kostet Sie eine abgesagte Abfahrt nichts."
       },
       {
        "q": "Was soll ich zur Tour mitbringen?",
@@ -6799,9 +7142,9 @@
         "Klimalı otobüsle gidiş-dönüş (otelden alma)",
         "Oymapınar Gölü'nde tekne turu (2–2,5 saat)",
         "Büyük Kanyon'da geçiş",
-        "Zümrüt suda yüzme molası",
+        "Zümrüt suda yüzme molası (hava sıcaksa)",
         "Green Lake restoranında öğle yemeği",
-        "Profesyonel EN / RUS / TUR rehber",
+        "Profesyonel EN / RU / TR / DE rehber",
         "Seyahat sigortası"
        ],
        "excluded": [
@@ -6816,6 +7159,7 @@
         "Yolculuk için bir şişe su",
         "Fotoğraflar için kamera veya akıllı telefon",
         "İçecekler, kişisel harcamalar ve hediyelikler için yanınıza para",
+        "Sıcak bir mont (kışın sabahlar ve akşamlar soğuk)",
         "Pasaport veya kimlik (tavsiye edilir)"
        ]
       }
@@ -6849,7 +7193,7 @@
         },
         {
          "mark": "04",
-         "name": "Zümrüt suda yüzme molası (20–25 dk)"
+         "name": "Zümrüt suda yüzme molası (20–25 dk, hava sıcaksa)"
         },
         {
          "mark": "05",
@@ -6900,6 +7244,10 @@
       {
        "q": "Nereden ve ne zaman alınacağım?",
        "a": "Alanya ve Side'deki (ve çevre tatil bölgelerindeki) otellerden ücretsiz alma hizmeti sunuyoruz. Green Canyon çoğu günlük geziden çok daha yakındır; bu yüzden alış saati sabahın rahat bir saatindedir — tekneye 10:00–10:30 arasında bineriz. Kesin saatiniz bir akşam önce WhatsApp, Viber, Telegram veya MAX ile bildirilir."
+      },
+      {
+       "q": "Hava kötü olursa ne olur?",
+       "a": "15 Kasım'dan itibaren kış programımız geçerlidir. Turlar belirtilen günlerde düzenlenir, ancak her hareket ve bazen ziyaret sırası hava ve yol koşullarına bağlıdır. Bir tur güvenli şekilde yapılamıyorsa sizinle önceden WhatsApp, Viber, Telegram veya MAX üzerinden iletişime geçer ve başka bir tarih belirleriz. Ödeme yalnızca tur günü yapıldığı için iptal edilen bir hareket size hiçbir maliyet getirmez."
       },
       {
        "q": "Tura ne getirmeliyim?",
@@ -6972,9 +7320,9 @@
         "Комфортабельний автобус з кондиціонером туди й назад (трансфер з готелю)",
         "Прогулянка на яхті озером Оймапинар (2–2,5 години)",
         "Прохід Великим каньйоном",
-        "Зупинка для купання у смарагдовій воді",
+        "Зупинка для купання у смарагдовій воді (у теплу погоду)",
         "Обід у ресторані на Грін-Лейк",
-        "Професійний гід (EN / RU / TR)",
+        "Професійний гід (EN / RU / TR / DE)",
         "Страхування"
        ],
        "excluded": [
@@ -6989,6 +7337,7 @@
         "Пляшку води в дорогу",
         "Камеру або смартфон для фото",
         "Гроші на напої, особисті витрати та сувеніри",
+        "Тепла куртка (взимку вранці та ввечері холодно)",
         "Паспорт або ID-картка (рекомендовано)"
        ]
       }
@@ -7022,7 +7371,7 @@
         },
         {
          "mark": "04",
-         "name": "Купання у смарагдовій воді (20–25 хв)"
+         "name": "Купання у смарагдовій воді (20–25 хв, у теплу погоду)"
         },
         {
          "mark": "05",
@@ -7073,6 +7422,10 @@
       {
        "q": "Де і коли мене заберуть?",
        "a": "Ми пропонуємо безкоштовний трансфер з готелів Аланьї та Сіде (і найближчих курортів). Грін-Каньйон значно ближчий за більшість екскурсій, тому виїзд — у комфортний ранковий час: посадка на яхту з 10:00 до 10:30. Точний час підтверджується через WhatsApp, Viber, Telegram або MAX напередодні ввечері."
+      },
+      {
+       "q": "Що буде, якщо погода погана?",
+       "a": "З 15 листопада діє зимовий розклад. Тури проводяться у вказані дні, але кожен виїзд, а іноді й порядок зупинок, залежить від погоди та стану доріг. Якщо тур неможливо провести безпечно, ми заздалегідь зв'яжемося з вами у WhatsApp, Viber, Telegram або MAX і погодимо іншу дату. Оплата — лише в день туру, тож скасований виїзд нічого вам не коштує."
       },
       {
        "q": "Що взяти із собою в тур?",
@@ -7145,9 +7498,9 @@
         "Klimatizovani autobus u oba pravca (preuzimanje iz hotela)",
         "Krstarenje brodom po jezeru Ojmapinar (2–2,5 sata)",
         "Prolazak kroz Veliki kanjon",
-        "Pauza za kupanje u smaragdnoj vodi",
+        "Pauza za kupanje u smaragdnoj vodi (kad je toplo)",
         "Ručak u restoranu na Zelenom jezeru",
-        "Profesionalni vodič (EN / RU / TR)",
+        "Profesionalni vodič (EN / RU / TR / DE)",
         "Putno osiguranje"
        ],
        "excluded": [
@@ -7162,6 +7515,7 @@
         "Flašicu vode za put",
         "Fotoaparat ili telefon za fotografisanje",
         "Novac za pića, lične troškove i suvenire",
+        "Topla jakna (zimi su jutra i večeri hladni)",
         "Pasoš ili lična karta (preporučeno)"
        ]
       }
@@ -7195,7 +7549,7 @@
         },
         {
          "mark": "04",
-         "name": "Pauza za kupanje u smaragdnoj vodi (20–25 min)"
+         "name": "Pauza za kupanje u smaragdnoj vodi (20–25 min, kad je toplo)"
         },
         {
          "mark": "05",
@@ -7246,6 +7600,10 @@
       {
        "q": "Gde i kada me preuzimaju?",
        "a": "Nudimo besplatno preuzimanje iz hotela u Alanji i Sidi (i obližnjim letovalištima). Zeleni kanjon je znatno bliži od većine izleta, pa je polazak u prijatno jutarnje vreme — na brod se ukrcavamo između 10:00 i 10:30. Tačno vreme potvrđujemo putem WhatsApp-a, Viber-a, Telegram-a ili MAX-a veče pre polaska."
+      },
+      {
+       "q": "Šta ako je loše vreme?",
+       "a": "Od 15. novembra važi zimski raspored. Ture se održavaju u navedene dane, ali svaki polazak, a ponekad i redosled obilazaka, zavisi od vremenskih prilika i stanja na putevima. Ako tura ne može bezbedno da se održi, javljamo vam se na vreme preko WhatsApp-a, Viber-a, Telegram-a ili MAX-a i dogovaramo drugi termin. Plaća se tek na dan ture, pa vas otkazan polazak ništa ne košta."
       },
       {
        "q": "Šta da ponesem na turu?",
@@ -7318,9 +7676,9 @@
         "空调大巴往返（酒店接送）",
         "奥伊马珀纳尔湖游船（2–2.5 小时）",
         "游船穿越大峡谷",
-        "在翡翠色湖水中游泳",
+        "在翡翠色湖水中游泳（天气温暖时）",
         "绿湖餐厅午餐",
-        "专业导游（英语/俄语/土耳其语）",
+        "专业导游（英语/俄语/土耳其语/德语）",
         "旅游保险"
        ],
        "excluded": [
@@ -7335,6 +7693,7 @@
         "路上饮用的瓶装水",
         "相机或手机",
         "备些零用钱，用于饮品、个人消费和纪念品",
+        "保暖外套（冬季早晚较冷）",
         "护照或身份证（建议携带）"
        ]
       }
@@ -7368,7 +7727,7 @@
         },
         {
          "mark": "04",
-         "name": "在翡翠色湖水中游泳（20–25 分钟）"
+         "name": "在翡翠色湖水中游泳（20–25 分钟，天气温暖时）"
         },
         {
          "mark": "05",
@@ -7419,6 +7778,10 @@
       {
        "q": "在哪里、什么时候接人？",
        "a": "我们提供阿拉尼亚和锡德（及附近度假区）的免费酒店接送。绿色峡谷比大多数一日游近得多，所以早上接人时间比较舒适，10:00 至 10:30 之间登船。具体时间会在前一天晚上通过微信、WhatsApp、Viber、Telegram 或 MAX 确认。"
+      },
+      {
+       "q": "天气不好怎么办？",
+       "a": "自 11 月 15 日起执行冬季时间表。行程按所列日期出发，但每次出发以及有时的游览顺序都取决于天气和路况。如果行程无法安全进行，我们会提前通过微信、WhatsApp、Viber、Telegram 或 MAX 联系您并另行安排日期。您只需在出团当天付款，因此取消的出发不会让您产生任何费用。"
       },
       {
        "q": "行程需要带什么？",
@@ -7474,6 +7837,64 @@
    },
    "video": {
     "yt": "an1J2x_Buiw"
+   },
+   "pickup": {
+    "alanya": [
+     [
+      "Mahmutlar",
+      "07:00"
+     ],
+     [
+      "Oba",
+      "07:20"
+     ],
+     [
+      "@alanya",
+      "07:30"
+     ],
+     [
+      "Konaklı",
+      "08:00–08:10"
+     ],
+     [
+      "Türkler",
+      "08:20"
+     ],
+     [
+      "Avsallar",
+      "08:40"
+     ],
+     [
+      "Okurcalar",
+      "08:50"
+     ],
+     [
+      "Kızılağaç",
+      "09:10"
+     ]
+    ],
+    "side": [
+     [
+      "Titreyengöl",
+      "10:00"
+     ],
+     [
+      "@side",
+      "09:45"
+     ],
+     [
+      "Kumköy",
+      "09:40"
+     ],
+     [
+      "Evrenseki",
+      "09:35"
+     ],
+     [
+      "Gündoğdu",
+      "09:30"
+     ]
+    ]
    }
   },
   "boat": {
