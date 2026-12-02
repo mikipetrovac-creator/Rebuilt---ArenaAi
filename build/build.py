@@ -20,7 +20,7 @@ def load(n):
         return json.load(fh)
 
 
-SITE, TOURS, HUBS, LEGAL, REVIEWS = (load(n) for n in ('site', 'tours', 'hubs', 'legal', 'reviews'))
+SITE, TOURS, HUBS, LEGAL, REVIEWS, TR = (load(n) for n in ('site', 'tours', 'hubs', 'legal', 'reviews', 'transfer'))
 LANGS = SITE['langs']
 DOMAIN = SITE['domain']
 ORDER = TOURS['order']
@@ -74,7 +74,7 @@ def x(k, lang):
 
 
 # ------------------------------------------------------------------ URLs
-PAGES = ['', *[T[i]['slug'] for i in ORDER], 'excursions-from-alanya', 'excursions-from-side']
+PAGES = ['', *[T[i]['slug'] for i in ORDER], 'excursions-from-alanya', 'excursions-from-side', TR['slug']]
 
 
 def rel(lang, page=''):
@@ -257,7 +257,9 @@ def header(lang, page, kind):
     home = rel(lang)
     hub = rel(lang, 'excursions-from-alanya')
     on = '' if kind == 'home' else ' on'
-    return f'''<body class="{'has-bar' if kind == 'tour' else ('home' if kind == 'home' else '')}">
+    tr_url, tr_name = rel(lang, TR['slug']), e(TR['i18n'][lang]['nav'])
+    tr_cur = ' class="cur"' if kind == 'transfer' else ''
+    return f'''<body class="{'has-bar' if kind in ('tour', 'transfer') else ('home' if kind == 'home' else '')}">
 <a class="skip" href="#main">{u('skip')}</a>
 <header class="hdr{on}" id="hdr">
   <div class="hdr-in">
@@ -265,6 +267,7 @@ def header(lang, page, kind):
     <nav class="nav" aria-label="Menu">
       <a href="{home}"{home_cur}>{u('nav.home')}</a>
       <button class="nl{tours_cur}" type="button" id="megaBtn" aria-expanded="false" aria-controls="mega">{u('nav.tours')} {IC_CHEV}</button>
+      <a href="{tr_url}"{tr_cur}>{tr_name}</a>
       <a href="{home}#about">{u('nav.about')}</a>
       <a href="{blog_url(lang)}">{u('nav.blog')}</a>
       <a href="#contact">{u('nav.contact')}</a>
@@ -292,7 +295,7 @@ def header(lang, page, kind):
   </div>
   <div class="sheet-sec"><span class="eyebrow">{u('nav.tours')}</span><div>{mega_items(lang)}</div></div>
   <div class="sheet-sec sheet-links">
-    <a href="{home}">{u('nav.home')}</a><a href="{hub}">{u('mega.all')}</a><a href="{home}#about">{u('nav.about')}</a><a href="{blog_url(lang)}">{u('nav.blog')}</a><a href="#contact">{u('nav.contact')}</a>
+    <a href="{home}">{u('nav.home')}</a><a href="{hub}">{u('mega.all')}</a><a href="{tr_url}">{tr_name}</a><a href="{home}#about">{u('nav.about')}</a><a href="{blog_url(lang)}">{u('nav.blog')}</a><a href="#contact">{u('nav.contact')}</a>
   </div>
   <div class="sheet-langs" aria-label="{u('lang.label')}">{sheet_langs}</div>
   <button class="btn btn-gold" type="button" data-book="">{u('hero.book')}</button>
@@ -320,7 +323,7 @@ def footer(lang, kind):
     </div>
     <div class="fcol">
       <p class="fh">{u('foot.quick')}</p>
-      <div class="fl"><a href="{home}">{u('nav.home')}</a><a href="{rel(lang, 'excursions-from-alanya')}">{u('foot.prices')}</a><a href="{rel(lang, 'excursions-from-side')}">{u('foot.side')}</a><a href="{home}#about">{u('nav.about')}</a><a href="{home}#reviews">{u('foot.reviews')}</a><a href="{blog_url(lang)}">{u('nav.blog')}</a></div>
+      <div class="fl"><a href="{home}">{u('nav.home')}</a><a href="{rel(lang, 'excursions-from-alanya')}">{u('foot.prices')}</a><a href="{rel(lang, 'excursions-from-side')}">{u('foot.side')}</a><a href="{rel(lang, TR['slug'])}">{e(TR['i18n'][lang]['crumb'])}</a><a href="{home}#about">{u('nav.about')}</a><a href="{home}#reviews">{u('foot.reviews')}</a><a href="{blog_url(lang)}">{u('nav.blog')}</a></div>
     </div>
     <div class="fcol">
       <p class="fh">{u('foot.tours')}</p>
@@ -430,7 +433,8 @@ def film_box(lang):
 '''
 
 
-FORM_FIELDS = ['tour', 'package', 'name', 'phone', 'email', 'date', 'hotel', 'adults', 'children', 'infants', 'slot', 'people', 'total', 'notes', 'lang']
+FORM_FIELDS = ['tour', 'package', 'name', 'phone', 'email', 'date', 'hotel', 'adults', 'children', 'infants', 'slot', 'people', 'total', 'notes', 'lang',
+               'direction', 'flight', 'bags', 'ret']
 
 
 def netlify_forms():
@@ -439,6 +443,9 @@ def netlify_forms():
         for name, hp in ((T[tid]['form'], 'bot-field'), (T[tid]['askForm'], 'bot-field-ask')):
             fields = ''.join('<input name="%s">' % f for f in FORM_FIELDS)
             out.append('<form name="%s" data-netlify="true" data-netlify-honeypot="%s" hidden><input name="%s">%s</form>' % (name, hp, hp, fields))
+    fields = ''.join('<input name="%s">' % f for f in FORM_FIELDS)
+    for name, hp in ((TR['form'], 'bot-field'), (TR['askForm'], 'bot-field-ask')):
+        out.append('<form name="%s" data-netlify="true" data-netlify-honeypot="%s" hidden><input name="%s">%s</form>' % (name, hp, hp, fields))
     return '\n'.join(out)
 
 
@@ -456,15 +463,21 @@ def config(lang, kind, tid=None):
                           for i, p in enumerate(d['packages'])]
         tours.append(item)
     keys = ['cat.adults', 'cat.children', 'cat.infants', 'b.est', 'b.estBoat', 'b.errReq', 'b.errPhone', 'b.sending', 'b.okText', 'ask.ok', 'ask.err']
-    cfg = {'lang': lang, 'page': kind, 'tour': tid, 'tourName': t18(tid, lang)['name'] if tid else '',
+    cfg = {'lang': lang, 'page': kind, 'tour': tid, 'tourName': t18(tid, lang)['name'] if tid else (TR['i18n'][lang]['name'] if kind == 'transfer' else ''),
            'ui': {k: ui(lang, k) for k in keys}, 'tours': tours,
            'contact': {'whatsapp': C['whatsapp'], 'max': C['max']}}
+    if kind == 'transfer':
+        d = TR['i18n'][lang]
+        cfg['transfer'] = {'form': TR['form'], 'prices': TR['prices'], 'baseMax': TR['baseMax'], 'max': TR['max'], 'surcharge': TR['surcharge'],
+                           'airports': {a: d['airportNames'][a] for a in TR['airports']},
+                           'areas': [[k, tr_area(lang, k)] for k in TR['areas']],
+                           't': {k: d[k] for k in ('onRequest', 'calc.per', 'calc.group', 'calc.ask', 'name')}, 'f': d['form']}
     return '<script>window.MYV=%s;</script>' % json.dumps(cfg, ensure_ascii=False).replace('</', '<\\/')
 
 
 def tail(lang, kind, tid=None, bar=''):
     return (bar + footer(lang, kind) + film_box(lang) + modal('stopModal', '<div id="smBody"></div>') +
-            booking_modal(lang) + legal_modals(lang) + (wechat_modal() if lang == 'zh' else '') + netlify_forms() + '\n' + config(lang, kind, tid) +
+            booking_modal(lang) + (transfer_modal(lang) if kind == 'transfer' else '') + legal_modals(lang) + (wechat_modal() if lang == 'zh' else '') + netlify_forms() + '\n' + config(lang, kind, tid) +
             '\n<script src="/assets/site.js" defer></script>\n</body>\n</html>\n')
 
 
@@ -523,6 +536,7 @@ def build_home(lang):
     h = head(lang, '', meta['title'], meta['desc'], DOMAIN + '/images/v2/alanya-hero.jpg', ld,
              preload=('/images/v2/alanya-hero.jpg', ' imagesrcset="%s" imagesizes="100vw"' % HERO_SRCSET))
     strip = ''.join('<a href="%s">%s</a>' % (tour_url(lang, t), e(t18(t, lang)['name'])) for t in ORDER)
+    strip += '<a href="%s">%s</a>' % (rel(lang, TR['slug']), e(TR['i18n'][lang]['nav']))
     pills = ''.join('<div class="pil"><span class="n">%s</span><div><h3>%s</h3><p>%s</p></div></div>' % (n, u('p%d.t' % i), u('p%d.p' % i))
                     for i, n in zip(range(1, 5), ('I', 'II', 'III', 'IV')))
     rsec, rmod = reviews_section(lang, 'cappadocia', 'reviews')
@@ -777,6 +791,176 @@ def build_tour(lang, tid):
     return h + '\n' + header(lang, page, 'tour') + body + rmod + tail(lang, 'tour', tid, bar)
 
 
+# ------------------------------------------------------------------ transfer page
+def tr_area(lang, k):
+    d = TR['i18n'][lang]
+    return d['alanya'] if k == 'alanya' else d['side'] if k == 'side' else TR['areaNames'][k]
+
+
+def ap_short(lang, a):
+    return TR['i18n'][lang]['tagline'].split(' · ')[TR['airports'].index(a)]
+
+
+def tr_teaser(lang):
+    d = TR['i18n'][lang]
+    return ('<a class="trteaser" href="%s"><img src="/images/v2/transfer-vito-sm.jpg" alt="" loading="lazy" width="720" height="540">'
+            '<span><b>%s</b><small>%s</small></span><i>→</i></a>') % (rel(lang, TR['slug']), e(d['teaser'][0]), e(d['teaser'][1]))
+
+
+def transfer_modal(lang):
+    u = lambda k: e(ui(lang, k))
+    d = TR['i18n'][lang]
+    f = lambda k: e(d['form'][k])
+    aps = ''.join('<option value="%s">%s</option>' % (a, e(ap_short(lang, a))) for a in TR['airports'])
+    inner = f'''<div id="trFormBox">
+      <p class="eyebrow">{e(d['tagline'])}</p>
+      <h2>{f('title')}</h2>
+      <p class="sub">{f('sub')}</p>
+      <form id="trForm" novalidate>
+        <div class="fld"><label for="trDir">{f('dir')}</label><select class="inp" id="trDir"><option value="A">{f('dirA')}</option><option value="D">{f('dirD')}</option><option value="B">{f('dirB')}</option></select></div>
+        <div class="row">
+          <div class="fld"><label for="trAp">{f('airport')}</label><select class="inp" id="trAp">{aps}</select></div>
+          <div class="fld"><label for="trArea">{f('area')}</label><select class="inp" id="trArea"></select></div>
+        </div>
+        <div class="row three dt">
+          <div class="fld"><label for="trDate">{f('date')}</label><input class="inp" id="trDate" type="date" required></div>
+          <div class="fld"><label for="trTime">{f('time')}</label><input class="inp" id="trTime" type="time"></div>
+          <div class="fld"><label for="trFlight">{f('flight')}</label><input class="inp" id="trFlight" type="text" placeholder="TK 1234" autocomplete="off"></div>
+        </div>
+        <div class="row three dt" id="trRet" hidden>
+          <div class="fld"><label for="trRDate">{f('rdate')}</label><input class="inp" id="trRDate" type="date"></div>
+          <div class="fld"><label for="trRTime">{f('rtime')}</label><input class="inp" id="trRTime" type="time"></div>
+          <div class="fld"><label for="trRFlight">{f('rflight')}</label><input class="inp" id="trRFlight" type="text" placeholder="TK 1235" autocomplete="off"></div>
+        </div>
+        <div class="row three">
+          <div class="fld"><label for="trAd">{f('adults')}</label><input class="inp" id="trAd" type="number" min="1" max="16" value="2" inputmode="numeric"></div>
+          <div class="fld"><label for="trCh">{f('children')}</label><input class="inp" id="trCh" type="number" min="0" max="15" value="0" inputmode="numeric"></div>
+          <div class="fld"><label for="trBags">{f('bags')}</label><input class="inp" id="trBags" type="number" min="0" max="30" value="2" inputmode="numeric"></div>
+        </div>
+        <div class="est"><span id="trEstLbl">{f('est')}</span><b id="trEst">€0</b></div>
+        <p class="trmax" id="trMax" hidden>{f('max')}</p>
+        <div class="fld"><label for="trName">{u('b.name')}</label><input class="inp" id="trName" type="text" autocomplete="name" placeholder="{u('b.namePh')}" required></div>
+        <div class="fld"><label for="trPhone">{u('b.phone')}</label><input class="inp" id="trPhone" type="tel" autocomplete="tel" placeholder="{PHONE_PH[lang]}" required></div>
+        <div class="fld"><label for="trHotel">{f('hotel')}</label><input class="inp" id="trHotel" type="text" placeholder="{u('b.hotelPh')}" required></div>
+        <div class="fld"><label for="trNotes">{u('b.notes')}</label><textarea class="inp" id="trNotes" rows="2" placeholder="{f('notesPh')}"></textarea></div>
+        <p class="err" id="trErr" role="alert" hidden></p>
+        <button class="btn btn-gold" id="trSend" type="submit" style="margin-top:6px;min-height:56px;font-size:16px">{u('b.send')}</button>
+      </form>
+    </div>
+    <div class="done" id="trDone" hidden>
+      <svg width="58" height="58" viewBox="0 0 24 24" fill="none" stroke="#2E7D4F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3.2 3.2L17 9"/></svg>
+      <h2 class="serif">{u('b.okTitle')}</h2>
+      <p class="sub" id="trDoneText"></p>
+      {channels(lang)}
+      <button class="btn btn-line" type="button" data-close>{u('b.close')}</button>
+    </div>
+    <div class="done" id="trFail" hidden>
+      <h2 class="serif">{u('b.errTitle')}</h2>
+      <p class="sub">{u('b.errText')}</p>
+      {channels(lang)}
+      <button class="btn btn-line" type="button" data-trback>{e(x('back', lang))}</button>
+    </div>'''
+    return modal('trModal', inner, label=d['form']['title'])
+
+
+def build_transfer(lang):
+    CUR_TOUR[0] = None
+    u = lambda k: e(ui(lang, k))
+    d = TR['i18n'][lang]
+    page = TR['slug']
+    url = absu(lang, page)
+    og = DOMAIN + '/images/v2/transfer-vito-guests.jpg'
+    allp = [v for a in TR['prices'].values() for v in a.values() if v]
+    ld = [{"@context": "https://schema.org", "@graph": [ORG, {
+        "@type": "Service", "name": d['name'], "serviceType": "Airport transfer", "description": d['product'], "image": og, "url": url,
+        "provider": {"@id": DOMAIN + "/#business"}, "areaServed": ["Alanya", "Mahmutlar", "Kargıcak", "Konaklı", "Avsallar", "Okurcalar"],
+        "offers": {"@type": "AggregateOffer", "lowPrice": str(min(allp)), "highPrice": str(max(allp)), "priceCurrency": "EUR",
+                   "offerCount": str(len(allp)), "availability": "https://schema.org/InStock", "url": url}}]},
+        crumbs_ld([(ui(lang, 'nav.home'), absu(lang)), (d['crumb'], url)])]
+    ld.append(faq_ld(d['faq']))
+    media = TR['media']
+    h = head(lang, page, d['meta']['title'], d['meta']['desc'], og, ld, preload=(media[0]['src'], ''))
+    bt = []
+    for i, m in enumerate(media):
+        bt.append('<button class="thumb" type="button" data-media="%s" data-type="image" data-alt="%s" aria-pressed="%s" aria-label="%s %d"><img src="%s" alt="" loading="lazy"></button>'
+                  % (e(m['src']), e(d['name']), 'true' if i == 0 else 'false', e(x('photo', lang)), i + 1, e(m['thumb'])))
+    thumbs = '<h2 class="h2">%s</h2><div class="thumbs">%s</div><p class="hint">%s</p>' % (u('t.gallery'), ''.join(bt), u('t.tapThumb'))
+    cards = []
+    for a in TR['airports']:
+        rows = ''.join('<tr><td>%s</td><td>%s</td></tr>' % (e(tr_area(lang, k)), eur(v) if v else '<span class="onreq">%s</span>' % e(d['onRequest']))
+                       for k in TR['areas'] for v in [TR['prices'][a][k]])
+        cards.append('<div class="pk"><h3>%s</h3><table><thead><tr><th scope="col">%s</th><th scope="col">%s</th></tr></thead><tbody>%s</tbody></table></div>'
+                     % (e(d['airportNames'][a]), e(d['col.area']), e(d['col.price']), rows))
+    aps = ''.join('<option value="%s">%s</option>' % (a, e(ap_short(lang, a))) for a in TR['airports'])
+    calc = f'''<div class="calc" id="trCalc">
+        <div class="row three">
+          <div class="fld"><label for="cAp">{e(d['form']['airport'])}</label><select class="inp" id="cAp">{aps}</select></div>
+          <div class="fld"><label for="cArea">{e(d['form']['area'])}</label><select class="inp" id="cArea"></select></div>
+          <div class="fld"><label for="cPax">{e(d['calc.pax'])}</label><input class="inp" id="cPax" type="number" min="1" max="16" value="2" inputmode="numeric"></div>
+        </div>
+        <div class="calc-out"><div><b id="cPrice">€100</b><small id="cNote">{e(d['calc.per'])}</small></div>
+        <button class="btn btn-gold" type="button" data-tr="calc">{e(d['calc.book'])}</button></div>
+      </div>'''
+    incl = '<ul class="list">%s</ul>' % ''.join('<li>%s<span>%s</span></li>' % (IC_OK, e(v)) for v in d['incl'])
+    veh = '<div class="vehs">%s</div><p class="pknote">%s</p>' % (''.join(
+        '<div class="veh"><img src="%s" alt="%s" loading="lazy"><div><h3>%s</h3><p>%s</p></div></div>' % (e(v['img']), e(d['veh'][v['key']][0]), e(d['veh'][v['key']][0]), e(d['veh'][v['key']][1]))
+        for v in TR['vehicles']), e(d['vehNote']))
+    steps = '<ol class="steps">%s</ol>' % ''.join('<li><span class="n">%d</span><div><b>%s</b><p>%s</p></div></li>' % (i + 1, e(a), e(b)) for i, (a, b) in enumerate(d['steps']))
+    faq = '<h2 class="h2">%s</h2><div class="faq">%s</div>' % (u('t.faq'), ''.join('<details><summary>%s</summary><p>%s</p></details>' % (e(q['q']), e(q['a'])) for q in d['faq']))
+    ask = f'''<section class="ask">
+        <h2>{u('ask.h')}</h2><p class="sub">{u('ask.p')}</p>
+        <form id="askForm" data-form="{TR['askForm']}" novalidate>
+          <div class="row"><div class="fld"><label for="aName">{u('ask.name')}</label><input class="inp" id="aName" type="text" autocomplete="name"></div>
+          <div class="fld"><label for="aContact">{u('ask.contact')}</label><input class="inp" id="aContact" type="text" autocomplete="email"></div></div>
+          <div class="fld"><label for="aMsg">{u('ask.msg')}</label><textarea class="inp" id="aMsg" rows="3"></textarea></div>
+          <button class="btn btn-line" type="submit">{u('ask.send')}</button>
+          <p class="msg" id="aOut" role="status" hidden></p>
+          <div class="askch" data-hello="{e(x('askHello', lang))}"><span>{e(x('askOr', lang))}</span>{WECHAT_BTN if lang == 'zh' else ''}<a data-ch="wa" href="{wa_link()}" target="_blank" rel="noopener" style="background:#1F7A4D">WhatsApp</a><a data-ch="vb" href="viber://chat?number=%2B{C['whatsapp']}" style="background:#5B4B9A">Viber</a><a data-ch="tg" href="https://t.me/+{C['whatsapp']}" target="_blank" rel="noopener" style="background:#1F6F99">Telegram</a><a data-ch="mx" href="{e(C['max'])}" target="_blank" rel="noopener" style="background:#2D2A6E">MAX</a></div>
+        </form>
+      </section>'''
+    price_txt = from_txt(lang, '<b>%s</b>' % eur(TR['fromPrice']))
+    body = f'''<main id="main">
+  <div class="detail">
+    <div class="media" id="mediaBox">
+      <img src="{e(media[0]['src'])}" alt="{e(d['name'])}" fetchpriority="high">
+      <div class="glass pricebox"><span>{price_txt}</span><small>{e(d['fromNote'])}</small></div>
+    </div>
+    <div class="content">
+      <a class="back" href="{rel(lang)}">{IC_BACK} {u('nav.home')}</a>
+      <span class="eyebrow">{e(d['tagline'])}</span>
+      <h1>{e(d['name'])}</h1>
+      <div class="facts"><span>{IC_CLOCK}{e(d['facts'][0])}</span><span>{IC_CAL}{e(d['facts'][1])}</span></div>
+      <div class="cta-row" id="book-now"><button class="btn btn-gold" type="button" data-tr="">{u('nav.book')}</button><span>{e(d['form']['sub'])}</span></div>
+      <div class="hr"></div>
+      <div class="desc">{''.join('<p>%s</p>' % e(p) for p in d['desc'])}</div>
+      <h2 class="h2">{e(d['h.prices'])}</h2>
+      <div class="pickup">{''.join(cards)}</div>
+      <p class="pknote">{e(d['priceNote'])}</p>
+      <h2 class="h2">{e(d['h.calc'])}</h2>
+      {calc}
+      <h2 class="h2">{e(d['h.incl'])}</h2>
+      {incl}
+      <h2 class="h2">{e(d['h.veh'])}</h2>
+      {veh}
+      <h2 class="h2">{e(d['h.steps'])}</h2>
+      {steps}
+      {thumbs}
+      {faq}
+      <p class="pknote provider">{e(d['provider'])}</p>
+      {ask}
+      <button class="btn btn-gold full" type="button" data-tr="">{e(d['calc.book'])}</button>
+    </div>
+  </div>
+</main>
+'''
+    bar = f'''<div class="bar" id="bar" aria-hidden="true">
+  <span class="bt"><span class="bn">{e(d['name'])}</span> <span class="bp">{from_txt(lang, eur(TR['fromPrice']))} {e(d['fromNote'])}</span></span>
+  <button class="btn btn-gold" type="button" data-tr="" tabindex="-1">{u('nav.book')}</button>
+</div>
+'''
+    return h + '\n' + header(lang, page, 'transfer') + body + tail(lang, 'transfer', None, bar)
+
+
 # ------------------------------------------------------------------ hub pages
 def tour_cards(lang, ids):
     u = lambda k: e(ui(lang, k))
@@ -867,6 +1051,7 @@ def build_hub(lang, key):
   <section class="hub hub-after"><div class="inner">
     {'<p class="upd">%s</p>' % e(hd['upd']) if hd.get('upd') else ''}
     {season_html(lang)}
+    {tr_teaser(lang)}
     <div class="tablewrap"><table><thead><tr>{th}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>
     <div class="hubcards">{secs}</div>
     {faq}
@@ -912,6 +1097,7 @@ def main():
             write(outfile(lang, T[tid]['slug']), build_tour(lang, tid)); n += 1
         for key in ('alanya', 'side'):
             write(outfile(lang, 'excursions-from-' + key), build_hub(lang, key)); n += 1
+        write(outfile(lang, TR['slug']), build_transfer(lang)); n += 1
     sitemap()
     print('built %d pages + sitemap.xml' % n)
 

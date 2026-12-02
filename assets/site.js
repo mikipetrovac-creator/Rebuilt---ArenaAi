@@ -235,6 +235,7 @@
     var b = e.target.closest('[data-book]');
     if (!b) return;
     e.preventDefault();
+    if (C.page === 'transfer' && !b.dataset.book && window.MYVopenTransfer) { window.MYVopenTransfer(); return; }
     var id = b.dataset.book || C.tour || (tours[0] && tours[0].id);
     openBooking(id, id === C.tour ? pkgIdx : 0);
   });
@@ -293,6 +294,102 @@
     }).then(function () { f.send.disabled = false; f.send.textContent = lbl; });
   });
   $$('[data-back]').forEach(function (b) { b.addEventListener('click', function () { $('#mFail').hidden = true; $('#mForm').hidden = false; }); });
+
+  /* ---------- airport transfer ---------- */
+  var TRC = C.transfer, trm = $('#trModal');
+  if (TRC && trm) {
+    var g = function (id) { return $('#' + id); };
+    var TT = TRC.t, TF = TRC.f;
+    var areaName = {}; TRC.areas.forEach(function (a) { areaName[a[0]] = a[1]; });
+    var priceOf = function (ap, area) { var p = (TRC.prices[ap] || {})[area]; return p || null; };
+    var fillAreas = function (sel, ap, noPrice) {
+      var cur = sel.value;
+      sel.innerHTML = TRC.areas.map(function (a) {
+        var p = priceOf(ap, a[0]);
+        return '<option value="' + a[0] + '">' + a[1] + (noPrice ? '' : ' · ' + (p ? '€' + p : TT.onRequest)) + '</option>';
+      }).join('');
+      if (cur && priceOf(ap, cur) !== undefined) sel.value = cur;
+    };
+    var calcPrice = function (ap, area, pax) {
+      var p = priceOf(ap, area);
+      if (!p) return null;
+      return p + Math.max(0, Math.min(pax, TRC.max) - TRC.baseMax) * TRC.surcharge;
+    };
+    // on-page calculator
+    var cAp = g('cAp'), cArea = g('cArea'), cPax = g('cPax');
+    var calcSync = function () {
+      if (!cAp) return;
+      fillAreas(cArea, cAp.value, true);
+      var pax = Math.max(1, Math.min(TRC.max, parseInt(cPax.value, 10) || 1));
+      var v = calcPrice(cAp.value, cArea.value, pax);
+      g('cPrice').textContent = v ? '€' + v : TT.onRequest;
+      g('cNote').textContent = v ? TT['calc.per'] + (pax > TRC.baseMax ? ' · ' + TT['calc.group'] : '') : TT['calc.ask'];
+    };
+    if (cAp) { ['change', 'input'].forEach(function (ev) { g('trCalc').addEventListener(ev, calcSync); }); calcSync(); }
+    // booking form
+    var fAp = g('trAp'), fArea = g('trArea'), fDir = g('trDir'), fAd = g('trAd'), fCh = g('trCh');
+    var trSync = function () {
+      fillAreas(fArea, fAp.value);
+      var both = fDir.value === 'B';
+      g('trRet').hidden = !both;
+      var pax = (parseInt(fAd.value, 10) || 0) + (parseInt(fCh.value, 10) || 0);
+      g('trMax').hidden = pax <= TRC.max;
+      var v = calcPrice(fAp.value, fArea.value, pax);
+      g('trEst').textContent = v ? '€' + (both ? 2 * v : v) + (both ? ' (2 × €' + v + ')' : '') : TT.onRequest;
+      return v;
+    };
+    ['change', 'input'].forEach(function (ev) { g('trForm').addEventListener(ev, trSync); });
+    try { var today = new Date().toISOString().slice(0, 10); g('trDate').min = today; g('trRDate').min = today; } catch (e) {}
+    window.MYVopenTransfer = function (pre) {
+      setMega(false); setSheet(false);
+      var fl = openLayer(); if (fl && fl !== trm) closeModal(fl);
+      if (pre) { fAp.value = pre.ap; fillAreas(fArea, fAp.value); fArea.value = pre.area; fAd.value = pre.pax; fCh.value = 0; }
+      trSync();
+      g('trFormBox').hidden = false; g('trDone').hidden = true; g('trFail').hidden = true; g('trErr').hidden = true;
+      openModal(trm);
+    };
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-tr]');
+      if (!b) return;
+      e.preventDefault();
+      window.MYVopenTransfer(b.dataset.tr === 'calc' && cAp ? { ap: cAp.value, area: cArea.value, pax: Math.max(1, Math.min(TRC.max, parseInt(cPax.value, 10) || 1)) } : null);
+    });
+    $$('[data-trback]').forEach(function (b) { b.addEventListener('click', function () { g('trFail').hidden = true; g('trFormBox').hidden = false; }); });
+    g('trForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var err = g('trErr'), send = g('trSend');
+      var req = [g('trName'), g('trPhone'), g('trDate'), g('trHotel')], miss = false;
+      if (fDir.value === 'B') req.push(g('trRDate'));
+      req.forEach(function (el) { var m = !el.value.trim(); bad(el, m); if (m) miss = true; });
+      if (miss) { err.textContent = U['b.errReq']; err.hidden = false; return; }
+      var phone = normalizePhone(g('trPhone').value);
+      if (!phone) { bad(g('trPhone'), true); err.textContent = U['b.errPhone']; err.hidden = false; g('trPhone').focus(); return; }
+      err.hidden = true;
+      var v = trSync(), both = fDir.value === 'B';
+      var dirTxt = fDir.options[fDir.selectedIndex].text;
+      var route = TRC.airports[fAp.value] + ' – ' + areaName[fArea.value];
+      var flight = [g('trFlight').value.trim(), g('trTime').value].filter(Boolean).join(' · ');
+      var ret = both ? [g('trRDate').value, g('trRTime').value, g('trRFlight').value.trim()].filter(Boolean).join(' · ') : '';
+      var ad = parseInt(fAd.value, 10) || 0, ch = parseInt(fCh.value, 10) || 0;
+      var data = {
+        tour: TT.name, package: route, direction: dirTxt, name: g('trName').value.trim(), phone: phone, date: g('trDate').value,
+        flight: flight, ret: ret, hotel: g('trHotel').value.trim(), adults: ad, children: ch, people: ad + ch, bags: g('trBags').value,
+        total: g('trEst').textContent, notes: g('trNotes').value.trim(), lang: C.lang
+      };
+      var msg = '*' + TT.name + '*\n' + route + '\n' + dirTxt + '\n' + data.name + ' · ' + phone + '\n' + data.date + (flight ? ' · ' + flight : '') +
+        (ret ? '\n↩ ' + ret : '') + '\n' + data.people + ' pax · ' + data.bags + ' ' + TF.bags + '\n' + data.hotel + '\n' + data.total + (data.notes ? '\n' + data.notes : '') + '\nmyvalanyatravel.com';
+      send.disabled = true; var lbl = send.textContent; send.textContent = U['b.sending'];
+      postForm(TRC.form, data).then(function () {
+        if (typeof window.gtag === 'function') window.gtag('event', 'booking_success', { tour_name: 'Transfer', package_name: route, booking_language: C.lang });
+        g('trDoneText').textContent = TT.name + ' — ' + U['b.okText'];
+        channelLinks(g('trDone'), msg);
+        g('trFormBox').hidden = true; g('trDone').hidden = false;
+      }).catch(function () {
+        channelLinks(g('trFail'), msg);
+        g('trFormBox').hidden = true; g('trFail').hidden = false;
+      }).then(function () { send.disabled = false; send.textContent = lbl; });
+    });
+  }
 
   /* ---------- ask form ---------- */
   var ask = $('#askForm');

@@ -1,0 +1,1110 @@
+{
+ "slug": "airport-transfer-alanya",
+ "form": "booking-transfer",
+ "askForm": "ask-transfer",
+ "fromPrice": 45,
+ "baseMax": 8,
+ "max": 16,
+ "surcharge": 15,
+ "media": [
+  {
+   "type": "image",
+   "src": "/images/v2/transfer-vito-guests.jpg",
+   "thumb": "/images/v2/transfer-vito-guests-sm.jpg"
+  },
+  {
+   "type": "image",
+   "src": "/images/v2/transfer-vito.jpg",
+   "thumb": "/images/v2/transfer-vito-sm.jpg"
+  },
+  {
+   "type": "image",
+   "src": "/images/v2/transfer-vip-interior.jpg",
+   "thumb": "/images/v2/transfer-vip-interior-sm.jpg"
+  },
+  {
+   "type": "image",
+   "src": "/images/v2/transfer-interior-white-2.jpg",
+   "thumb": "/images/v2/transfer-interior-white-2-sm.jpg"
+  },
+  {
+   "type": "image",
+   "src": "/images/v2/transfer-interior-white.jpg",
+   "thumb": "/images/v2/transfer-interior-white-sm.jpg"
+  },
+  {
+   "type": "image",
+   "src": "/images/v2/transfer-vw.jpg",
+   "thumb": "/images/v2/transfer-vw-sm.jpg"
+  },
+  {
+   "type": "image",
+   "src": "/images/v2/transfer-minibus.jpg",
+   "thumb": "/images/v2/transfer-minibus-sm.jpg"
+  }
+ ],
+ "vehicles": [
+  {
+   "key": "vito",
+   "img": "/images/v2/transfer-vito-sm.jpg"
+  },
+  {
+   "key": "vw",
+   "img": "/images/v2/transfer-vw-sm.jpg"
+  },
+  {
+   "key": "bus",
+   "img": "/images/v2/transfer-minibus-sm.jpg"
+  }
+ ],
+ "airports": [
+  "AYT",
+  "GZP"
+ ],
+ "areas": [
+  "alanya",
+  "mahmutlar",
+  "kargicak",
+  "konakli",
+  "avsallar",
+  "okurcalar",
+  "side"
+ ],
+ "areaNames": {
+  "mahmutlar": "Mahmutlar",
+  "kargicak": "Kargıcak",
+  "konakli": "Konaklı",
+  "avsallar": "Avsallar",
+  "okurcalar": "Okurcalar"
+ },
+ "prices": {
+  "AYT": {
+   "alanya": 100,
+   "mahmutlar": 110,
+   "kargicak": 120,
+   "konakli": 100,
+   "avsallar": 100,
+   "okurcalar": null,
+   "side": null
+  },
+  "GZP": {
+   "alanya": 60,
+   "mahmutlar": 45,
+   "kargicak": 45,
+   "konakli": null,
+   "avsallar": 70,
+   "okurcalar": 80,
+   "side": null
+  }
+ },
+ "i18n": {
+  "en": {
+   "meta": {
+    "title": "Airport Transfer Antalya & Gazipaşa to Alanya | Fixed Price per Vehicle",
+    "desc": "Private airport transfer from Antalya (AYT) or Gazipaşa (GZP) to Alanya, Mahmutlar, Kargıcak, Konaklı and Avsallar. Fixed price per vehicle for up to 8 passengers, meet & greet, pay the driver on the day."
+   },
+   "nav": "Transfer",
+   "crumb": "Airport transfer",
+   "name": "Airport transfer to Alanya",
+   "tagline": "Antalya (AYT) · Gazipaşa (GZP)",
+   "fromNote": "per vehicle",
+   "facts": [
+    "≈ 2 h from Antalya · ≈ 40 min from Gazipaşa",
+    "Every day · up to 8 passengers"
+   ],
+   "desc": [
+    "A private transfer between the airport and your hotel: only you and your group, no waiting for other passengers and no stops at other hotels.",
+    "The price is per vehicle, not per person, and fixed in advance. Fuel, motorway tolls and airport parking are included. You pay the driver on the day, in euros, Turkish lira or US dollars."
+   ],
+   "airportNames": {
+    "AYT": "Antalya Airport (AYT)",
+    "GZP": "Gazipaşa-Alanya Airport (GZP)"
+   },
+   "alanya": "Alanya (all districts)",
+   "side": "Side / Manavgat",
+   "h.prices": "Prices per vehicle",
+   "col.area": "Destination",
+   "col.price": "Price",
+   "onRequest": "On request",
+   "priceNote": "Prices are per vehicle, one way, for 1–8 passengers, and the same in both directions (airport → hotel or hotel → airport). Groups of 9–16 travel by minibus with a surcharge of €15 per person above 8; please book these in advance. “Alanya” covers the whole of Alanya: centre, Oba, Tosmur, Cikcilli, Kestel and other districts.",
+   "h.calc": "Calculate your price",
+   "calc.pax": "Passengers",
+   "calc.book": "Book this transfer",
+   "calc.per": "per vehicle, one way",
+   "calc.group": "incl. €15 per person above 8",
+   "calc.ask": "Ask us for the price of this route",
+   "h.incl": "What's included",
+   "incl": [
+    "Meet & greet at arrivals with a name sign",
+    "Flight tracking: the driver knows if you land early or late",
+    "60 minutes of free waiting after landing",
+    "Free cancellation up to 24 hours before pickup",
+    "Fuel, motorway tolls and airport parking",
+    "No prepayment: pay the driver in €, TL or $"
+   ],
+   "h.veh": "Vehicles",
+   "veh": {
+    "vito": [
+     "VIP Mercedes-Benz Vito",
+     "Leather lounge seats, ambient lighting and a screen. The most comfortable way to start your holiday."
+    ],
+    "vw": [
+     "Volkswagen Transporter",
+     "A comfortable, air-conditioned minivan for couples, families and small groups."
+    ],
+    "bus": [
+     "Minibus",
+     "For groups of 9 to 16 passengers. Please book in advance."
+    ]
+   },
+   "vehNote": "Up to 8 passengers and 5–6 suitcases per vehicle. The vehicle depends on your group size and availability. Travelling with extra luggage or a pram? Tell us when you book.",
+   "h.steps": "How it works",
+   "steps": [
+    [
+     "Send your booking",
+     "Fill in the form with your flight number, date and hotel. No prepayment."
+    ],
+    [
+     "We confirm",
+     "We confirm your transfer and pickup details via WhatsApp, Viber, Telegram or MAX."
+    ],
+    [
+     "Your driver is waiting",
+     "On arrival the driver meets you with a name sign. For departures, the driver picks you up at your hotel."
+    ]
+   ],
+   "provider": "Transfers are organised by AXIGEL TURİZM (TÜRSAB licence No. 2484). M.Y.V. Alanya Travel is its official online sales partner.",
+   "faq": [
+    {
+     "q": "Is the price per person or per vehicle?",
+     "a": "Per vehicle. The price is the same for 1 to 8 passengers. For 9–16 passengers we send a minibus and add €15 per person above 8."
+    },
+    {
+     "q": "What if my flight is delayed?",
+     "a": "We track your flight, so the driver adjusts to your actual landing time. After landing you have 60 minutes of free waiting, enough for passport control and baggage claim."
+    },
+    {
+     "q": "Where will the driver meet me?",
+     "a": "In the arrivals hall, holding a sign with your name. We send you all details with the confirmation."
+    },
+    {
+     "q": "How do I pay?",
+     "a": "Directly to the driver on the day, in cash: euros, Turkish lira or US dollars. No prepayment and no card details online."
+    },
+    {
+     "q": "Can I cancel?",
+     "a": "Yes, free of charge up to 24 hours before the pickup time. Just send us a message."
+    },
+    {
+     "q": "Do you have child seats?",
+     "a": "Write the children's ages in the booking form and we will confirm a child seat for your transfer."
+    },
+    {
+     "q": "Which airport is better for Alanya?",
+     "a": "Gazipaşa-Alanya Airport (GZP) is only about 40 minutes from Alanya. Antalya Airport (AYT) is about 2 hours away but has many more flights. We serve both."
+    },
+    {
+     "q": "Do you also drive from the hotel to the airport?",
+     "a": "Yes, at the same price. Choose “Departure” in the form and give us your flight time; we will set the pickup time at your hotel."
+    },
+    {
+     "q": "Who provides the transfer?",
+     "a": "Transfers are organised by AXIGEL TURİZM (TÜRSAB licence No. 2484). M.Y.V. Alanya Travel is its official online sales partner."
+    }
+   ],
+   "form": {
+    "title": "Book a transfer",
+    "sub": "No prepayment. You pay the driver on the day.",
+    "dir": "Transfer",
+    "dirA": "Arrival: airport → hotel",
+    "dirD": "Departure: hotel → airport",
+    "dirB": "Both ways",
+    "airport": "Airport",
+    "area": "Destination",
+    "date": "Date",
+    "time": "Flight time",
+    "flight": "Flight number",
+    "rdate": "Return date",
+    "rtime": "Return flight time",
+    "rflight": "Return flight number",
+    "adults": "Adults",
+    "children": "Children",
+    "bags": "Suitcases",
+    "hotel": "Hotel / address",
+    "notesPh": "Child seat and children's ages, extra luggage, special requests…",
+    "est": "Price",
+    "pax": "passengers",
+    "max": "For more than 16 passengers, please contact us."
+   },
+   "product": "Private airport transfer from Antalya (AYT) and Gazipaşa (GZP) airports to Alanya and nearby resorts, priced per vehicle.",
+   "teaser": [
+    "Airport transfer",
+    "Antalya and Gazipaşa airports to your hotel. Fixed price per vehicle, from €45."
+   ]
+  },
+  "sr": {
+   "meta": {
+    "title": "Transfer sa aerodroma Antalija i Gazipaša do Alanje | Fiksna cena po vozilu",
+    "desc": "Privatni transfer sa aerodroma Antalija (AYT) ili Gazipaša (GZP) do Alanje, Mahmutlara, Kargıcaka, Konaklıja i Avsallara. Fiksna cena po vozilu do 8 putnika, doček sa tablom, plaćanje vozaču na dan transfera."
+   },
+   "nav": "Transfer",
+   "crumb": "Transfer sa aerodroma",
+   "name": "Transfer sa aerodroma do Alanje",
+   "tagline": "Antalija (AYT) · Gazipaša (GZP)",
+   "fromNote": "po vozilu",
+   "facts": [
+    "≈ 2 h od Antalije · ≈ 40 min od Gazipaše",
+    "Svakog dana · do 8 putnika"
+   ],
+   "desc": [
+    "Privatni transfer između aerodroma i vašeg hotela: samo vi i vaše društvo, bez čekanja drugih putnika i bez obilaska drugih hotela.",
+    "Cena je po vozilu, a ne po osobi, i unapred je fiksna. Gorivo, putarine i parking na aerodromu su uključeni. Plaćate vozaču na dan transfera, u evrima, turskim lirama ili dolarima."
+   ],
+   "airportNames": {
+    "AYT": "Aerodrom Antalija (AYT)",
+    "GZP": "Aerodrom Gazipaša-Alanja (GZP)"
+   },
+   "alanya": "Alanja (svi delovi grada)",
+   "side": "Side / Manavgat",
+   "h.prices": "Cene po vozilu",
+   "col.area": "Odredište",
+   "col.price": "Cena",
+   "onRequest": "Na upit",
+   "priceNote": "Cene su po vozilu, u jednom pravcu, za 1–8 putnika, i iste su u oba smera (aerodrom → hotel ili hotel → aerodrom). Grupe od 9–16 putnika voze se minibusom, uz doplatu od €15 po osobi preko 8; takav transfer rezervišite unapred. „Alanja“ važi za celu Alanju: centar, Obu, Tosmur, Cikcilli, Kestel i ostale delove grada.",
+   "h.calc": "Izračunajte cenu",
+   "calc.pax": "Putnika",
+   "calc.book": "Rezerviši ovaj transfer",
+   "calc.per": "po vozilu, u jednom pravcu",
+   "calc.group": "uključena doplata €15 po osobi preko 8",
+   "calc.ask": "Pitajte nas za cenu ove relacije",
+   "h.incl": "Šta je uključeno",
+   "incl": [
+    "Doček u dolaznoj sali sa tablom sa vašim imenom",
+    "Praćenje leta: vozač zna ako sletite ranije ili kasnije",
+    "60 minuta besplatnog čekanja posle sletanja",
+    "Besplatno otkazivanje do 24 sata pre polaska",
+    "Gorivo, putarine i parking na aerodromu",
+    "Bez avansa: plaćate vozaču u €, TL ili $"
+   ],
+   "h.veh": "Vozila",
+   "veh": {
+    "vito": [
+     "VIP Mercedes-Benz Vito",
+     "Kožna lounge sedišta, ambijentalno osvetljenje i ekran. Najudobniji početak odmora."
+    ],
+    "vw": [
+     "Volkswagen Transporter",
+     "Udoban, klimatizovan kombi za parove, porodice i manje grupe."
+    ],
+    "bus": [
+     "Minibus",
+     "Za grupe od 9 do 16 putnika. Rezervišite unapred."
+    ]
+   },
+   "vehNote": "Do 8 putnika i 5–6 kofera po vozilu. Vozilo zavisi od broja putnika i dostupnosti. Imate više prtljaga ili kolica? Napišite nam pri rezervaciji.",
+   "h.steps": "Kako funkcioniše",
+   "steps": [
+    [
+     "Pošaljite rezervaciju",
+     "Popunite formular sa brojem leta, datumom i hotelom. Bez avansa."
+    ],
+    [
+     "Mi potvrđujemo",
+     "Transfer i detalje preuzimanja potvrđujemo preko WhatsApp-a, Viber-a, Telegram-a ili MAX-a."
+    ],
+    [
+     "Vozač vas čeka",
+     "Pri dolasku vas vozač dočekuje sa tablom sa vašim imenom. Za odlazak dolazi po vas u hotel."
+    ]
+   ],
+   "provider": "Transfere organizuje AXIGEL TURİZM (TÜRSAB licenca br. 2484). M.Y.V. Alanya Travel je njen zvanični online prodajni partner.",
+   "faq": [
+    {
+     "q": "Da li je cena po osobi ili po vozilu?",
+     "a": "Po vozilu. Cena je ista za 1 do 8 putnika. Za 9–16 putnika šaljemo minibus, uz doplatu od €15 po osobi preko 8."
+    },
+    {
+     "q": "Šta ako moj let kasni?",
+     "a": "Pratimo vaš let, pa se vozač prilagođava stvarnom vremenu sletanja. Posle sletanja imate 60 minuta besplatnog čekanja, dovoljno za pasošku kontrolu i prtljag."
+    },
+    {
+     "q": "Gde me vozač čeka?",
+     "a": "U dolaznoj sali, sa tablom sa vašim imenom. Sve detalje šaljemo uz potvrdu."
+    },
+    {
+     "q": "Kako se plaća?",
+     "a": "Direktno vozaču na dan transfera, gotovinom: u evrima, turskim lirama ili dolarima. Bez avansa i bez unosa kartice na internetu."
+    },
+    {
+     "q": "Mogu li da otkažem?",
+     "a": "Da, besplatno do 24 sata pre vremena polaska. Dovoljno je da nam pošaljete poruku."
+    },
+    {
+     "q": "Imate li dečija sedišta?",
+     "a": "Napišite uzrast dece u formularu i potvrdićemo dečije sedište za vaš transfer."
+    },
+    {
+     "q": "Koji aerodrom je bolji za Alanju?",
+     "a": "Aerodrom Gazipaša-Alanja (GZP) je samo oko 40 minuta od Alanje. Aerodrom Antalija (AYT) je udaljen oko 2 sata, ali ima mnogo više letova. Vozimo sa oba."
+    },
+    {
+     "q": "Vozite li i od hotela do aerodroma?",
+     "a": "Da, po istoj ceni. U formularu izaberite „Odlazak“ i upišite vreme leta; mi određujemo vreme preuzimanja u hotelu."
+    },
+    {
+     "q": "Ko obavlja transfer?",
+     "a": "Transfere organizuje AXIGEL TURİZM (TÜRSAB licenca br. 2484). M.Y.V. Alanya Travel je njen zvanični online prodajni partner."
+    }
+   ],
+   "form": {
+    "title": "Rezervišite transfer",
+    "sub": "Bez avansa. Plaćate vozaču na dan transfera.",
+    "dir": "Transfer",
+    "dirA": "Dolazak: aerodrom → hotel",
+    "dirD": "Odlazak: hotel → aerodrom",
+    "dirB": "U oba pravca",
+    "airport": "Aerodrom",
+    "area": "Odredište",
+    "date": "Datum",
+    "time": "Vreme leta",
+    "flight": "Broj leta",
+    "rdate": "Datum povratka",
+    "rtime": "Vreme povratnog leta",
+    "rflight": "Broj povratnog leta",
+    "adults": "Odrasli",
+    "children": "Deca",
+    "bags": "Kofera",
+    "hotel": "Hotel / adresa",
+    "notesPh": "Dečije sedište i uzrast dece, dodatni prtljag, posebne želje…",
+    "est": "Cena",
+    "pax": "putnika",
+    "max": "Za više od 16 putnika javite nam se direktno."
+   },
+   "product": "Privatni transfer sa aerodroma Antalija (AYT) i Gazipaša (GZP) do Alanje i okolnih mesta, sa cenom po vozilu.",
+   "teaser": [
+    "Transfer sa aerodroma",
+    "Sa aerodroma Antalija i Gazipaša do vašeg hotela. Fiksna cena po vozilu, od €45."
+   ]
+  },
+  "ru": {
+   "meta": {
+    "title": "Трансфер из аэропорта Анталии и Газипаши в Аланью | Фиксированная цена за машину",
+    "desc": "Индивидуальный трансфер из аэропорта Анталии (AYT) или Газипаши (GZP) в Аланью, Махмутлар, Каргыджак, Конаклы и Авсаллар. Фиксированная цена за машину до 8 человек, встреча с табличкой, оплата водителю в день поездки."
+   },
+   "nav": "Трансфер",
+   "crumb": "Трансфер из аэропорта",
+   "name": "Трансфер из аэропорта в Аланью",
+   "tagline": "Анталья (AYT) · Газипаша (GZP)",
+   "fromNote": "за машину",
+   "facts": [
+    "≈ 2 ч из Анталии · ≈ 40 мин из Газипаши",
+    "Ежедневно · до 8 пассажиров"
+   ],
+   "desc": [
+    "Индивидуальный трансфер между аэропортом и вашим отелем: только вы и ваша компания, без ожидания других пассажиров и без заездов в чужие отели.",
+    "Цена указана за машину, а не за человека, и фиксируется заранее. Топливо, платные дороги и парковка в аэропорту включены. Оплата водителю в день поездки — в евро, турецких лирах или долларах."
+   ],
+   "airportNames": {
+    "AYT": "Аэропорт Анталии (AYT)",
+    "GZP": "Аэропорт Газипаша-Аланья (GZP)"
+   },
+   "alanya": "Аланья (все районы)",
+   "side": "Сиде / Манавгат",
+   "h.prices": "Цены за машину",
+   "col.area": "Куда",
+   "col.price": "Цена",
+   "onRequest": "По запросу",
+   "priceNote": "Цены указаны за машину, в одну сторону, для 1–8 пассажиров, и одинаковы в обоих направлениях (аэропорт → отель или отель → аэропорт). Группы от 9 до 16 человек едут на микроавтобусе с доплатой €15 за каждого пассажира сверх 8; такой трансфер бронируйте заранее. «Аланья» — это вся Аланья: центр, Оба, Тосмур, Джикджилли, Кестель и другие районы.",
+   "h.calc": "Рассчитайте стоимость",
+   "calc.pax": "Пассажиров",
+   "calc.book": "Забронировать трансфер",
+   "calc.per": "за машину, в одну сторону",
+   "calc.group": "включая доплату €15 за человека сверх 8",
+   "calc.ask": "Узнайте у нас цену этого маршрута",
+   "h.incl": "Что включено",
+   "incl": [
+    "Встреча в зале прилёта с табличкой с вашим именем",
+    "Отслеживание рейса: водитель знает, если вы прилетите раньше или позже",
+    "60 минут бесплатного ожидания после посадки",
+    "Бесплатная отмена за 24 часа до подачи",
+    "Топливо, платные дороги и парковка в аэропорту",
+    "Без предоплаты: оплата водителю в €, TL или $"
+   ],
+   "h.veh": "Автомобили",
+   "veh": {
+    "vito": [
+     "VIP Mercedes-Benz Vito",
+     "Кожаные лаунж-кресла, атмосферная подсветка и экран. Самое комфортное начало отпуска."
+    ],
+    "vw": [
+     "Volkswagen Transporter",
+     "Удобный минивэн с кондиционером для пар, семей и небольших групп."
+    ],
+    "bus": [
+     "Микроавтобус",
+     "Для групп от 9 до 16 человек. Бронируйте заранее."
+    ]
+   },
+   "vehNote": "До 8 пассажиров и 5–6 чемоданов в одной машине. Автомобиль зависит от размера группы и наличия. Много багажа или детская коляска? Напишите нам при бронировании.",
+   "h.steps": "Как это работает",
+   "steps": [
+    [
+     "Отправьте заявку",
+     "Заполните форму: номер рейса, дата и отель. Без предоплаты."
+    ],
+    [
+     "Мы подтверждаем",
+     "Подтверждаем трансфер и детали встречи в WhatsApp, Viber, Telegram или MAX."
+    ],
+    [
+     "Водитель вас ждёт",
+     "По прилёте водитель встречает вас с табличкой с именем. При вылете забирает вас из отеля."
+    ]
+   ],
+   "provider": "Трансферы организует AXIGEL TURİZM (лицензия TÜRSAB № 2484). M.Y.V. Alanya Travel — официальный онлайн-партнёр по продажам.",
+   "faq": [
+    {
+     "q": "Цена за человека или за машину?",
+     "a": "За машину. Цена одинакова для 1–8 пассажиров. Для 9–16 человек мы подаём микроавтобус с доплатой €15 за каждого сверх 8."
+    },
+    {
+     "q": "Что, если рейс задерживается?",
+     "a": "Мы отслеживаем ваш рейс, и водитель подстраивается под фактическое время посадки. После посадки у вас 60 минут бесплатного ожидания — достаточно для паспортного контроля и получения багажа."
+    },
+    {
+     "q": "Где меня встретит водитель?",
+     "a": "В зале прилёта, с табличкой с вашим именем. Все детали мы присылаем вместе с подтверждением."
+    },
+    {
+     "q": "Как оплатить?",
+     "a": "Наличными водителю в день поездки: евро, турецкие лиры или доллары. Без предоплаты и без ввода карты онлайн."
+    },
+    {
+     "q": "Можно ли отменить?",
+     "a": "Да, бесплатно за 24 часа до времени подачи. Просто напишите нам."
+    },
+    {
+     "q": "Есть ли детские кресла?",
+     "a": "Укажите возраст детей в форме бронирования, и мы подтвердим детское кресло для вашего трансфера."
+    },
+    {
+     "q": "Какой аэропорт удобнее для Аланьи?",
+     "a": "Аэропорт Газипаша-Аланья (GZP) — всего около 40 минут от Аланьи. Аэропорт Анталии (AYT) — около 2 часов, но рейсов там намного больше. Мы работаем с обоими."
+    },
+    {
+     "q": "Вы возите и из отеля в аэропорт?",
+     "a": "Да, по той же цене. Выберите в форме «Вылет» и укажите время рейса — мы назначим время выезда из отеля."
+    },
+    {
+     "q": "Кто выполняет трансфер?",
+     "a": "Трансферы организует AXIGEL TURİZM (лицензия TÜRSAB № 2484). M.Y.V. Alanya Travel — официальный онлайн-партнёр по продажам."
+    }
+   ],
+   "form": {
+    "title": "Забронировать трансфер",
+    "sub": "Без предоплаты. Оплата водителю в день поездки.",
+    "dir": "Трансфер",
+    "dirA": "Прилёт: аэропорт → отель",
+    "dirD": "Вылет: отель → аэропорт",
+    "dirB": "В обе стороны",
+    "airport": "Аэропорт",
+    "area": "Куда",
+    "date": "Дата",
+    "time": "Время рейса",
+    "flight": "Номер рейса",
+    "rdate": "Дата обратно",
+    "rtime": "Время обратного рейса",
+    "rflight": "Номер обратного рейса",
+    "adults": "Взрослые",
+    "children": "Дети",
+    "bags": "Чемоданы",
+    "hotel": "Отель / адрес",
+    "notesPh": "Детское кресло и возраст детей, дополнительный багаж, пожелания…",
+    "est": "Цена",
+    "pax": "пассажиров",
+    "max": "Если вас больше 16, свяжитесь с нами напрямую."
+   },
+   "product": "Индивидуальный трансфер из аэропортов Анталии (AYT) и Газипаши (GZP) в Аланью и соседние курорты, цена за машину.",
+   "teaser": [
+    "Трансфер из аэропорта",
+    "Из аэропортов Анталии и Газипаши до вашего отеля. Фиксированная цена за машину, от €45."
+   ]
+  },
+  "uk": {
+   "meta": {
+    "title": "Трансфер з аеропорту Анталії та Газіпаші до Аланьї | Фіксована ціна за авто",
+    "desc": "Індивідуальний трансфер з аеропорту Анталії (AYT) або Газіпаші (GZP) до Аланьї, Махмутлара, Каргиджака, Конакли та Авсаллара. Фіксована ціна за авто до 8 осіб, зустріч з табличкою, оплата водієві в день поїздки."
+   },
+   "nav": "Трансфер",
+   "crumb": "Трансфер з аеропорту",
+   "name": "Трансфер з аеропорту до Аланьї",
+   "tagline": "Анталія (AYT) · Газіпаша (GZP)",
+   "fromNote": "за авто",
+   "facts": [
+    "≈ 2 год з Анталії · ≈ 40 хв з Газіпаші",
+    "Щодня · до 8 пасажирів"
+   ],
+   "desc": [
+    "Індивідуальний трансфер між аеропортом і вашим готелем: лише ви та ваша компанія, без очікування інших пасажирів і без заїздів до інших готелів.",
+    "Ціна вказана за авто, а не за людину, і фіксується заздалегідь. Пальне, платні дороги та паркування в аеропорту включені. Оплата водієві в день поїздки — в євро, турецьких лірах або доларах."
+   ],
+   "airportNames": {
+    "AYT": "Аеропорт Анталії (AYT)",
+    "GZP": "Аеропорт Газіпаша-Аланья (GZP)"
+   },
+   "alanya": "Аланья (усі райони)",
+   "side": "Сіде / Манавгат",
+   "h.prices": "Ціни за авто",
+   "col.area": "Куди",
+   "col.price": "Ціна",
+   "onRequest": "За запитом",
+   "priceNote": "Ціни вказані за авто, в один бік, для 1–8 пасажирів, і однакові в обох напрямках (аеропорт → готель або готель → аеропорт). Групи від 9 до 16 осіб їдуть мікроавтобусом з доплатою €15 за кожного пасажира понад 8; такий трансфер бронюйте заздалегідь. «Аланья» — це вся Аланья: центр, Оба, Тосмур, Джикджіллі, Кестель та інші райони.",
+   "h.calc": "Розрахуйте вартість",
+   "calc.pax": "Пасажирів",
+   "calc.book": "Забронювати трансфер",
+   "calc.per": "за авто, в один бік",
+   "calc.group": "включно з доплатою €15 за особу понад 8",
+   "calc.ask": "Дізнайтеся в нас ціну цього маршруту",
+   "h.incl": "Що включено",
+   "incl": [
+    "Зустріч у залі прильоту з табличкою з вашим ім'ям",
+    "Відстеження рейсу: водій знає, якщо ви прилетите раніше чи пізніше",
+    "60 хвилин безкоштовного очікування після посадки",
+    "Безкоштовне скасування за 24 години до подачі",
+    "Пальне, платні дороги та паркування в аеропорту",
+    "Без передоплати: оплата водієві в €, TL або $"
+   ],
+   "h.veh": "Автомобілі",
+   "veh": {
+    "vito": [
+     "VIP Mercedes-Benz Vito",
+     "Шкіряні лаунж-крісла, атмосферне підсвічування та екран. Найкомфортніший початок відпустки."
+    ],
+    "vw": [
+     "Volkswagen Transporter",
+     "Зручний мінівен з кондиціонером для пар, сімей і невеликих груп."
+    ],
+    "bus": [
+     "Мікроавтобус",
+     "Для груп від 9 до 16 осіб. Бронюйте заздалегідь."
+    ]
+   },
+   "vehNote": "До 8 пасажирів і 5–6 валіз в одному авто. Автомобіль залежить від розміру групи та наявності. Багато багажу чи дитячий візок? Напишіть нам під час бронювання.",
+   "h.steps": "Як це працює",
+   "steps": [
+    [
+     "Надішліть заявку",
+     "Заповніть форму: номер рейсу, дата й готель. Без передоплати."
+    ],
+    [
+     "Ми підтверджуємо",
+     "Підтверджуємо трансфер і деталі зустрічі у WhatsApp, Viber, Telegram або MAX."
+    ],
+    [
+     "Водій на вас чекає",
+     "Після прильоту водій зустрічає вас з табличкою з ім'ям. Під час вильоту забирає вас з готелю."
+    ]
+   ],
+   "provider": "Трансфери організовує AXIGEL TURİZM (ліцензія TÜRSAB № 2484). M.Y.V. Alanya Travel — офіційний онлайн-партнер із продажу.",
+   "faq": [
+    {
+     "q": "Ціна за людину чи за авто?",
+     "a": "За авто. Ціна однакова для 1–8 пасажирів. Для 9–16 осіб ми подаємо мікроавтобус з доплатою €15 за кожного понад 8."
+    },
+    {
+     "q": "Що, якщо рейс затримується?",
+     "a": "Ми відстежуємо ваш рейс, і водій підлаштовується під фактичний час посадки. Після посадки у вас 60 хвилин безкоштовного очікування — достатньо для паспортного контролю та багажу."
+    },
+    {
+     "q": "Де мене зустріне водій?",
+     "a": "У залі прильоту, з табличкою з вашим ім'ям. Усі деталі ми надсилаємо разом із підтвердженням."
+    },
+    {
+     "q": "Як оплатити?",
+     "a": "Готівкою водієві в день поїздки: євро, турецькі ліри або долари. Без передоплати й без введення картки онлайн."
+    },
+    {
+     "q": "Чи можна скасувати?",
+     "a": "Так, безкоштовно за 24 години до часу подачі. Просто напишіть нам."
+    },
+    {
+     "q": "Чи є дитячі крісла?",
+     "a": "Вкажіть вік дітей у формі бронювання, і ми підтвердимо дитяче крісло для вашого трансферу."
+    },
+    {
+     "q": "Який аеропорт зручніший для Аланьї?",
+     "a": "Аеропорт Газіпаша-Аланья (GZP) — лише близько 40 хвилин від Аланьї. Аеропорт Анталії (AYT) — близько 2 годин, але рейсів там значно більше. Ми працюємо з обома."
+    },
+    {
+     "q": "Ви возите й з готелю до аеропорту?",
+     "a": "Так, за тією ж ціною. Оберіть у формі «Виліт» і вкажіть час рейсу — ми призначимо час виїзду з готелю."
+    },
+    {
+     "q": "Хто виконує трансфер?",
+     "a": "Трансфери організовує AXIGEL TURİZM (ліцензія TÜRSAB № 2484). M.Y.V. Alanya Travel — офіційний онлайн-партнер із продажу."
+    }
+   ],
+   "form": {
+    "title": "Забронювати трансфер",
+    "sub": "Без передоплати. Оплата водієві в день поїздки.",
+    "dir": "Трансфер",
+    "dirA": "Приліт: аеропорт → готель",
+    "dirD": "Виліт: готель → аеропорт",
+    "dirB": "В обидва боки",
+    "airport": "Аеропорт",
+    "area": "Куди",
+    "date": "Дата",
+    "time": "Час рейсу",
+    "flight": "Номер рейсу",
+    "rdate": "Дата назад",
+    "rtime": "Час зворотного рейсу",
+    "rflight": "Номер зворотного рейсу",
+    "adults": "Дорослі",
+    "children": "Діти",
+    "bags": "Валізи",
+    "hotel": "Готель / адреса",
+    "notesPh": "Дитяче крісло та вік дітей, додатковий багаж, побажання…",
+    "est": "Ціна",
+    "pax": "пасажирів",
+    "max": "Якщо вас більше 16, зв'яжіться з нами напряму."
+   },
+   "product": "Індивідуальний трансфер з аеропортів Анталії (AYT) та Газіпаші (GZP) до Аланьї та сусідніх курортів, ціна за авто.",
+   "teaser": [
+    "Трансфер з аеропорту",
+    "З аеропортів Анталії та Газіпаші до вашого готелю. Фіксована ціна за авто, від €45."
+   ]
+  },
+  "de": {
+   "meta": {
+    "title": "Flughafentransfer Antalya & Gazipaşa nach Alanya | Festpreis pro Fahrzeug",
+    "desc": "Privater Flughafentransfer von Antalya (AYT) oder Gazipaşa (GZP) nach Alanya, Mahmutlar, Kargıcak, Konaklı und Avsallar. Festpreis pro Fahrzeug für bis zu 8 Personen, Empfang mit Namensschild, Zahlung beim Fahrer."
+   },
+   "nav": "Transfer",
+   "crumb": "Flughafentransfer",
+   "name": "Flughafentransfer nach Alanya",
+   "tagline": "Antalya (AYT) · Gazipaşa (GZP)",
+   "fromNote": "pro Fahrzeug",
+   "facts": [
+    "≈ 2 Std. ab Antalya · ≈ 40 Min. ab Gazipaşa",
+    "Täglich · bis 8 Personen"
+   ],
+   "desc": [
+    "Ein privater Transfer zwischen Flughafen und Hotel: nur Sie und Ihre Gruppe, ohne Warten auf andere Fahrgäste und ohne Umwege über andere Hotels.",
+    "Der Preis gilt pro Fahrzeug, nicht pro Person, und steht im Voraus fest. Kraftstoff, Mautgebühren und Flughafenparken sind inklusive. Sie zahlen am Tag selbst beim Fahrer, in Euro, Türkischer Lira oder US-Dollar."
+   ],
+   "airportNames": {
+    "AYT": "Flughafen Antalya (AYT)",
+    "GZP": "Flughafen Gazipaşa-Alanya (GZP)"
+   },
+   "alanya": "Alanya (alle Stadtteile)",
+   "side": "Side / Manavgat",
+   "h.prices": "Preise pro Fahrzeug",
+   "col.area": "Ziel",
+   "col.price": "Preis",
+   "onRequest": "Auf Anfrage",
+   "priceNote": "Die Preise gelten pro Fahrzeug und Strecke für 1–8 Personen und sind in beide Richtungen gleich (Flughafen → Hotel oder Hotel → Flughafen). Gruppen von 9–16 Personen fahren im Minibus mit einem Aufpreis von €15 pro Person ab der 9.; bitte rechtzeitig buchen. „Alanya“ umfasst ganz Alanya: Zentrum, Oba, Tosmur, Cikcilli, Kestel und weitere Stadtteile.",
+   "h.calc": "Preis berechnen",
+   "calc.pax": "Personen",
+   "calc.book": "Diesen Transfer buchen",
+   "calc.per": "pro Fahrzeug und Strecke",
+   "calc.group": "inkl. €15 pro Person ab der 9.",
+   "calc.ask": "Fragen Sie uns nach dem Preis für diese Strecke",
+   "h.incl": "Inklusive",
+   "incl": [
+    "Empfang in der Ankunftshalle mit Namensschild",
+    "Flugüberwachung: Der Fahrer weiß, wenn Sie früher oder später landen",
+    "60 Minuten kostenlose Wartezeit nach der Landung",
+    "Kostenlose Stornierung bis 24 Stunden vor Abholung",
+    "Kraftstoff, Mautgebühren und Flughafenparken",
+    "Keine Vorauszahlung: Zahlung beim Fahrer in €, TL oder $"
+   ],
+   "h.veh": "Fahrzeuge",
+   "veh": {
+    "vito": [
+     "VIP Mercedes-Benz Vito",
+     "Lounge-Ledersitze, Ambientebeleuchtung und Bildschirm. Der komfortabelste Start in den Urlaub."
+    ],
+    "vw": [
+     "Volkswagen Transporter",
+     "Ein bequemer, klimatisierter Van für Paare, Familien und kleine Gruppen."
+    ],
+    "bus": [
+     "Minibus",
+     "Für Gruppen von 9 bis 16 Personen. Bitte rechtzeitig buchen."
+    ]
+   },
+   "vehNote": "Bis zu 8 Personen und 5–6 Koffer pro Fahrzeug. Das Fahrzeug richtet sich nach Gruppengröße und Verfügbarkeit. Mehr Gepäck oder Kinderwagen? Teilen Sie es uns bei der Buchung mit.",
+   "h.steps": "So funktioniert es",
+   "steps": [
+    [
+     "Buchung senden",
+     "Füllen Sie das Formular mit Flugnummer, Datum und Hotel aus. Keine Vorauszahlung."
+    ],
+    [
+     "Wir bestätigen",
+     "Wir bestätigen Transfer und Abholdetails per WhatsApp, Viber, Telegram oder MAX."
+    ],
+    [
+     "Ihr Fahrer wartet",
+     "Bei der Ankunft empfängt Sie der Fahrer mit Namensschild. Bei der Abreise holt er Sie im Hotel ab."
+    ]
+   ],
+   "provider": "Die Transfers organisiert AXIGEL TURİZM (TÜRSAB-Lizenz Nr. 2484). M.Y.V. Alanya Travel ist offizieller Online-Vertriebspartner.",
+   "faq": [
+    {
+     "q": "Gilt der Preis pro Person oder pro Fahrzeug?",
+     "a": "Pro Fahrzeug. Der Preis ist für 1 bis 8 Personen gleich. Für 9–16 Personen schicken wir einen Minibus, mit €15 Aufpreis pro Person ab der 9."
+    },
+    {
+     "q": "Was ist, wenn mein Flug Verspätung hat?",
+     "a": "Wir verfolgen Ihren Flug, der Fahrer richtet sich nach der tatsächlichen Landezeit. Nach der Landung haben Sie 60 Minuten kostenlose Wartezeit, genug für Passkontrolle und Gepäck."
+    },
+    {
+     "q": "Wo wartet der Fahrer?",
+     "a": "In der Ankunftshalle, mit einem Schild mit Ihrem Namen. Alle Details senden wir Ihnen mit der Bestätigung."
+    },
+    {
+     "q": "Wie bezahle ich?",
+     "a": "Bar beim Fahrer am Tag selbst: in Euro, Türkischer Lira oder US-Dollar. Keine Vorauszahlung, keine Kartendaten online."
+    },
+    {
+     "q": "Kann ich stornieren?",
+     "a": "Ja, kostenlos bis 24 Stunden vor der Abholzeit. Schreiben Sie uns einfach eine Nachricht."
+    },
+    {
+     "q": "Gibt es Kindersitze?",
+     "a": "Geben Sie das Alter der Kinder im Buchungsformular an, dann bestätigen wir einen Kindersitz für Ihren Transfer."
+    },
+    {
+     "q": "Welcher Flughafen ist für Alanya besser?",
+     "a": "Der Flughafen Gazipaşa-Alanya (GZP) liegt nur etwa 40 Minuten von Alanya entfernt. Antalya (AYT) ist etwa 2 Stunden entfernt, hat aber deutlich mehr Flüge. Wir fahren ab beiden."
+    },
+    {
+     "q": "Fahren Sie auch vom Hotel zum Flughafen?",
+     "a": "Ja, zum gleichen Preis. Wählen Sie im Formular „Abreise“ und nennen Sie Ihre Flugzeit; wir legen die Abholzeit am Hotel fest."
+    },
+    {
+     "q": "Wer führt den Transfer durch?",
+     "a": "Die Transfers organisiert AXIGEL TURİZM (TÜRSAB-Lizenz Nr. 2484). M.Y.V. Alanya Travel ist offizieller Online-Vertriebspartner."
+    }
+   ],
+   "form": {
+    "title": "Transfer buchen",
+    "sub": "Keine Vorauszahlung. Sie zahlen am Tag selbst beim Fahrer.",
+    "dir": "Transfer",
+    "dirA": "Ankunft: Flughafen → Hotel",
+    "dirD": "Abreise: Hotel → Flughafen",
+    "dirB": "Hin und zurück",
+    "airport": "Flughafen",
+    "area": "Ziel",
+    "date": "Datum",
+    "time": "Flugzeit",
+    "flight": "Flugnummer",
+    "rdate": "Rückreisedatum",
+    "rtime": "Zeit des Rückflugs",
+    "rflight": "Nummer des Rückflugs",
+    "adults": "Erwachsene",
+    "children": "Kinder",
+    "bags": "Koffer",
+    "hotel": "Hotel / Adresse",
+    "notesPh": "Kindersitz und Alter der Kinder, Zusatzgepäck, Wünsche…",
+    "est": "Preis",
+    "pax": "Personen",
+    "max": "Bei mehr als 16 Personen kontaktieren Sie uns bitte direkt."
+   },
+   "product": "Privater Flughafentransfer von den Flughäfen Antalya (AYT) und Gazipaşa (GZP) nach Alanya und in die umliegenden Orte, Preis pro Fahrzeug.",
+   "teaser": [
+    "Flughafentransfer",
+    "Von den Flughäfen Antalya und Gazipaşa zu Ihrem Hotel. Festpreis pro Fahrzeug, ab €45."
+   ]
+  },
+  "tr": {
+   "meta": {
+    "title": "Antalya ve Gazipaşa Havalimanı – Alanya Transfer | Araç Başı Sabit Fiyat",
+    "desc": "Antalya (AYT) veya Gazipaşa (GZP) havalimanından Alanya, Mahmutlar, Kargıcak, Konaklı ve Avsallar'a özel transfer. 8 kişiye kadar araç başı sabit fiyat, isim tabelasıyla karşılama, ödeme transfer günü şoföre."
+   },
+   "nav": "Transfer",
+   "crumb": "Havalimanı transferi",
+   "name": "Alanya havalimanı transferi",
+   "tagline": "Antalya (AYT) · Gazipaşa (GZP)",
+   "fromNote": "araç başı",
+   "facts": [
+    "Antalya'dan ≈ 2 sa · Gazipaşa'dan ≈ 40 dk",
+    "Her gün · 8 kişiye kadar"
+   ],
+   "desc": [
+    "Havalimanı ile oteliniz arasında özel transfer: yalnızca siz ve grubunuz; başka yolcu beklemek ya da başka otellere uğramak yok.",
+    "Fiyat kişi başı değil araç başıdır ve önceden sabittir. Yakıt, otoyol ücretleri ve havalimanı otoparkı dahildir. Ödemeyi transfer günü şoföre euro, Türk lirası veya dolar olarak yaparsınız."
+   ],
+   "airportNames": {
+    "AYT": "Antalya Havalimanı (AYT)",
+    "GZP": "Gazipaşa-Alanya Havalimanı (GZP)"
+   },
+   "alanya": "Alanya (tüm mahalleler)",
+   "side": "Side / Manavgat",
+   "h.prices": "Araç başı fiyatlar",
+   "col.area": "Varış yeri",
+   "col.price": "Fiyat",
+   "onRequest": "Sorunuz",
+   "priceNote": "Fiyatlar araç başı, tek yön ve 1–8 yolcu içindir; iki yönde de aynıdır (havalimanı → otel veya otel → havalimanı). 9–16 kişilik gruplar minibüsle gider ve 8 kişiyi aşan her yolcu için €15 eklenir; bu transferleri önceden ayırtın. “Alanya” tüm Alanya'yı kapsar: merkez, Oba, Tosmur, Cikcilli, Kestel ve diğer mahalleler.",
+   "h.calc": "Fiyatınızı hesaplayın",
+   "calc.pax": "Yolcu",
+   "calc.book": "Bu transferi ayırt",
+   "calc.per": "araç başı, tek yön",
+   "calc.group": "8 kişiyi aşan her yolcu için €15 dahil",
+   "calc.ask": "Bu güzergâhın fiyatını bize sorun",
+   "h.incl": "Fiyata dahil olanlar",
+   "incl": [
+    "Geliş salonunda isim tabelasıyla karşılama",
+    "Uçuş takibi: erken veya geç inerseniz şoför bilir",
+    "İnişten sonra 60 dakika ücretsiz bekleme",
+    "Alıştan 24 saat öncesine kadar ücretsiz iptal",
+    "Yakıt, otoyol ücretleri ve havalimanı otoparkı",
+    "Ön ödeme yok: şoföre €, TL veya $ ile ödeme"
+   ],
+   "h.veh": "Araçlar",
+   "veh": {
+    "vito": [
+     "VIP Mercedes-Benz Vito",
+     "Deri lounge koltuklar, ambiyans aydınlatması ve ekran. Tatile en konforlu başlangıç."
+    ],
+    "vw": [
+     "Volkswagen Transporter",
+     "Çiftler, aileler ve küçük gruplar için konforlu, klimalı minivan."
+    ],
+    "bus": [
+     "Minibüs",
+     "9 ila 16 kişilik gruplar için. Lütfen önceden ayırtın."
+    ]
+   },
+   "vehNote": "Araç başına en fazla 8 yolcu ve 5–6 bavul. Araç, grup büyüklüğüne ve müsaitliğe göre belirlenir. Fazla bagajınız veya bebek arabanız mı var? Rezervasyonda belirtin.",
+   "h.steps": "Nasıl çalışır",
+   "steps": [
+    [
+     "Rezervasyonu gönderin",
+     "Formu uçuş numarası, tarih ve otelinizle doldurun. Ön ödeme yok."
+    ],
+    [
+     "Onaylıyoruz",
+     "Transferinizi ve alış ayrıntılarını WhatsApp, Viber, Telegram veya MAX üzerinden onaylıyoruz."
+    ],
+    [
+     "Şoförünüz sizi bekliyor",
+     "Gelişte şoför sizi isim tabelasıyla karşılar. Dönüşte sizi otelinizden alır."
+    ]
+   ],
+   "provider": "Transferler AXIGEL TURİZM (TÜRSAB Belge No. 2484) tarafından organize edilir. M.Y.V. Alanya Travel resmî online satış ortağıdır.",
+   "faq": [
+    {
+     "q": "Fiyat kişi başı mı, araç başı mı?",
+     "a": "Araç başı. Fiyat 1–8 yolcu için aynıdır. 9–16 kişi için minibüs gönderiyor ve 8 kişiyi aşan her yolcu için €15 ekliyoruz."
+    },
+    {
+     "q": "Uçuşum rötar yaparsa ne olur?",
+     "a": "Uçuşunuzu takip ediyoruz; şoför gerçek iniş saatinize göre hareket eder. İnişten sonra 60 dakika ücretsiz bekleme hakkınız var; pasaport kontrolü ve bagaj için yeterli."
+    },
+    {
+     "q": "Şoför beni nerede karşılayacak?",
+     "a": "Geliş salonunda, adınızın yazılı olduğu bir tabelayla. Tüm ayrıntıları onayla birlikte gönderiyoruz."
+    },
+    {
+     "q": "Nasıl ödeme yaparım?",
+     "a": "Transfer günü şoföre nakit olarak: euro, Türk lirası veya dolar. Ön ödeme yok, internette kart bilgisi yok."
+    },
+    {
+     "q": "İptal edebilir miyim?",
+     "a": "Evet, alış saatinden 24 saat öncesine kadar ücretsiz. Bize bir mesaj göndermeniz yeterli."
+    },
+    {
+     "q": "Çocuk koltuğu var mı?",
+     "a": "Rezervasyon formunda çocukların yaşlarını yazın, transferiniz için çocuk koltuğunu onaylayalım."
+    },
+    {
+     "q": "Alanya için hangi havalimanı daha iyi?",
+     "a": "Gazipaşa-Alanya Havalimanı (GZP) Alanya'ya yalnızca yaklaşık 40 dakika uzaklıktadır. Antalya Havalimanı (AYT) yaklaşık 2 saat uzaklıktadır ama çok daha fazla uçuşu vardır. İkisinden de transfer yapıyoruz."
+    },
+    {
+     "q": "Otelden havalimanına da transfer yapıyor musunuz?",
+     "a": "Evet, aynı fiyata. Formda “Dönüş” seçin ve uçuş saatinizi yazın; oteldeki alış saatini biz belirleriz."
+    },
+    {
+     "q": "Transferi kim yapıyor?",
+     "a": "Transferler AXIGEL TURİZM (TÜRSAB Belge No. 2484) tarafından organize edilir. M.Y.V. Alanya Travel resmî online satış ortağıdır."
+    }
+   ],
+   "form": {
+    "title": "Transfer ayırtın",
+    "sub": "Ön ödeme yok. Ödemeyi transfer günü şoföre yaparsınız.",
+    "dir": "Transfer",
+    "dirA": "Geliş: havalimanı → otel",
+    "dirD": "Dönüş: otel → havalimanı",
+    "dirB": "Gidiş-dönüş",
+    "airport": "Havalimanı",
+    "area": "Varış yeri",
+    "date": "Tarih",
+    "time": "Uçuş saati",
+    "flight": "Uçuş numarası",
+    "rdate": "Dönüş tarihi",
+    "rtime": "Dönüş uçuş saati",
+    "rflight": "Dönüş uçuş numarası",
+    "adults": "Yetişkin",
+    "children": "Çocuk",
+    "bags": "Bavul",
+    "hotel": "Otel / adres",
+    "notesPh": "Çocuk koltuğu ve çocukların yaşları, ek bagaj, özel istekler…",
+    "est": "Fiyat",
+    "pax": "yolcu",
+    "max": "16 kişiden fazlaysanız lütfen bizimle doğrudan iletişime geçin."
+   },
+   "product": "Antalya (AYT) ve Gazipaşa (GZP) havalimanlarından Alanya ve çevresine araç başı fiyatlı özel transfer.",
+   "teaser": [
+    "Havalimanı transferi",
+    "Antalya ve Gazipaşa havalimanlarından otelinize. Araç başı sabit fiyat, €45'ten başlayan."
+   ]
+  },
+  "zh": {
+   "meta": {
+    "title": "安塔利亚和加济帕夏机场至阿拉尼亚接送 | 按车固定价格",
+    "desc": "从安塔利亚（AYT）或加济帕夏（GZP）机场到阿拉尼亚、马赫穆特拉尔、卡尔吉贾克、科纳克勒和阿夫萨拉尔的私人接送。最多 8 人按车固定价格，举牌接机，当天向司机付款。"
+   },
+   "nav": "机场接送",
+   "crumb": "机场接送",
+   "name": "阿拉尼亚机场接送",
+   "tagline": "安塔利亚 (AYT) · 加济帕夏 (GZP)",
+   "fromNote": "每车",
+   "facts": [
+    "安塔利亚约 2 小时 · 加济帕夏约 40 分钟",
+    "每天 · 最多 8 人"
+   ],
+   "desc": [
+    "机场与酒店之间的私人接送：只有您和同行的人，不用等其他乘客，也不绕路去别的酒店。",
+    "价格按车计算而非按人，并提前固定。燃油、高速公路费和机场停车费均已包含。您在当天直接向司机付款，可用欧元、土耳其里拉或美元。"
+   ],
+   "airportNames": {
+    "AYT": "安塔利亚机场 (AYT)",
+    "GZP": "加济帕夏-阿拉尼亚机场 (GZP)"
+   },
+   "alanya": "阿拉尼亚（所有城区）",
+   "side": "锡德 / 马纳夫加特",
+   "h.prices": "每车价格",
+   "col.area": "目的地",
+   "col.price": "价格",
+   "onRequest": "请咨询",
+   "priceNote": "价格为每车单程，适用于 1–8 名乘客，往返两个方向价格相同（机场 → 酒店或酒店 → 机场）。9–16 人的团体乘坐小巴，超过 8 人的部分每人加收 €15，请提前预订。“阿拉尼亚”包括整个阿拉尼亚：市中心、奥巴、托斯穆尔、吉克吉利、凯斯特尔及其他城区。",
+   "h.calc": "计算价格",
+   "calc.pax": "乘客",
+   "calc.book": "预订此接送",
+   "calc.per": "每车，单程",
+   "calc.group": "含超过 8 人部分每人 €15",
+   "calc.ask": "请向我们咨询此路线的价格",
+   "h.incl": "费用包含",
+   "incl": [
+    "到达大厅举牌接机",
+    "航班追踪：提前或延误降落，司机都会知道",
+    "落地后 60 分钟免费等候",
+    "接送前 24 小时可免费取消",
+    "燃油、高速公路费和机场停车费",
+    "无需预付：向司机支付 €、TL 或 $"
+   ],
+   "h.veh": "车辆",
+   "veh": {
+    "vito": [
+     "VIP 奔驰 Vito",
+     "真皮休息座椅、氛围灯和屏幕。最舒适的假期开始。"
+    ],
+    "vw": [
+     "大众 Transporter",
+     "舒适的空调商务车，适合情侣、家庭和小团体。"
+    ],
+    "bus": [
+     "小巴",
+     "适合 9 至 16 人的团体。请提前预订。"
+    ]
+   },
+   "vehNote": "每车最多 8 名乘客和 5–6 个行李箱。车辆根据人数和可用情况安排。行李较多或带婴儿车？请在预订时告诉我们。",
+   "h.steps": "预订流程",
+   "steps": [
+    [
+     "提交预订",
+     "在表格中填写航班号、日期和酒店。无需预付。"
+    ],
+    [
+     "我们确认",
+     "我们通过微信、WhatsApp、Viber、Telegram 或 MAX 确认接送及接机信息。"
+    ],
+    [
+     "司机等候您",
+     "到达时司机举着写有您名字的牌子迎接您；离开时司机到酒店接您。"
+    ]
+   ],
+   "provider": "接送服务由 AXIGEL TURİZM（TÜRSAB 执照号 2484）组织，M.Y.V. Alanya Travel 为其官方在线销售合作伙伴。",
+   "faq": [
+    {
+     "q": "价格是按人还是按车？",
+     "a": "按车。1 至 8 名乘客价格相同。9–16 人我们安排小巴，超过 8 人的部分每人加收 €15。"
+    },
+    {
+     "q": "航班延误怎么办？",
+     "a": "我们会追踪您的航班，司机按实际降落时间安排。落地后有 60 分钟免费等候时间，足够办理入境和提取行李。"
+    },
+    {
+     "q": "司机在哪里接我？",
+     "a": "在到达大厅，手举写有您名字的牌子。所有细节会随确认信息一起发给您。"
+    },
+    {
+     "q": "怎么付款？",
+     "a": "当天直接以现金向司机付款：欧元、土耳其里拉或美元。无需预付，也无需在线填写银行卡。"
+    },
+    {
+     "q": "可以取消吗？",
+     "a": "可以，接送时间前 24 小时内免费取消。给我们发条消息即可。"
+    },
+    {
+     "q": "有儿童座椅吗？",
+     "a": "请在预订表格中填写孩子的年龄，我们会为您的接送确认儿童座椅。"
+    },
+    {
+     "q": "去阿拉尼亚选哪个机场更好？",
+     "a": "加济帕夏-阿拉尼亚机场（GZP）距阿拉尼亚仅约 40 分钟。安塔利亚机场（AYT）约 2 小时车程，但航班多得多。两个机场我们都提供接送。"
+    },
+    {
+     "q": "也提供酒店到机场的送机吗？",
+     "a": "提供，价格相同。在表格中选择“送机”并填写航班时间，我们会安排酒店接人时间。"
+    },
+    {
+     "q": "由谁提供接送服务？",
+     "a": "接送服务由 AXIGEL TURİZM（TÜRSAB 执照号 2484）组织，M.Y.V. Alanya Travel 为其官方在线销售合作伙伴。"
+    }
+   ],
+   "form": {
+    "title": "预订接送",
+    "sub": "无需预付，当天向司机付款。",
+    "dir": "接送类型",
+    "dirA": "接机：机场 → 酒店",
+    "dirD": "送机：酒店 → 机场",
+    "dirB": "接机和送机",
+    "airport": "机场",
+    "area": "目的地",
+    "date": "日期",
+    "time": "航班时间",
+    "flight": "航班号",
+    "rdate": "返程日期",
+    "rtime": "返程航班时间",
+    "rflight": "返程航班号",
+    "adults": "成人",
+    "children": "儿童",
+    "bags": "行李箱",
+    "hotel": "酒店 / 地址",
+    "notesPh": "儿童座椅及孩子年龄、额外行李、特殊要求…",
+    "est": "价格",
+    "pax": "名乘客",
+    "max": "超过 16 人请直接联系我们。"
+   },
+   "product": "从安塔利亚（AYT）和加济帕夏（GZP）机场到阿拉尼亚及周边度假区的私人接送，按车计价。",
+   "teaser": [
+    "机场接送",
+    "从安塔利亚和加济帕夏机场到您的酒店。按车固定价格，€45 起。"
+   ]
+  }
+ }
+}

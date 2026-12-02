@@ -46,6 +46,10 @@ exports.handler = async (event) => {
   add('Email', data.email);
   add('Datum', data.date);
   add('Termin', data.slot);
+  add('Smer', data.direction);
+  add('Let', data.flight);
+  add('Povratak', data.ret);
+  add('Kofera', data.bags);
   add('Broj osoba', data.people);
   add('Hotel', data.hotel || data.pickup);
   if (num(data.adults)) L.push(`Odrasli: ${num(data.adults)}`);
